@@ -1,6 +1,6 @@
 # Spanish Phrase Bank
 
-Backup copy. 83 phrases (46 from my own mistakes). Last updated 2026-11-27.
+Backup copy. 153 phrases (95 from my own mistakes). Last updated 2026-11-28.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Café (14)
@@ -63,8 +63,16 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - "¿Te provoca…?" = do you feel like…? Very Colombian and Venezuelan. In Argentina you'd say "¿Tenés ganas de…?"
   - Added 2026-11-27
 
-## Directions (6)
+## Directions (8)
 
+- **Sigue derecho y ahí está.** — Go straight ahead and it's right there. 🌎
+  - _¿El cajero? Sigue derecho y ahí está, al lado de la farmacia._
+  - Added 2026-11-27
+- **Sí, claro, el baño queda por allá, a la derecha.** — Yeah sure, the bathroom is over there, on the right. 🌎 [my mistake]
+  - _La salida queda por allá, a la izquierda._
+  - I said: ~~el baño por ahí~~
+  - Use "queda" to say where something is located. Sounds much more natural.
+  - Added 2026-11-27
 - **¿Podemos hablar mientras voy en bici?** — Can we talk while I ride my bike? 🌎 [my mistake]
   - _Escucho podcasts mientras voy en bici._
   - I said: ~~podemos hablar mientras vis, viso~~
@@ -92,8 +100,61 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Stress is a-CA-bo. "Acabó" means "he finished". And it's "llegar a", not "llegar en".
   - Added 2026-11-22 — made this mistake 3 times (last 2026-11-27)
 
-## Everyday sayings (20)
+## Everyday sayings (33)
 
+- **Se te entiende perfecto.** — You can be understood perfectly / I understand you fine. 🌎
+  - _Tranquilo con el acento, se te entiende perfecto._
+  - Added 2026-11-27
+- **Dale, cuéntame, te escucho.** — Go on, tell me, I'm listening. 🌎
+  - _¿Qué pasó con tu jefe? Dale, cuéntame, te escucho._
+  - Added 2026-11-27
+- **Tranquilo, piénsalo con calma.** — Relax, take your time to think about it. 🌎
+  - _No tienes que decidir hoy, piénsalo con calma._
+  - Added 2026-11-27
+- **Perdón, ¿qué me preguntaste?** — Sorry, what did you ask me? 🌎
+  - _Me distraje. Perdón, ¿qué me preguntaste?_
+  - Added 2026-11-27
+- **¿Qué significa esta palabra?** — What does this word mean? 🌎 [my mistake]
+  - _Perdón, ¿qué significa "amoblado"?_
+  - I said: ~~¿qué significa de esta palabra?~~
+  - No "de": just "¿qué significa esta palabra?".
+  - Added 2026-11-27
+- **Terminamos por ahora, seguimos más tarde.** — Let's stop for now, we'll continue later. 🌎 [my mistake]
+  - _Estoy cansado. Terminamos por ahora y seguimos mañana._
+  - I said: ~~terminamos de hablar. Por ahora, para ahora... continuamos más tarde~~
+  - "For now" = "por ahora". "Seguimos" sounds more natural than "continuamos".
+  - Added 2026-11-27
+- **No creo que sea una buena idea.** — I don't think it's a good idea. 🌎 [my mistake]
+  - _No creo que llueva hoy._
+  - I said: ~~no creo que es un buen idea~~
+  - "No creo que" always takes subjunctive: "sea", not "es". And "una buena idea" (idea is feminine).
+  - Added 2026-11-27
+- **Lo más importante para mí es tomarme mi tiempo.** — The most important thing for me is to take my time. 🌎 [my mistake]
+  - _No hay afán, tómate tu tiempo._
+  - I said: ~~el principal cosa... tomar mi tiempo~~
+  - "The most important thing" = "lo más importante". "Take my time" = "tomarme mi tiempo".
+  - Added 2026-11-27
+- **No lo sabía.** — I didn't know (that). 🌎 [my mistake]
+  - _¿Ese restaurante cerró? No lo sabía._
+  - I said: ~~No lo sé~~
+  - "No lo sé" = I don't know. When you've just learned something, it's "no lo sabía".
+  - Added 2026-11-27
+- **Es un sacrificio que estoy dispuesto a hacer.** — It's a sacrifice I'm willing to make. 🌎 [my mistake]
+  - _Levantarme a las cinco es duro, pero es un sacrificio que estoy dispuesto a hacer._
+  - I said: ~~un sacrificio que preparado... I'm prepared to make~~
+  - "Prepared to" = "dispuesto a", not "preparado".
+  - Added 2026-11-27
+- **¿Me lo dices más despacio, porfa?** — Can you say it more slowly, please? 🌎 [bonus]
+  - _No te entendí, ¿me lo dices más despacio, porfa?_
+  - Better than just "¿Cómo?" when you didn't catch something.
+  - Added 2026-11-27
+- **¡Gracias, igualmente!** — Thanks, you too! 🌎
+  - _—¡Que tengas un buen fin de semana! —¡Gracias, igualmente!_
+  - The standard reply when someone wishes you something good.
+  - Added 2026-11-27
+- **Te lo juro.** — I swear. 🌎
+  - _No fui yo el que se comió la pizza, te lo juro._
+  - Added 2026-11-27
 - **Que te mejores de la gripa.** — Hope you get over the flu. 🇨🇴
   - _Me dio gripa y no pude ir a entrenar._
   - "Gripa" in Colombia; "gripe" in most other countries.
@@ -218,8 +279,35 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _El domingo voy a cocinar para toda la familia._
   - Added 2026-11-22
 
-## Going out / friends (7)
+## Going out / friends (14)
 
+- **¿Te recojo a las ocho?** — Shall I pick you up at eight? 🌎 [bonus]
+  - _Salimos el sábado. ¿Te recojo en tu casa a las siete?_
+  - Natural next line once she says yes to dinner.
+  - Added 2026-11-27
+- **Eres muy pícara, ¿sabías?** — You're very cheeky, you know? 🌎 [bonus]
+  - _Jaja, qué pícaro eres, siempre con tus chistes._
+  - You asked how to say "cheeky": "pícaro/pícara" or "coqueto/coqueta".
+  - Added 2026-11-27
+- **¿Entonces qué, cuándo salimos a comer, pues?** — So, when are we going out to eat, then? 🇨🇴
+  - _¿Entonces qué, cuándo salimos a tomar algo, pues?_
+  - Relaxed and very Colombian ("pues" at the end).
+  - Added 2026-11-27
+- **¿Entonces qué, cuándo te voy a invitar a cenar?** — So, when am I taking you to dinner? (cheeky) 🌎
+  - _Ya hablamos mucho por chat. ¿Entonces qué, cuándo te voy a invitar a cenar?_
+  - Sounds like the date is already happening, just the day is missing.
+  - Added 2026-11-27
+- **¿Y qué, cuándo me vas a invitar a cenar?** — So, when are you taking me to dinner? (cheeky) 🌎
+  - _Ya me debes una. ¿Y qué, cuándo me vas a invitar a cenar?_
+  - Playful: you put the ball in her court.
+  - Added 2026-11-27
+- **Ay, porfa, ¿no hay ninguna forma?** — Oh please, is there no way at all? 🌎
+  - _Ya cerraron la cocina? Ay, porfa, ¿no hay ninguna forma?_
+  - Begging a little. You'll hear it a lot at the door.
+  - Added 2026-11-27
+- **¿Hasta qué hora está abierto esto?** — Until what time is this place open? 🌎
+  - _Oye, ¿hasta qué hora está abierto el supermercado?_
+  - Added 2026-11-27
 - **¿Qué te provoca hacer hoy?** — What do you feel like doing today? 🇨🇴 🇻🇪 [instead of Spain/Mexico slang]
   - _¿Qué te provoca almorzar?_
   - I said: ~~¿Qué te apetece hacer?~~
@@ -289,8 +377,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Esta semana no he comido mucho azúcar._
   - Added 2026-11-22
 
-## Meeting someone new (2)
+## Meeting someone new (3)
 
+- **Crecí rodeado de playas en Sídney.** — I grew up surrounded by beaches in Sydney. 🌎 [my mistake]
+  - _Crecí rodeado de montañas, por eso me encanta caminar._
+  - I said: ~~crecí alrededor muchas playas~~
+  - "Surrounded by" = "rodeado de". "Alrededor" means "around" a place.
+  - Added 2026-11-27
 - **¿Todavía juegas rugby o ya lo dejaste?** — Do you still play rugby, or did you quit? 🌎
   - _¿Todavía vives en Auckland?_
   - Todavía = still. Dejar = to quit.
@@ -299,6 +392,103 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Mi novia es muy exigente con la comida._
   - Exigente = picky / demanding.
   - Added 2026-11-22
+
+## MMA (8)
+
+- **¿A qué hora es la clase de jiu-jitsu?** — What time is the jiu-jitsu class? 🌎 [bonus]
+  - _¿A qué hora es la clase de muay thai los sábados?_
+  - You'll need this when you find a gym in Asunción.
+  - Added 2026-11-27
+- **¿Hacemos un sparring suave?** — Shall we do some light sparring? 🌎 [bonus]
+  - _Estoy un poco golpeado, ¿hacemos un sparring suave hoy?_
+  - Common at an MMA gym.
+  - Added 2026-11-27
+- **¿Entrenas más que todo por gusto?** — Do you mostly train just because you enjoy it? 🇨🇴 🇻🇪
+  - _Yo juego más que todo por gusto, no por competir._
+  - "Más que todo" = mostly. Very common in Colombia and Venezuela.
+  - Added 2026-11-27
+- **¿Alguna vez has competido?** — Have you ever competed? 🌎
+  - _¿Alguna vez has competido en un torneo de jiu-jitsu?_
+  - Added 2026-11-27
+- **Por ahora solo entreno por diversión.** — For now I just train for fun. 🌎 [my mistake]
+  - _No compito, juego fútbol por diversión._
+  - I said: ~~solo estoy entrenado por divertido~~
+  - "For fun" = "por diversión" (or "por gusto"), not "por divertido".
+  - Added 2026-11-27
+- **Me descalificaron en la primera ronda.** — I got disqualified in the first round. 🌎 [my mistake]
+  - _Perdí en la segunda ronda, pero aprendí un montón._
+  - I said: ~~I got disqualified en el primero round~~
+  - "I got disqualified" = "me descalificaron". Round = "ronda" ("asalto" in boxing).
+  - Added 2026-11-27
+- **En este momento lo que más me gusta es el jiu-jitsu.** — Right now, what I like most is jiu-jitsu. 🌎 [my mistake]
+  - _En este momento lo que más me gusta es correr en la mañana._
+  - I said: ~~en ese momento~~
+  - "En ese momento" = at that moment (in the past). For "right now" say "en este momento".
+  - Added 2026-11-27
+- **Llevo tres años entrenando.** — I've been training for three years. 🌎 [my mistake]
+  - _Llevo seis meses estudiando español._
+  - I said: ~~Entrenado por tres años~~
+  - "Llevar + time + -ando/-iendo" is the natural way to say how long you've been doing something.
+  - Added 2026-11-27
+
+## Moving to South America (13)
+
+- **Quiero sacar la residencia en Paraguay.** — I want to get residency in Paraguay. 🌎 [bonus]
+  - _Para sacar la residencia necesito varios papeles._
+  - "Sacar" is the normal verb for getting documents (residencia, pasaporte, cédula).
+  - Added 2026-11-27
+- **¿Cuánto es el alquiler por mes?** — How much is the rent per month? 🇵🇾 🇦🇷 [bonus]
+  - _Me gusta el apartamento. ¿Cuánto es el alquiler por mes?_
+  - In Colombia they say "el arriendo" instead of "el alquiler".
+  - Added 2026-11-27
+- **Estoy buscando un apartamento amoblado por unos meses.** — I'm looking for a furnished apartment for a few months. 🌎 [bonus]
+  - _Llegué hace una semana y estoy buscando un apartamento amoblado._
+  - Exactly what you'll say when you land. "Amoblado" = furnished.
+  - Added 2026-11-27
+- **El costo de vida en Paraguay es bastante bajo.** — The cost of living in Paraguay is pretty low. 🌎
+  - _El costo de vida en Sídney está carísimo._
+  - Added 2026-11-27
+- **¿Te animarías a aprender guaraní?** — Would you be up for learning Guaraní? 🇵🇾
+  - _¿Te animarías a saltar en paracaídas?_
+  - "Animarse a" = to be up for / dare to. Guaraní is spoken alongside Spanish in Paraguay.
+  - Added 2026-11-27
+- **¿Qué te jala más de Colombia?** — What pulls you more towards Colombia? 🇨🇴
+  - _¿Qué te jala más, la playa o la montaña?_
+  - "Jalar" here = to attract / pull you in. Casual.
+  - Added 2026-11-27
+- **¿Qué es lo que más te atrae de allá?** — What attracts you most about that place? 🌎
+  - _¿Qué es lo que más te atrae de vivir en la playa?_
+  - Added 2026-11-27
+- **En Colombia los impuestos son más altos.** — In Colombia the taxes are higher. 🌎 [my mistake]
+  - _Me mudé allá porque los impuestos son más bajos._
+  - I said: ~~el taxismo~~
+  - Taxes = "los impuestos". "Taxismo" isn't a word.
+  - Added 2026-11-27
+- **Estuve pensando en mudarme a Colombia.** — I've been thinking about moving to Colombia. 🌎 [my mistake]
+  - _Estuve pensando en cambiar de trabajo._
+  - I said: ~~estuve pensando a mudarme~~
+  - It's "pensar en" + verb, not "pensar a".
+  - Added 2026-11-27
+- **Asunción es la capital de Paraguay.** — Asunción is the capital of Paraguay. 🇵🇾 [my mistake]
+  - _Bogotá es la capital, pero Medellín tiene mejor clima._
+  - I said: ~~el capital~~
+  - "La capital" = capital city. "El capital" means money/investment capital.
+  - Added 2026-11-27
+- **Quiero dejar todo organizado antes de mudarme.** — I want to get everything set up before I move. 🌎 [my mistake]
+  - _Antes del viaje quiero dejar todo organizado en la casa._
+  - I said: ~~get everything set up~~
+  - "Get everything set up" = "dejar todo organizado".
+  - Added 2026-11-27
+- **Me quiero quedar entre tres y seis meses, hasta que encuentre un lugar más permanente.** — I want to stay three to six months, until I find a more permanent place. 🌎 [my mistake]
+  - _Voy a vivir con mi hermano hasta que encuentre trabajo._
+  - I said: ~~tres de seis meses hasta encuentro un lugar~~
+  - "Hasta que" about the future takes subjunctive: "hasta que encuentre".
+  - Added 2026-11-27
+- **La única razón son los beneficios fiscales.** — The only reason is the tax benefits. 🌎 [my mistake]
+  - _La única razón por la que me quedo es el trabajo._
+  - I said: ~~lo único razón es porque the tax benefits~~
+  - "Razón" is feminine: "la única razón". Tax benefits = "beneficios fiscales".
+  - Added 2026-11-27
 
 ## Restaurant (4)
 
@@ -334,8 +524,79 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Antes de ir a la casa, tengo que comprar algunas cosas en la tienda._
   - Added 2026-11-22
 
-## Travel (7)
+## Trading (6)
 
+- **Perdí el trade, pero respeté mi stop.** — I lost the trade, but I respected my stop. 🌎 [bonus]
+  - _Fue un día rojo, pero respeté mi stop._
+  - Talking honestly about a losing trade.
+  - Added 2026-11-27
+- **Hoy no hubo setup, así que no operé.** — There was no setup today, so I didn't trade. 🌎 [bonus]
+  - _El lunes no hubo nada claro, así que no operé._
+  - Useful for your recaps.
+  - Added 2026-11-27
+- **Opero la apertura de Nueva York.** — I trade the New York open. 🌎 [bonus]
+  - _Hoy no opero la apertura de Nueva York, no hay setup._
+  - "Operar" = to trade. "La apertura" = the open.
+  - Added 2026-11-27
+- **Con la diferencia de horario me toca operar de noche.** — With the time difference I have to trade at night. 🌎 [bonus]
+  - _Con la diferencia de horario me toca llamar a mi familia muy temprano._
+  - Claude's last question was about the time difference for the NY session.
+  - Added 2026-11-27
+- **El trading es una gran meta para mí, así que nunca puedo parar.** — Trading is a big goal for me, so I can never stop. 🌎 [my mistake]
+  - _Aprender español es una gran meta para mí._
+  - I said: ~~un gran meta... I can never stop~~
+  - "Meta" is feminine: "una gran meta". "I can never stop" = "nunca puedo parar".
+  - Added 2026-11-27
+- **Este mes me voy a enfocar full en el trading.** — This month I'm going to lock in on trading. 🇨🇴 [my mistake]
+  - _Ya no salgo los domingos, me voy a enfocar full en el gym._
+  - I said: ~~lock in~~
+  - "Lock in" = "enfocarme full" (casual, Colombian).
+  - Added 2026-11-27
+
+## Travel (16)
+
+- **Quiero viajar sin prisa.** — I want to travel without rushing. 🌎
+  - _Los domingos me gusta desayunar sin prisa._
+  - You said this one perfectly yourself.
+  - Added 2026-11-27
+- **Quiero relajarme y descansar en el camino.** — I want to relax and rest along the way. 🌎 [my mistake]
+  - _Paramos a comer en el camino._
+  - I said: ~~descanso mientras el camino~~
+  - "Along the way" = "en el camino".
+  - Added 2026-11-27
+- **No sé cuánto tiempo me quedaría.** — I don't know how long I'd stay. 🌎 [my mistake]
+  - _Si me gusta la ciudad, no sé cuánto tiempo me quedaría._
+  - I said: ~~cuánto tiempo me queda, me quedarías~~
+  - "Me quedaría" = I would stay. "Me queda" = I have left.
+  - Added 2026-11-27
+- **De ahí tomaría otro vuelo a Colombia.** — From there I'd take another flight to Colombia. 🌎 [bonus]
+  - _Llego a Lima y de ahí tomo un bus a Cusco._
+  - You asked what "de ahí" means: it's "from there".
+  - Added 2026-11-27
+- **¿Volarías directo de Australia a Santiago?** — Would you fly direct from Australia to Santiago? 🌎 [bonus]
+  - _¿Volarías directo o harías escala en Nueva Zelanda?_
+  - You didn't understand this one ("¿qué preguntaste?").
+  - Added 2026-11-27
+- **Tendría que volar de Sídney a Santiago.** — I'd have to fly from Sydney to Santiago. 🌎 [my mistake]
+  - _Para llegar a Cusco tendría que volar por Lima._
+  - I said: ~~tenías volver de Sydney~~
+  - "Volar" = to fly; "volver" = to come back. Also "tendría" (I'd have), not "tenías" (you had).
+  - Added 2026-11-27
+- **Chile queda más bien al sur.** — Chile is more down south. 🌎 [my mistake]
+  - _Medellín queda más bien al noroeste de Bogotá._
+  - I said: ~~Chile es demasiado central~~
+  - Use "quedar" for where a place is located.
+  - Added 2026-11-27
+- **Arrancaría por Chile.** — I'd start with Chile. 🇨🇴 [my mistake]
+  - _Si fuera a Europa, arrancaría por España._
+  - I said: ~~Arranquilla en~~
+  - "Arrancar por" = to start with. Very Colombian.
+  - Added 2026-11-27
+- **Mi plan es recorrer todo el continente, de norte a sur.** — My plan is to travel the whole continent, from north to south. 🌎 [my mistake]
+  - _Quiero recorrer toda la costa en moto._
+  - I said: ~~viajar de todo del norte por todo de continente~~
+  - "Recorrer" = to travel through / go all over a place.
+  - Added 2026-11-27
 - **La playa se ve hermosa hoy.** — The beach looks beautiful today. 🌎
   - _Te ves muy bien, ¿estás entrenando?_
   - "Se ve" = it looks.
@@ -371,8 +632,56 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Right after = justo después de. "Nochevieja" is Spain; in South America say "fin de año".
   - Added 2026-11-24
 
-## Work (2)
+## Work (13)
 
+- **¿Me permites revisar tu bolso?** — May I check your bag? 🌎 [bonus]
+  - _Antes de entrar, ¿me permites revisar la mochila?_
+  - Polite bag check line for security work.
+  - Added 2026-11-27
+- **Por favor, hagan la fila.** — Please line up / get in the queue. 🌎 [bonus]
+  - _Si quieren entrar, hagan la fila allá afuera._
+  - "Hacer la fila" = to queue. Useful at the door.
+  - Added 2026-11-27
+- **Te tengo que pedir que te vayas.** — I have to ask you to leave. 🌎 [bonus]
+  - _Señor, le tengo que pedir que se vaya, por favor._
+  - Firm but polite way to kick someone out. Note "que te vayas" uses subjunctive.
+  - Added 2026-11-27
+- **Ya no te puedo dejar entrar, estás muy borracho.** — I can't let you in anymore, you're too drunk. 🌎 [bonus]
+  - _Lo siento, pana, estás muy borracho, hoy no puedes entrar._
+  - Common at the door. Claude offered a drunk-guy scenario next time.
+  - Added 2026-11-27
+- **Mi amigo se quedó afuera, ¿lo puedes dejar entrar?** — My friend is stuck outside, can you let him in? 🌎 [bonus]
+  - _Mi novia se quedó afuera, ¿la puedes dejar entrar, porfa?_
+  - You asked Claude to repeat this ("¿Cómo?"). You'll hear it at the door all the time.
+  - Added 2026-11-27
+- **Estamos abiertos hasta las tres.** — We're open until three. 🌎 [my mistake]
+  - _Los viernes estamos abiertos hasta las cuatro._
+  - I said: ~~estamos abiertos a la, hasta a las tres~~
+  - Just "hasta las tres". Or keep it short: "Cerramos a las tres."
+  - Added 2026-11-27
+- **Lo siento, sin cédula no puede entrar.** — Sorry, he can't come in without ID. 🇨🇴 🇻🇪 🇵🇾 [my mistake]
+  - _Lo siento, parce, sin cédula no te puedo dejar entrar._
+  - I said: ~~sin celular no puede entrar~~
+  - "Celular" is your phone; "cédula" is the ID card. In Argentina they say "DNI" instead.
+  - Added 2026-11-27
+- **Bienvenidas, señoritas.** — Welcome, ladies (polite, professional). 🌎
+  - _Buenas noches, señoritas, bienvenidas. Pasen por aquí._
+  - More professional than "chicas". Use "señoras" for older women.
+  - Added 2026-11-27
+- **Que tengan una buena noche.** — Have a good night (to a group). 🌎 [my mistake]
+  - _Gracias por venir, que tengan una buena noche._
+  - I said: ~~Que tengas una buena noche (to two girls)~~
+  - "Que tengas" is for one person; for a group say "que tengan".
+  - Added 2026-11-27
+- **Bienvenidas, chicas. Pasen, pasen.** — Welcome, girls. Come in, come in. 🌎 [my mistake]
+  - _Bienvenidos, muchachos. Pasen, pasen, que ya empezó la música._
+  - I said: ~~Bienvenidas, chicas, pasa, pasa~~
+  - For a group it's "pasen" (ustedes), not "pasa" (tú).
+  - Added 2026-11-27
+- **¡Buenas noches, bienvenida! ¿Me muestras tu cédula, porfa?** — Good evening, welcome! Can you show me your ID, please? 🇨🇴
+  - _Antes de pasar, ¿me muestras tu cédula, porfa?_
+  - Classic line at the door. "Cédula" = ID card; "porfa" = casual "por favor".
+  - Added 2026-11-27
 - **No importa cómo lo hagan.** — It doesn't matter how they do it. 🌎
   - _No importa lo que digan, yo voy a seguir._
   - Added 2026-11-26
