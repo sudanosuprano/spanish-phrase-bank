@@ -12,8 +12,10 @@
 |---|---|
 | `phrases.json` | The master phrase bank. Don't edit by hand. |
 | `phrase-bank.md` | Backup document of every phrase, grouped by category. Open it any time. |
-| `site-url.txt` | Link to the website (works on phone and computer, signed in to claude.ai). |
+| `index.html`, `dialogues.json` | The website: https://sudanosuprano.github.io/spanish-phrase-bank/ |
 | `transcripts/` | Your raw conversation transcripts. |
 | `tools/Add-Phrases.ps1` | The script that merges new phrases and rebuilds the backup. |
 
-"Learned" ticks are saved on the website itself, so they sync between phone and computer.
+The website is public on GitHub Pages (repo `sudanosuprano/spanish-phrase-bank`), so it works any time, even with the PC off. Transcripts, quizzes and the processed-chats list stay on this PC only (git-ignored).
+
+"Learned" ticks are saved in the browser on each device (phone and computer keep their own).
