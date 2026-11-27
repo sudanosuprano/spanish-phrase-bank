@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spanish Phrase Bank</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B7353" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1613" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Frases">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+/* Layout: one narrow reading column; sticky header with tabs; phrase cards stack, practise card centred. */
+:root {
+  --bg: #EEF3F0;
+  --surface: #FFFFFF;
+  --fg: #13201B;
+  --muted: #5B6B64;
+  --line: #D3DED8;
+  --accent: #0B7353;
+  --accent-soft: #D6EFE5;
+  --mango: #B8650A;
+  --mango-soft: #FCEBD3;
+  --fix: #B42335;
+  --fix-soft: #F9E1E4;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0E1613; --surface: #16211D; --fg: #E4EEE9; --muted: #92A59C; --line: #26352F;
+  --accent: #46D19F; --accent-soft: #143A2D; --mango: #F2AE55; --mango-soft: #3A2A14;
+  --fix: #FF8A98; --fix-soft: #3D1A20; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0E1613; --surface: #16211D; --fg: #E4EEE9; --muted: #92A59C; --line: #26352F;
+  --accent: #46D19F; --accent-soft: #143A2D; --mango: #F2AE55; --mango-soft: #3A2A14;
+  --fix: #FF8A98; --fix-soft: #3D1A20; color-scheme: dark }
+
+* { box-sizing: border-box; }
+:root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.wrap { max-width: 760px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+.head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 14px 10px; flex-wrap: wrap; }
+h1 { font-family: var(--display); font-weight: 800; font-size: 1.45rem; letter-spacing: -0.01em; margin: 0; line-height: 1.1; }
+h1 small { display: block; font-family: var(--body); font-weight: 500; font-size: 0.78rem; color: var(--muted); letter-spacing: 0; margin-top: 3px; }
+.tabs { display: flex; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+.tabs button { border: 0; background: transparent; padding: 6px 14px; border-radius: 999px; font-weight: 600; font-size: 0.9rem; color: var(--muted); }
+.tabs button[aria-selected="true"] { background: var(--accent); color: var(--surface); }
+
+.controls { display: grid; gap: 8px; padding-block: 0 12px; }
+.search { width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.chips { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+.chips::-webkit-scrollbar { display: none; }
+.chip { flex: none; border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 4px 11px; font-size: 0.82rem; white-space: nowrap; }
+.chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.chip .n { color: var(--muted); font-variant-numeric: tabular-nums; margin-left: 4px; font-weight: 400; }
+
+main { padding-block: 16px 48px; }
+.status { color: var(--muted); font-size: 0.85rem; margin: 0 0 12px; font-variant-numeric: tabular-nums; }
+.list { display: grid; gap: 10px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
+.card.learned { opacity: 0.62; }
+.es { font-family: var(--display); font-weight: 600; font-size: 1.22rem; line-height: 1.25; margin: 0; overflow-wrap: anywhere; }
+.en { margin: 0; color: var(--fg); }
+.ex { margin: 4px 0 0; color: var(--muted); font-style: italic; }
+.said { margin: 4px 0 0; font-size: 0.88rem; color: var(--fix); }
+.said s { text-decoration-thickness: 1.5px; }
+.note { margin: 4px 0 0; font-size: 0.88rem; color: var(--muted); }
+.body { min-width: 0; grid-column: 1; }
+.meta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; font-size: 0.78rem; color: var(--muted); }
+.tag { border-radius: 6px; padding: 1px 7px; background: var(--bg); border: 1px solid var(--line); }
+.tag.fix { background: var(--fix-soft); color: var(--fix); border-color: transparent; font-weight: 600; }
+.tag.swap { background: var(--mango-soft); color: var(--mango); border-color: transparent; font-weight: 600; }
+.tag.new { background: var(--accent-soft); color: var(--accent); border-color: transparent; font-weight: 600; }
+.date { margin-left: auto; font-variant-numeric: tabular-nums; }
+.learn { grid-column: 2; grid-row: 1; align-self: start; border: 1px solid var(--line); background: transparent; border-radius: 999px; padding: 4px 10px; font-size: 0.78rem; color: var(--muted); white-space: nowrap; }
+.learn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.more { margin: 14px auto 0; display: block; border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 8px 18px; font-weight: 600; }
+.empty { text-align: center; color: var(--muted); padding: 40px 12px; }
+.empty code { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; color: var(--fg); }
+
+/* Practise */
+.prac-opts { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 14px; font-size: 0.88rem; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--surface); }
+.seg button { border: 0; background: transparent; padding: 5px 12px; font-weight: 600; font-size: 0.85rem; color: var(--muted); }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); }
+.prac-opts label { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); }
+.flash { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 28px 20px; min-height: 260px; display: grid; align-content: center; justify-items: center; text-align: center; gap: 10px; }
+.flash .dir { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.flash .q { font-family: var(--display); font-weight: 600; font-size: clamp(1.4rem, 5vw, 2rem); line-height: 1.2; margin: 0; text-wrap: balance; overflow-wrap: anywhere; }
+.flash .a { font-size: 1.1rem; margin: 6px 0 0; font-weight: 500; }
+.flash .ex { font-size: 0.95rem; max-width: 46ch; }
+.flash .hint { font-size: 0.8rem; color: var(--muted); }
+.btns { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 14px; }
+.btn { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 9px 18px; font-weight: 600; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.score { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 12px; font-variant-numeric: tabular-nums; }
+.sync { font-size: 0.75rem; color: var(--muted); }
+
+.tag.bonus { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+
+/* Dialogues */
+#dlg-chips { margin-bottom: 14px; }
+.dlg-head h2 { font-family: var(--display); font-weight: 800; font-size: 1.3rem; margin: 0 0 6px; text-wrap: balance; }
+.dlg-head p { margin: 0; color: var(--muted); max-width: 62ch; }
+.dlg-opts { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 14px 0; font-size: 0.88rem; color: var(--muted); }
+.dlg-opts label { display: inline-flex; gap: 6px; align-items: center; }
+.vocab { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 18px; }
+.vocab h3, .step h3 { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; font-weight: 600; }
+.vocab ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 4px 16px; font-size: 0.9rem; }
+.vocab b { font-weight: 600; }
+.vocab span { color: var(--muted); }
+.steps { display: grid; gap: 18px; }
+.step { display: grid; gap: 8px; }
+.side { display: grid; gap: 6px; max-width: 88%; }
+.side.them { justify-self: start; }
+.side.you { justify-self: end; }
+.who { font-size: 0.75rem; font-weight: 600; color: var(--muted); }
+.side.you .who { text-align: right; }
+.bubble { border-radius: 14px; padding: 9px 12px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 8px; align-items: start; }
+.them .bubble { background: var(--surface); border: 1px solid var(--line); border-bottom-left-radius: 4px; }
+.you .bubble { background: var(--accent-soft); border: 1px solid transparent; border-bottom-right-radius: 4px; }
+.bubble .l-es { margin: 0; font-weight: 500; overflow-wrap: anywhere; }
+.bubble .l-en { margin: 0; font-size: 0.85rem; color: var(--muted); grid-column: 1; }
+.bubble .l-note { margin: 2px 0 0; font-size: 0.8rem; color: var(--mango); grid-column: 1; }
+.bubble .fl { font-size: 0.8rem; }
+.speak { grid-column: 2; grid-row: 1; border: 0; background: transparent; padding: 0 2px; font-size: 1rem; line-height: 1.4; color: var(--muted); }
+.speak[aria-pressed="true"] { color: var(--accent); }
+.reveal { justify-self: end; }
+.bubble.playing { outline: 2px solid var(--accent); outline-offset: 1px; }
+.player { position: sticky; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); z-index: 4; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px; margin-bottom: 18px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12); }
+.player .btn { padding: 8px 16px; }
+.pl-status { font-size: 0.85rem; color: var(--muted); padding-right: 8px; min-width: 0; }
+.dlg-hide-en .l-en { display: none; }
+
+@media (max-width: 480px) {
+  .side { max-width: 100%; }
+  .es { font-size: 1.1rem; }
+  .date { margin-left: 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .card, .flash { transition: opacity 0.2s; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="head">
+      <h1>Mi banco de frases<small id="subtitle">Loading phrases…</small></h1>
+      <div class="tabs" role="tablist">
+        <button id="tab-browse" role="tab" aria-selected="true">Browse</button>
+        <button id="tab-practise" role="tab" aria-selected="false">Practise</button>
+        <button id="tab-dialogues" role="tab" aria-selected="false">Dialogues</button>
+      </div>
+    </div>
+    <div class="controls" id="controls">
+      <input id="q" class="search" type="search" placeholder="Search Spanish or English…" autocomplete="off">
+      <div class="chips" id="cat-chips" aria-label="Category"></div>
+      <div class="chips" id="country-chips" aria-label="Country and status"></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="view-browse">
+    <p class="status" id="status"></p>
+    <div class="list" id="list"></div>
+    <button class="more" id="more" hidden>Show more</button>
+  </section>
+
+  <section id="view-practise" hidden>
+    <div class="prac-opts">
+      <div class="seg" role="group" aria-label="Direction">
+        <button id="dir-es" aria-pressed="true">Spanish → English</button>
+        <button id="dir-en" aria-pressed="false">English → Spanish</button>
+      </div>
+      <label><input type="checkbox" id="incl-learned"> Include learned</label>
+      <label><input type="checkbox" id="newest-only"> Newest batch only</label>
+    </div>
+    <div class="flash" id="flash"></div>
+    <div class="btns" id="flash-btns"></div>
+    <p class="score" id="score"></p>
+  </section>
+
+  <section id="view-dialogues" hidden>
+    <div class="chips" id="dlg-chips" aria-label="Dialogue"></div>
+    <div id="dlg"></div>
+  </section>
+</main>
+
+<script>
+(function () {
+  var COUNTRIES = {
+    general: { flag: "\u{1F30E}", name: "General" },
+    CO: { flag: "\u{1F1E8}\u{1F1F4}", name: "Colombia" },
+    VE: { flag: "\u{1F1FB}\u{1F1EA}", name: "Venezuela" },
+    AR: { flag: "\u{1F1E6}\u{1F1F7}", name: "Argentina" },
+    PY: { flag: "\u{1F1F5}\u{1F1FE}", name: "Paraguay" }
+  };
+  var PAGE = 60;
+  var LS_KEY = "phrasebank.learned";
+
+  var phrases = [];
+  var learned = new Set();
+  var db = null;
+  var state = { q: "", cat: "All", country: "All", show: "All", shown: PAGE, tab: "browse" };
+  var prac = { dir: "es", queue: [], current: null, revealed: false, right: 0, again: 0, key: "" };
+
+  function $(id) { return document.getElementById(id); }
+  function h(tag, attrs, kids) {
+    var el = document.createElement(tag);
+    if (attrs) for (var k in attrs) {
+      if (k === "text") el.textContent = attrs[k];
+      else if (k === "class") el.className = attrs[k];
+      else if (k.slice(0, 2) === "on") el.addEventListener(k.slice(2), attrs[k]);
+      else el.setAttribute(k, attrs[k]);
+    }
+    (kids || []).forEach(function (c) { if (c) el.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
+    return el;
+  }
+  function norm(s) { return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+  function fmtDate(d) {
+    var p = (d || "").split("-");
+    if (p.length !== 3) return d || "";
+    var m = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+p[1] - 1];
+    return (+p[2]) + " " + m + " " + p[0];
+  }
+  function countriesOf(p) { var c = p.country; return Array.isArray(c) ? c : [c || "general"]; }
+  function flags(p) { return countriesOf(p).map(function (c) { return (COUNTRIES[c] || { flag: c }).flag; }).join(" "); }
+  function newestDate() { return phrases.reduce(function (m, p) { return p.added > m ? p.added : m; }, ""); }
+
+  // ---------- learned state (synced via the artifact store, cached locally) ----------
+  function loadLocal() {
+    try { var raw = localStorage.getItem(LS_KEY); if (raw) learned = new Set(JSON.parse(raw)); } catch (e) {}
+  }
+  function saveLocal() {
+    try { localStorage.setItem(LS_KEY, JSON.stringify(Array.from(learned))); } catch (e) {}
+  }
+  function connectDb() {
+    if (!window.claude || !window.claude.use) return;
+    window.claude.use("db").then(function (d) {
+      if (!d) return;
+      db = d;
+      db.collection("learned").onSnapshot(function (snap) {
+        if (snap.metadata.fromCache && snap.empty) return;
+        var next = new Set();
+        snap.docs.forEach(function (doc) { if (doc.exists) next.add(doc.id); });
+        learned = next; saveLocal(); renderAll();
+      }, function () { db = null; });
+    }).catch(function () {});
+  }
+  function setLearned(id, on) {
+    if (on) learned.add(id); else learned.delete(id);
+    saveLocal();
+    if (db) {
+      var ref = db.collection("learned").doc(id);
+      (on ? ref.set({ learned: true, at: new Date().toISOString().slice(0, 10) }) : ref.delete())
+        .catch(function () { /* stays saved on this device */ });
+    }
+  }
+
+  // ---------- filtering ----------
+  function matches(p, ignore) {
+    if (ignore !== "cat" && state.cat !== "All" && p.category !== state.cat) return false;
+    if (ignore !== "country" && state.country !== "All" && countriesOf(p).indexOf(state.country) === -1) return false;
+    if (state.show === "Not learned" && learned.has(p.id)) return false;
+    if (state.show === "Learned" && !learned.has(p.id)) return false;
+    if (state.show === "My mistakes" && p.type === "phrase") return false;
+    if (state.q) {
+      var hay = norm([p.es, p.en, p.example, p.youSaid, p.note, p.category].join(" "));
+      if (hay.indexOf(norm(state.q)) === -1) return false;
+    }
+    return true;
+  }
+  function sorted(list) {
+    return list.slice().sort(function (a, b) {
+      if (a.added !== b.added) return a.added < b.added ? 1 : -1;
+      return a.id < b.id ? 1 : -1;
+    });
+  }
+
+  // ---------- chips ----------
+  function chip(label, count, pressed, onclick) {
+    return h("button", { class: "chip", "aria-pressed": String(pressed), onclick: onclick },
+      [label, count == null ? null : h("span", { class: "n", text: String(count) })]);
+  }
+  function renderChips() {
+    var cats = {};
+    phrases.forEach(function (p) { if (matches(p, "cat")) cats[p.category] = (cats[p.category] || 0) + 1; });
+    var catNames = Object.keys(cats).sort();
+    if (state.cat !== "All" && catNames.indexOf(state.cat) === -1) catNames.push(state.cat);
+    var total = Object.keys(cats).reduce(function (s, k) { return s + cats[k]; }, 0);
+    var cc = $("cat-chips"); cc.textContent = "";
+    cc.appendChild(chip("All categories", total, state.cat === "All", function () { state.cat = "All"; state.shown = PAGE; renderAll(); }));
+    catNames.forEach(function (c) {
+      cc.appendChild(chip(c, cats[c] || 0, state.cat === c, function () { state.cat = state.cat === c ? "All" : c; state.shown = PAGE; renderAll(); }));
+    });
+
+    var ct = $("country-chips"); ct.textContent = "";
+    ct.appendChild(chip("All countries", null, state.country === "All", function () { state.country = "All"; state.shown = PAGE; renderAll(); }));
+    Object.keys(COUNTRIES).forEach(function (code) {
+      var label = COUNTRIES[code].flag + " " + COUNTRIES[code].name;
+      ct.appendChild(chip(label, null, state.country === code, function () { state.country = state.country === code ? "All" : code; state.shown = PAGE; renderAll(); }));
+    });
+    ["Not learned", "Learned", "My mistakes"].forEach(function (s) {
+      ct.appendChild(chip(s, null, state.show === s, function () { state.show = state.show === s ? "All" : s; state.shown = PAGE; renderAll(); }));
+    });
+  }
+
+  // ---------- browse ----------
+  function card(p, newest) {
+    var isL = learned.has(p.id);
+    var body = h("div", { class: "body" }, [
+      h("p", { class: "es", lang: "es", text: p.es }),
+      h("p", { class: "en", text: p.en }),
+      h("p", { class: "ex", lang: "es", text: p.example }),
+      p.youSaid ? h("p", { class: "said" }, ["You said: ", h("s", { lang: "es", text: p.youSaid })]) : null,
+      p.note ? h("p", { class: "note", text: p.note }) : null
+    ]);
+    var btn = h("button", { class: "learn", "aria-pressed": String(isL), onclick: function () { setLearned(p.id, !learned.has(p.id)); renderAll(); } },
+      [isL ? "✓ Learned" : "Mark learned"]);
+    var meta = h("div", { class: "meta" }, [
+      h("span", { class: "tag", text: flags(p) + " " + countriesOf(p).map(function (c) { return (COUNTRIES[c] || { name: c }).name; }).join(", ") }),
+      h("span", { class: "tag", text: p.category }),
+      p.type === "fix" ? h("span", { class: "tag fix", text: p.times > 1 ? "My mistake ×" + p.times : "My mistake" }) : null,
+      p.type === "swap" ? h("span", { class: "tag swap", text: "Not Spain/Mexico" }) : null,
+      p.type === "bonus" ? h("span", { class: "tag bonus", text: "Bonus" }) : null,
+      p.added === newest ? h("span", { class: "tag new", text: "New" }) : null,
+      h("span", { class: "date", text: fmtDate(p.added) })
+    ]);
+    return h("article", { class: "card" + (isL ? " learned" : "") }, [body, btn, meta]);
+  }
+  function renderBrowse() {
+    var list = $("list"); list.textContent = "";
+    var res = sorted(phrases.filter(function (p) { return matches(p); }));
+    var newest = newestDate();
+    $("status").textContent = res.length === phrases.length
+      ? res.length + " phrases, newest first"
+      : res.length + " of " + phrases.length + " phrases";
+    if (!phrases.length) {
+      list.appendChild(h("div", { class: "empty" }, ["No phrases yet. After a Spanish conversation, run ", h("code", { text: "/spanish" }), " in Claude Code and paste the transcript."]));
+    } else if (!res.length) {
+      list.appendChild(h("div", { class: "empty", text: "Nothing matches. Try a different search or clear a filter." }));
+    }
+    res.slice(0, state.shown).forEach(function (p) { list.appendChild(card(p, newest)); });
+    $("more").hidden = res.length <= state.shown;
+    $("more").textContent = "Show more (" + (res.length - state.shown) + " left)";
+  }
+
+  // ---------- practise ----------
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function poolKey() { return [state.q, state.cat, state.country, state.show, $("incl-learned").checked, $("newest-only").checked, phrases.length].join("|"); }
+  function buildQueue() {
+    var newest = newestDate();
+    var pool = phrases.filter(function (p) {
+      if (!matches(p)) return false;
+      if (!$("incl-learned").checked && learned.has(p.id)) return false;
+      if ($("newest-only").checked && p.added !== newest) return false;
+      return true;
+    });
+    prac.queue = shuffle(pool.slice());
+    prac.right = 0; prac.again = 0; prac.key = poolKey();
+    nextCard();
+  }
+  function nextCard() { prac.current = prac.queue.shift() || null; prac.revealed = false; renderPractise(); }
+  function renderPractise() {
+    if (prac.key !== poolKey()) { buildQueue(); return; }
+    var f = $("flash"), b = $("flash-btns"); f.textContent = ""; b.textContent = "";
+    var p = prac.current;
+    if (!p) {
+      var done = prac.right + prac.again > 0;
+      f.appendChild(h("p", { class: "q", text: done ? "¡Listo!" : "No cards here" }));
+      f.appendChild(h("p", { class: "hint", text: done
+        ? "You got " + prac.right + " right first time. Go again to repeat the set."
+        : "Your filters leave nothing to practise. Clear a filter, or tick “Include learned”." }));
+      b.appendChild(h("button", { class: "btn primary", onclick: buildQueue, text: "Start again" }));
+      $("score").textContent = "";
+      return;
+    }
+    var esFirst = prac.dir === "es";
+    f.appendChild(h("span", { class: "dir", text: (esFirst ? "What does this mean?" : "Say it in Spanish") + " · " + flags(p) + " " + p.category }));
+    f.appendChild(h("p", { class: "q", lang: esFirst ? "es" : "en", text: esFirst ? p.es : p.en }));
+    if (prac.revealed) {
+      f.appendChild(h("p", { class: "a", lang: esFirst ? "en" : "es", text: esFirst ? p.en : p.es }));
+      f.appendChild(h("p", { class: "ex", lang: "es", text: p.example }));
+      if (p.youSaid) f.appendChild(h("p", { class: "said" }, ["You once said: ", h("s", { text: p.youSaid })]));
+      b.appendChild(h("button", { class: "btn", onclick: function () { prac.again++; prac.queue.splice(Math.min(3, prac.queue.length), 0, p); nextCard(); }, text: "Again" }));
+      b.appendChild(h("button", { class: "btn primary", onclick: function () { prac.right++; nextCard(); }, text: "Got it" }));
+      b.appendChild(h("button", { class: "btn", onclick: function () { setLearned(p.id, true); prac.right++; prac.key = poolKey(); nextCard(); }, text: "Mark learned" }));
+    } else {
+      f.appendChild(h("p", { class: "hint", text: "Say your answer out loud, then check." }));
+      b.appendChild(h("button", { class: "btn primary", id: "reveal", onclick: function () { prac.revealed = true; renderPractise(); }, text: "Show answer" }));
+    }
+    $("score").textContent = prac.queue.length + " left · " + prac.right + " got it · " + prac.again + " again";
+  }
+
+  // ---------- dialogues ----------
+  var dlgs = [];
+  var dlg = { sel: 0, hideEn: false, practise: false, shown: {} };
+  var tts = null;          // Claude's voice, where this view offers it
+  var ttsOff = false;      // the viewer turned reading aloud off: respect it, no fallback
+  var webSpeech = ("speechSynthesis" in window) && typeof SpeechSynthesisUtterance === "function";
+  var player = { state: "idle", cur: null, label: "", via: null };
+
+  function canSpeak() { return !ttsOff && (!!tts || webSpeech); }
+
+  function connectTts() {
+    if (!window.claude || !window.claude.use) return;
+    window.claude.use("tts").then(function (t) {
+      if (!t) return;
+      tts = t;
+      t.onLine(function (e) { if (e.id) setCur(e.id); });
+      t.onState(function (e) {
+        if (player.via !== "tts") return;
+        if (e.state === "idle") {
+          if (e.reason === "not_granted") { ttsOff = true; tts = null; }
+          if (e.reason === "unavailable") { tts = null; }
+          setPlayer("idle");
+        } else setPlayer(e.state === "starting" ? "speaking" : e.state);
+      });
+      if (state.tab === "dialogues") renderDialogues();
+    }).catch(function () {});
+  }
+
+  // Phone fallback: the browser's own Spanish voice, preferring Latin American accents.
+  function pickWebVoice() {
+    var vs = window.speechSynthesis.getVoices().filter(function (v) { return /^es/i.test(v.lang); });
+    var prefs = ["es-CO", "es-419", "es-US", "es-MX", "es-AR", "es-VE", "es-CL", "es-PE"];
+    for (var i = 0; i < prefs.length; i++) {
+      var hit = vs.filter(function (v) { return v.lang.replace("_", "-").toLowerCase() === prefs[i].toLowerCase(); });
+      if (hit.length) { return hit.sort(function (a, b) { return (/natural|neural|premium|enhanced|google/i.test(b.name) ? 1 : 0) - (/natural|neural|premium|enhanced|google/i.test(a.name) ? 1 : 0); })[0]; }
+    }
+    return vs[0] || null;
+  }
+  if (webSpeech) { try { window.speechSynthesis.getVoices(); window.speechSynthesis.onvoiceschanged = function () {}; } catch (e) { webSpeech = false; } }
+
+  function setCur(id) {
+    player.cur = id;
+    var els = document.querySelectorAll(".bubble.playing");
+    for (var i = 0; i < els.length; i++) els[i].classList.remove("playing");
+    if (!id) return;
+    var el = document.querySelector('[data-line="' + id + '"]');
+    if (el) {
+      el.classList.add("playing");
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      el.scrollIntoView({ block: "center", behavior: reduce ? "auto" : "smooth" });
+      var step = el.getAttribute("data-step");
+      player.label = step || "";
+    }
+    updatePlayerUI();
+  }
+  function setPlayer(s) {
+    player.state = s;
+    if (s === "idle") { player.via = null; setCur(null); }
+    updatePlayerUI();
+  }
+  function updatePlayerUI() {
+    var main = $("pl-main"), stop = $("pl-stop"), st = $("pl-status");
+    if (!main) return;
+    main.textContent = player.state === "speaking" ? "⏸ Pause" : player.state === "paused" ? "▶ Resume" : "▶ Play the whole conversation";
+    stop.hidden = player.state === "idle";
+    st.textContent = player.state === "idle" ? "" : (player.state === "paused" ? "Paused" : "Playing") + (player.label ? " · " + player.label : "");
+    var btns = document.querySelectorAll(".speak");
+    for (var i = 0; i < btns.length; i++) {
+      var on = btns[i].getAttribute("data-for") === player.cur && player.state !== "idle";
+      btns[i].setAttribute("aria-pressed", String(on));
+    }
+  }
+
+  // lines: [{id, text, who}]
+  function playLines(lines) {
+    stopPlayback(true);
+    if (tts) {
+      player.via = "tts";
+      setPlayer("speaking");
+      tts.speak(lines.map(function (l) {
+        return { text: l.text, id: l.id, language: "es-CO", voice: l.who === "them" ? "airy" : "buttery" };
+      }), { language: "es-CO", rate: 1 }).catch(function (err) {
+        if (!err) return;
+        if (err.code === "not_granted") { ttsOff = true; tts = null; setPlayer("idle"); renderDialogues(); }
+        else if (err.code !== "stopped") { setPlayer("idle"); }
+      });
+      return;
+    }
+    if (!webSpeech || ttsOff) return;
+    var syn = window.speechSynthesis, v = pickWebVoice();
+    syn.cancel();
+    player.via = "web";
+    lines.forEach(function (l, i) {
+      var u = new SpeechSynthesisUtterance(l.text);
+      u.lang = v ? v.lang : "es-US";
+      if (v) u.voice = v;
+      u.rate = 1;
+      u.pitch = l.who === "them" ? 1.12 : 0.9;   // two different-sounding speakers
+      u.onstart = function () { if (player.via === "web") setCur(l.id); };
+      if (i === lines.length - 1) {
+        u.onend = u.onerror = function () { if (player.via === "web") setPlayer("idle"); };
+      }
+      syn.speak(u);
+    });
+    setPlayer("speaking");
+  }
+  function pausePlayback() {
+    if (player.via === "tts" && tts) tts.pause().catch(function () {});
+    else if (player.via === "web") { window.speechSynthesis.pause(); setPlayer("paused"); }
+  }
+  function resumePlayback() {
+    if (player.via === "tts" && tts) tts.resume().catch(function () {});
+    else if (player.via === "web") { window.speechSynthesis.resume(); setPlayer("speaking"); }
+  }
+  function stopPlayback(quiet) {
+    var via = player.via;
+    player.via = null;
+    if (via === "tts" && tts) tts.stop().catch(function () {});
+    if (via === "web") window.speechSynthesis.cancel();
+    if (!quiet) setPlayer("idle");
+  }
+  function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+  function playWhole() {
+    var d = dlgs[dlg.sel], lines = [];
+    d.steps.forEach(function (s, i) {
+      var ti = s.them.indexOf(pick(s.them)), yi = s.you.indexOf(pick(s.you));
+      lines.push({ id: "s" + i + "-t" + ti, text: s.them[ti].es, who: "them" });
+      lines.push({ id: "s" + i + "-y" + yi, text: s.you[yi].es, who: "you" });
+    });
+    if (dlg.practise) { dlg.shown = {}; d.steps.forEach(function (s, i) { dlg.shown[i] = true; }); renderDialogues(); }
+    playLines(lines);
+  }
+
+  function bubble(line, id, stepLabel, who) {
+    var btn = null;
+    if (canSpeak()) {
+      btn = h("button", { class: "speak", "data-for": id, "aria-pressed": "false", "aria-label": "Play this line", title: "Play this line" }, ["\u{1F50A}"]);
+      btn.addEventListener("click", function () {
+        if (player.cur === id && player.state !== "idle") { stopPlayback(); return; }
+        playLines([{ id: id, text: line.es, who: who }]);
+      });
+    }
+    return h("div", { class: "bubble", "data-line": id, "data-step": stepLabel }, [
+      h("p", { class: "l-es", lang: "es" }, [line.es + "  ", h("span", { class: "fl", text: flags(line) })]),
+      btn,
+      h("p", { class: "l-en", text: line.en }),
+      line.note ? h("p", { class: "l-note", text: line.note }) : null
+    ]);
+  }
+  function renderDialogues() {
+    var chips = $("dlg-chips"), box = $("dlg");
+    chips.textContent = ""; box.textContent = "";
+    if (!dlgs.length) { box.appendChild(h("div", { class: "empty", text: "No dialogues yet." })); return; }
+    chips.hidden = dlgs.length < 2;
+    dlgs.forEach(function (d, i) {
+      chips.appendChild(chip(d.title, null, dlg.sel === i, function () { stopPlayback(); dlg.sel = i; dlg.shown = {}; renderDialogues(); }));
+    });
+    var d = dlgs[dlg.sel];
+    box.className = dlg.hideEn ? "dlg-hide-en" : "";
+    box.appendChild(h("div", { class: "dlg-head" }, [h("h2", { text: d.title }), h("p", { text: d.intro })]));
+
+    var en = h("input", { type: "checkbox", id: "dlg-en" }); en.checked = !dlg.hideEn;
+    en.addEventListener("change", function () { dlg.hideEn = !en.checked; renderDialogues(); });
+    var pr = h("input", { type: "checkbox", id: "dlg-pr" }); pr.checked = dlg.practise;
+    pr.addEventListener("change", function () { dlg.practise = pr.checked; dlg.shown = {}; renderDialogues(); });
+    box.appendChild(h("div", { class: "dlg-opts" }, [
+      h("label", null, [en, "Show English"]),
+      h("label", null, [pr, "Practise: hide my lines"])
+    ]));
+
+    if (d.vocab && d.vocab.length) {
+      box.appendChild(h("div", { class: "vocab" }, [
+        h("h3", { text: "Words you'll hear" }),
+        h("ul", null, d.vocab.map(function (v) {
+          return h("li", null, [h("b", { lang: "es", text: v.es }), " ", h("span", { text: "· " + v.en + " " + flags(v) })]);
+        }))
+      ]));
+    }
+
+    var steps = h("div", { class: "steps" });
+    d.steps.forEach(function (s, i) {
+      var them = h("div", { class: "side them" }, [h("span", { class: "who", text: "Barista · " + s.label })]
+        .concat(s.them.map(function (l, j) { return bubble(l, "s" + i + "-t" + j, s.label, "them"); })));
+      var youKids = [h("span", { class: "who", text: "You (any of these)" })];
+      if (dlg.practise && !dlg.shown[i]) {
+        youKids.push(h("button", { class: "btn reveal", onclick: function () { dlg.shown[i] = true; renderDialogues(); }, text: "Say your answer, then tap to check" }));
+      } else {
+        youKids = youKids.concat(s.you.map(function (l, j) { return bubble(l, "s" + i + "-y" + j, s.label, "you"); }));
+      }
+      steps.appendChild(h("div", { class: "step" }, [them, h("div", { class: "side you" }, youKids)]));
+    });
+    box.appendChild(steps);
+
+    if (canSpeak()) {
+      var bar = h("div", { class: "player" }, [
+        h("button", { class: "btn primary", id: "pl-main", onclick: function () {
+          if (player.state === "speaking") pausePlayback();
+          else if (player.state === "paused") resumePlayback();
+          else playWhole();
+        } }),
+        h("button", { class: "btn", id: "pl-stop", onclick: function () { stopPlayback(); }, text: "■ Stop" }),
+        h("span", { class: "pl-status", id: "pl-status" })
+      ]);
+      box.insertBefore(bar, box.children[2]);
+    } else {
+      box.insertBefore(h("p", { class: "note", text: "Audio isn't available in this app view. Open the link in Chrome or Safari on your phone to hear it." }), box.children[2]);
+    }
+    if (player.cur) setCur(player.cur); else updatePlayerUI();
+  }
+
+  // ---------- shell ----------
+  function renderAll() {
+    renderChips();
+    if (state.tab === "browse") renderBrowse(); else if (state.tab === "practise") renderPractise(); else renderDialogues();
+    var nL = phrases.filter(function (p) { return learned.has(p.id); }).length;
+    $("subtitle").textContent = phrases.length + " phrases · " + nL + " learned" + (db ? "" : " · saved on this device");
+  }
+  function setTab(t) {
+    state.tab = t;
+    $("tab-browse").setAttribute("aria-selected", String(t === "browse"));
+    $("tab-practise").setAttribute("aria-selected", String(t === "practise"));
+    $("view-browse").hidden = t !== "browse";
+    $("tab-dialogues").setAttribute("aria-selected", String(t === "dialogues"));
+    $("view-practise").hidden = t !== "practise";
+    $("view-dialogues").hidden = t !== "dialogues";
+    $("controls").hidden = t === "dialogues";
+    renderAll();
+  }
+  function setDir(d) {
+    prac.dir = d;
+    $("dir-es").setAttribute("aria-pressed", String(d === "es"));
+    $("dir-en").setAttribute("aria-pressed", String(d === "en"));
+    prac.revealed = false; renderPractise();
+  }
+
+  $("tab-browse").addEventListener("click", function () { setTab("browse"); });
+  $("tab-practise").addEventListener("click", function () { setTab("practise"); });
+  $("tab-dialogues").addEventListener("click", function () { setTab("dialogues"); });
+  $("dir-es").addEventListener("click", function () { setDir("es"); });
+  $("dir-en").addEventListener("click", function () { setDir("en"); });
+  $("incl-learned").addEventListener("change", buildQueue);
+  $("newest-only").addEventListener("change", buildQueue);
+  $("more").addEventListener("click", function () { state.shown += PAGE; renderBrowse(); });
+  var t;
+  $("q").addEventListener("input", function (e) { clearTimeout(t); t = setTimeout(function () { state.q = e.target.value.trim(); state.shown = PAGE; renderAll(); }, 120); });
+  document.addEventListener("keydown", function (e) {
+    if (state.tab !== "practise" || e.target.tagName === "INPUT") return;
+    if (e.key === " " || e.key === "Enter") { var r = $("reveal"); if (r) { e.preventDefault(); r.click(); } }
+  });
+
+  loadLocal();
+  connectTts();
+  fetch("dialogues.json", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (data) { dlgs = data; if (state.tab === "dialogues") renderDialogues(); })
+    .catch(function () { $("tab-dialogues").hidden = true; });
+  fetch("phrases.json", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (data) { phrases = data; renderAll(); connectDb(); })
+    .catch(function () {
+      $("subtitle").textContent = "Couldn’t load phrases.json";
+      $("list").textContent = "";
+      $("list").appendChild(h("div", { class: "empty", text: "The phrase file didn’t load. Ask Claude to republish the phrase bank site." }));
+    });
+})();
+</script>
+</body>
+</html>

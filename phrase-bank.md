@@ -1,0 +1,383 @@
+# Spanish Phrase Bank
+
+Backup copy. 83 phrases (46 from my own mistakes). Last updated 2026-11-27.
+Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
+
+## Café (14)
+
+- **¡Que lo disfrute!** — Enjoy! 🌎 [bonus]
+  - _¡Gracias, igualmente!_
+  - What staff say as you leave. Reply "¡Gracias, igualmente!"
+  - Added 2026-11-27
+- **En un momentico sale.** — It'll be out in just a moment. 🇨🇴 [bonus]
+  - _Espérame un momentico, ya vuelvo._
+  - Colombians love "-ico": momentico, ratico, cafecito.
+  - Added 2026-11-27
+- **¿Tienen wifi? ¿Cuál es la clave?** — Do you have wifi? What's the password? 🌎 [bonus]
+  - _Perdón, ¿cuál es la clave del wifi?_
+  - "Clave" or "contraseña" = password.
+  - Added 2026-11-27
+- **Disculpe, yo lo pedí sin azúcar.** — Excuse me, I ordered it without sugar. 🌎 [bonus]
+  - _Disculpe, yo pedí la hamburguesa sin cebolla._
+  - From the café dialogue: politely fixing a wrong order.
+  - Added 2026-11-27
+- **¿Puedo pagar con el celular?** — Can I pay with my phone? 🌎 [bonus]
+  - _¿Puedo pagar con tarjeta?_
+  - From the café dialogue. "Celular" is South American; "móvil" is Spain.
+  - Added 2026-11-27
+- **¿Le incluyo la propina?** — Shall I include the tip? 🇨🇴 [bonus]
+  - _Sí, claro, inclúyala._
+  - Very common question when paying in Colombia. The tip is optional.
+  - Added 2026-11-27
+- **¿A nombre de quién?** — What name is it under? 🌎 [bonus]
+  - _La reserva está a nombre de Josh._
+  - The barista will ask you this.
+  - Added 2026-11-27
+- **¿Para tomar aquí o para llevar?** — To have here or to go? 🌎 [bonus]
+  - _Para llevar, por favor, que voy de afán._
+  - The barista will ask you this. "Ir de afán" (CO) = to be in a rush.
+  - Added 2026-11-27
+- **Sin azúcar, gracias.** — No sugar, thanks. 🌎 [bonus]
+  - _Un jugo de mora sin azúcar, por favor._
+  - From the café dialogue.
+  - Added 2026-11-27
+- **Mediano, con leche de avena, si tienen.** — Medium, with oat milk if you have it. 🌎 [bonus]
+  - _Con leche deslactosada, si tienen._
+  - From the café dialogue.
+  - Added 2026-11-27
+- **Hola, ¿me das un café con leche, por favor?** — Hi, can I have a milky coffee, please? 🌎 [bonus]
+  - _¿Me das la cuenta, por favor?_
+  - From the café dialogue.
+  - Added 2026-11-27
+- **¡Buenas! ¿Me regala un tinto, por favor?** — Hi! Can I get a black coffee, please? 🇨🇴 [bonus]
+  - _Buenas, ¿me regala un agua con gas?_
+  - From the café dialogue. "¿Me regala…?" is how Colombians politely ask for things in shops. You still pay!
+  - Added 2026-11-27
+- **Mi mamá compró un helado de dulce de leche.** — My mum bought a dulce de leche ice cream. 🌎 [my mistake]
+  - _¿Me da un helado de dulce de leche, por favor?_
+  - I said: ~~leche de dulce… ice cream~~
+  - Ice cream = helado. "Mamá" sounds more natural than "madre" when talking about your own mum.
+  - Added 2026-11-27
+- **¿Te provoca un tinto?** — Do you feel like a coffee? (tinto = black coffee in Colombia) 🇨🇴 🇻🇪
+  - _¿Te provoca ir a comer algo después del gym?_
+  - "¿Te provoca…?" = do you feel like…? Very Colombian and Venezuelan. In Argentina you'd say "¿Tenés ganas de…?"
+  - Added 2026-11-27
+
+## Directions (6)
+
+- **¿Podemos hablar mientras voy en bici?** — Can we talk while I ride my bike? 🌎 [my mistake]
+  - _Escucho podcasts mientras voy en bici._
+  - I said: ~~podemos hablar mientras vis, viso~~
+  - Added 2026-11-27
+- **Voy en bici a la casa.** — I'm riding my bike home. 🌎 [my mistake]
+  - _Voy en bici al gym todos los días._
+  - I said: ~~estoy andar, andando. I'm riding my bike~~
+  - "Andar" is walking. Riding a bike = ir en bici / montar bicicleta.
+  - Added 2026-11-27
+- **¡Ya llegué!** — I'm here! / I've arrived! 🌎 [my mistake]
+  - _¡Ya llegué! ¿Dónde estás?_
+  - I said: ~~claro que esto llegó~~
+  - Added 2026-11-24
+- **Ya casi llego.** — I'm almost there. 🌎
+  - _Ya casi llego, pide algo para mí._
+  - Added 2026-11-24
+- **Voy a una playa muy cerca de aquí, a unos cinco minutos en carro.** — I'm going to a beach really close by, about five minutes by car. 🌎 [my mistake]
+  - _El gym está a diez minutos caminando._
+  - I said: ~~la playa muy cercana de aquí… cinco minutos de carro~~
+  - "Cerca de aquí" (not cercana de). Distance is "a X minutos en carro / caminando". "Carro" is South American; "coche" is Spain.
+  - Added 2026-11-24
+- **Acabo de llegar a la casa.** — I just got home. 🌎 [my mistake]
+  - _Acabo de llegar al gym, te llamo después._
+  - I said: ~~acabó de llegar / acabo de llegar en la casa / I just arrived~~
+  - Stress is a-CA-bo. "Acabó" means "he finished". And it's "llegar a", not "llegar en".
+  - Added 2026-11-22 — made this mistake 3 times (last 2026-11-27)
+
+## Everyday sayings (20)
+
+- **Que te mejores de la gripa.** — Hope you get over the flu. 🇨🇴
+  - _Me dio gripa y no pude ir a entrenar._
+  - "Gripa" in Colombia; "gripe" in most other countries.
+  - Added 2026-11-27
+- **Vamos por partes.** — Let's break it down / one step at a time. 🌎
+  - _Es mucha información, vamos por partes._
+  - Added 2026-11-27
+- **No pasa nada.** — No worries / it's fine. 🌎
+  - _Perdón por llegar tarde. Tranqui, no pasa nada._
+  - Added 2026-11-27
+- **¿Por qué estás tan bravo?** — Why are you so angry? 🇨🇴 [instead of Spain/Mexico slang]
+  - _No te pongas bravo, era un chiste._
+  - I said: ~~enfadado~~
+  - "Enfadado" is Spain. In Colombia "bravo", elsewhere in South America "enojado".
+  - Added 2026-11-26
+- **¿Qué te pasa?** — What's wrong? / What's up with you? 🌎
+  - _¿Qué te pasa? Estás muy callado hoy._
+  - Tone matters: worried = "what's wrong?", angry = "what's your problem?".
+  - Added 2026-11-26
+- **Voy a escribir las palabras que no sé para aprenderlas.** — I'm going to write down the words I don't know so I can learn them. 🌎 [my mistake]
+  - _Voy a ahorrar para viajar a Colombia._
+  - I said: ~~voy a tapear frases y palabras que no lo sé por aprender~~
+  - "Tapear" means going out for tapas in Spain. "Para" = in order to. No "lo" in "que no sé".
+  - Added 2026-11-26
+- **Es la primera vez que la veo.** — It's the first time I've seen it. 🌎
+  - _Es la primera vez que vengo a este restaurante._
+  - Added 2026-11-26
+- **Ahora veo películas sin subtítulos; aprendí a quitarlos.** — Now I watch films without subtitles; I learned to turn them off. 🌎 [my mistake]
+  - _Las notificaciones me distraen, voy a apagarlas._
+  - I said: ~~aprendí ellos a turn them off~~
+  - The pronoun sticks to the end of the verb: quitarlos, apagarlos.
+  - Added 2026-11-26
+- **Haré lo que sea por mi familia.** — I'll do whatever it takes for my family. 🌎
+  - _Haría lo que sea por salir del 9 a 5._
+  - Added 2026-11-26
+- **¡Dale, nos vemos!** — OK, see you! 🌎 [instead of Spain/Mexico slang]
+  - _¿A las ocho en el café? Dale._
+  - I said: ~~¡Vale!~~
+  - "Vale" is Spain. In South America say "dale" (or "listo" in Colombia). Claude said "vale" to you on 26 Nov; don't copy it.
+  - Added 2026-11-26
+- **Ojo con eso.** — Watch out for that / careful with that. 🌎
+  - _Ojo con los carros cuando vas en bici._
+  - Added 2026-11-24
+- **Lo terminamos más tarde, ahora tengo que comer algo.** — Let's finish this later, I have to eat something now. 🌎 [my mistake]
+  - _Lo terminamos mañana, ya estoy cansado._
+  - I said: ~~estamos que última esta conversación… necesito tomar algo de comida~~
+  - Added 2026-11-24
+- **Tengo dos metas más.** — I have two more goals. 🌎 [my mistake]
+  - _Necesito dos días más para terminar._
+  - I said: ~~tengo dos más metas~~
+  - "Más" goes after the noun: dos metas más.
+  - Added 2026-11-24
+- **Voy a intentar practicar todos los días, o mejor aún, dos veces al día.** — I'm going to try to practise every day, or even better, twice a day. 🌎 [my mistake]
+  - _Entreno cuatro veces a la semana, o mejor aún, cinco._
+  - I said: ~~voy a intentar practico… or even better~~
+  - Even better = mejor aún. After "intentar", use the infinitive (practicar).
+  - Added 2026-11-24
+- **Hablar es la mejor manera de mejorar.** — Speaking is the best way to improve. 🌎 [my mistake]
+  - _Viajar es la mejor manera de aprender un idioma._
+  - I said: ~~hablando es la… lo mejor manera~~
+  - Use the infinitive as the subject (hablar), not the -ando form like English "speaking".
+  - Added 2026-11-24
+- **Esta conversación me ayuda mucho.** — This conversation really helps me. 🌎 [my mistake]
+  - _Hablar contigo me ayuda mucho._
+  - I said: ~~esa conversación se me ayuda mucho~~
+  - No "se". And "esta" = this one (now), "esa" = that one.
+  - Added 2026-11-24
+- **En esa época de mi vida solo pensaba en el gym.** — At that time in my life, all I thought about was the gym. 🌎 [my mistake]
+  - _En esa época vivía con mis papás._
+  - I said: ~~in that time de mi vida~~
+  - "At that time in my life" = en esa época de mi vida.
+  - Added 2026-11-24
+- **¿Lo dejamos aquí por hoy?** — Shall we leave it there for today? 🌎
+  - _Estoy mamado, ¿lo dejamos aquí por hoy?_
+  - Added 2026-11-22
+- **¿Puedes repetir todo eso, por favor?** — Can you repeat all of that, please? 🌎 [my mistake]
+  - _No te oí bien, ¿puedes repetir eso?_
+  - I said: ~~puedes repetir todo de esto~~
+  - No "de", and no "otra vez" needed: repetir already means "say it again".
+  - Added 2026-11-22 — made this mistake 2 times (last 2026-11-24)
+- **Perdón, se me cortó.** — Sorry, you cut out / I lost you. 🌎
+  - _¿Me escuchas? Se me cortó la llamada._
+  - Added 2026-11-22
+
+## Food & cooking (9)
+
+- **Te va a quedar una cena brutal.** — Your dinner is going to turn out amazing. 🌎
+  - _Con esa salsa, el pollo te va a quedar brutal._
+  - "Quedar" = to turn out. "Brutal" = amazing.
+  - Added 2026-11-22
+- **En mi familia comen de todo.** — My family eats everything (not picky at all). 🌎
+  - _Tranquilo, yo como de todo._
+  - Added 2026-11-22
+- **Lo único es que no les gusta la comida picante.** — The only thing is they don't like spicy food. 🌎 [my mistake]
+  - _Me encanta el plan, lo único es que no tengo plata._
+  - I said: ~~Solo la comida picante no le gusta~~
+  - "Lo único es que…" is a really useful way to add a catch to anything.
+  - Added 2026-11-22
+- **Puedo comprar una salsa de piri piri que no sea picante.** — I can buy a piri piri sauce that isn't spicy. 🌎
+  - _Busco un restaurante que no sea muy caro._
+  - Added 2026-11-22
+- **Mi familia odia la comida picante.** — My family hates spicy food. 🌎 [my mistake]
+  - _Mi hermano odia madrugar._
+  - I said: ~~mi familia hates…~~
+  - Hates = odia.
+  - Added 2026-11-22
+- **Voy a probar una receta nueva que se llama pollo portugués.** — I'm going to try a new recipe called Portuguese chicken. 🌎 [my mistake]
+  - _Este fin de semana quiero probar una receta nueva._
+  - I said: ~~voy a intentar un recipe nueve~~
+  - Recipe = receta. "Nueve" is the number 9; "new" is "nueva". "Probar" sounds more natural than "intentar" for trying a recipe.
+  - Added 2026-11-22
+- **También voy a hacer ahuyama al horno.** — I'm also going to roast some pumpkin. 🇨🇴 🇻🇪
+  - _La sopa de ahuyama de mi abuela es la mejor._
+  - Pumpkin = ahuyama in Colombia and Venezuela (calabaza or zapallo elsewhere).
+  - Added 2026-11-22
+- **Voy a cocinar un pollo entero.** — I'm going to cook a whole chicken. 🌎 [my mistake]
+  - _Compré un pollo entero para hacerlo al horno._
+  - I said: ~~todo de pollo, a whole chicken~~
+  - "A whole chicken" = un pollo entero.
+  - Added 2026-11-22
+- **Esta noche voy a cocinar la cena para toda la familia.** — Tonight I'm cooking dinner for the whole family. 🌎
+  - _El domingo voy a cocinar para toda la familia._
+  - Added 2026-11-22
+
+## Going out / friends (7)
+
+- **¿Qué te provoca hacer hoy?** — What do you feel like doing today? 🇨🇴 🇻🇪 [instead of Spain/Mexico slang]
+  - _¿Qué te provoca almorzar?_
+  - I said: ~~¿Qué te apetece hacer?~~
+  - Claude said "apetecer" to you (26 Nov). That's Spain. Use "¿qué te provoca…?" (CO/VE) or "¿qué tenés ganas de…?" (AR).
+  - Added 2026-11-26
+- **¡De una!** — For sure! / Let's do it! / Straight away! 🇨🇴
+  - _¿Vamos por unas cervezas? ¡De una!_
+  - Your favourite. Very Colombian.
+  - Added 2026-11-24
+- **Avísame cuando estés allá.** — Let me know when you're there. 🌎
+  - _Avísame cuando llegues a la casa._
+  - After "cuando" for the future, use the subjunctive: estés, llegues.
+  - Added 2026-11-24
+- **¡Qué chimba, parce!** — That's sick, mate! / Awesome! 🇨🇴
+  - _¿Te vas a Fiyi? ¡Qué chimba!_
+  - Very Colombian and very casual. Use it with friends, not with your boss.
+  - Added 2026-11-24
+- **Me he vuelto más cercano a un compañero de trabajo, y ahora somos amigos.** — I've got closer to a guy from work, and now we're friends. 🌎 [my mistake]
+  - _Nos volvimos muy cercanos en el viaje._
+  - I said: ~~nos estamos convirtiendo más cercana… estamos amigos~~
+  - Friendship is lasting, so "somos amigos" (ser), never "estamos amigos". "Volverse" = to become.
+  - Added 2026-11-24
+- **¡Qué chévere, pana!** — That's great, mate! 🇨🇴 🇻🇪
+  - _¿Conseguiste el trabajo? ¡Qué chévere, pana!_
+  - Chévere = cool (Colombia and Venezuela). Pana = mate (Venezuela, also Colombia).
+  - Added 2026-11-22
+- **¡Qué bacano, parce!** — That's awesome, mate! 🇨🇴
+  - _¿Te vas para Medellín? ¡Qué bacano, parce!_
+  - Bacano = cool / awesome. Parce = mate / bro.
+  - Added 2026-11-22
+
+## Gym (9)
+
+- **Hoy le metí full al gym.** — I went all in at the gym today. 🇨🇴 🇻🇪
+  - _Hoy le metiste full al español._
+  - "Meterle full a algo" = to go all in on something.
+  - Added 2026-11-27
+- **Justo después de entrenar es bueno comer azúcar, porque repone el glucógeno en los músculos.** — Right after training it's good to eat sugar, because it replenishes the glycogen in your muscles. 🌎 [my mistake]
+  - _Justo después del partido, me tomé una bebida con azúcar._
+  - I said: ~~es bueno para comer al azúcar… replace the glycogen~~
+  - "Es bueno comer…" with no "para" and no "al". Replenish = reponer.
+  - Added 2026-11-27
+- **Estoy mamado.** — I'm wrecked / exhausted. 🇨🇴
+  - _Después de pierna quedé mamado._
+  - Casual Colombian. Also means "I'm fed up" (estoy mamado de esto).
+  - Added 2026-11-27
+- **Quería ponerme más grande y ganar músculo.** — I wanted to get bigger and put on muscle. 🌎 [my mistake]
+  - _Estoy comiendo más para ganar músculo._
+  - I said: ~~I wanted to get bigger and I wanted to grow~~
+  - Added 2026-11-24
+- **Lo dejé porque quería enfocarme en levantar pesas.** — I quit because I wanted to focus on lifting weights. 🌎 [my mistake]
+  - _Este año quiero enfocarme en el trading._
+  - I said: ~~querría enfocarme en levantarse pesos~~
+  - Quería = I wanted; querría = I would want. Pesas = weights; pesos = money.
+  - Added 2026-11-24
+- **Lo dejé, ya no juego.** — I quit, I don't play anymore. 🌎
+  - _Antes fumaba, pero ya no._
+  - Added 2026-11-24
+- **¿Seguimos practicando entre series?** — Shall we keep practising between sets? 🌎
+  - _Descanso un minuto entre series._
+  - Added 2026-11-22
+- **Bueno, a darle duro a ese pecho.** — Right, time to go hard on chest. 🌎
+  - _Hoy toca pierna, así que a darle duro._
+  - "Darle duro" = go hard / give it everything.
+  - Added 2026-11-22
+- **Hoy no he comido muchos carbohidratos.** — I haven't eaten many carbs today. 🌎
+  - _Esta semana no he comido mucho azúcar._
+  - Added 2026-11-22
+
+## Meeting someone new (2)
+
+- **¿Todavía juegas rugby o ya lo dejaste?** — Do you still play rugby, or did you quit? 🌎
+  - _¿Todavía vives en Auckland?_
+  - Todavía = still. Dejar = to quit.
+  - Added 2026-11-24
+- **¿Quién es el más exigente con la comida en tu familia?** — Who's the pickiest eater in your family? 🌎
+  - _Mi novia es muy exigente con la comida._
+  - Exigente = picky / demanding.
+  - Added 2026-11-22
+
+## Restaurant (4)
+
+- **¿Qué vas a almorzar?** — What are you having for lunch? 🌎
+  - _Hoy voy a almorzar en ese restaurante nuevo._
+  - Almorzar = to have lunch.
+  - Added 2026-11-27
+- **Lo que sea.** — Whatever / anything's fine. 🌎
+  - _¿Qué pedimos? Lo que sea, todo se ve rico._
+  - Added 2026-11-27
+- **Hoy me toca pagar a mí.** — It's my turn to pay today. 🌎
+  - _Ayer cocinaste tú, así que hoy me toca a mí._
+  - "Me toca" = it's my turn / it's on me / I have to. Use it for turns, chores and bills.
+  - Added 2026-11-27
+- **Ese restaurante es una nota.** — That restaurant is awesome. 🇨🇴 🇻🇪
+  - _Cocinar para gente que come de todo es una nota._
+  - "Ser una nota" = to be great / awesome.
+  - Added 2026-11-22
+
+## Shopping (3)
+
+- **Necesito comprar papas para la cena.** — I need to buy potatoes for dinner. 🌎 [instead of Spain/Mexico slang]
+  - _¿Me regala un kilo de papas, por favor?_
+  - I said: ~~patatas~~
+  - "Patatas" is Spain. In South America it's always "papas".
+  - Added 2026-11-22
+- **Necesito comprar batatas.** — I need to buy sweet potatoes. 🌎 [my mistake]
+  - _Las batatas al horno quedan muy ricas con canela._
+  - I said: ~~papatas de dulce~~
+  - Sweet potato = batata. Not "papa dulce".
+  - Added 2026-11-22
+- **Después de entrenar, tengo que comprar algunas cosas en el supermercado.** — After training, I have to buy a few things at the supermarket. 🌎
+  - _Antes de ir a la casa, tengo que comprar algunas cosas en la tienda._
+  - Added 2026-11-22
+
+## Travel (7)
+
+- **La playa se ve hermosa hoy.** — The beach looks beautiful today. 🌎
+  - _Te ves muy bien, ¿estás entrenando?_
+  - "Se ve" = it looks.
+  - Added 2026-11-24
+- **El agua está perfecta, ni fría ni caliente.** — The water's perfect, neither cold nor hot. 🌎 [my mistake]
+  - _El café no está ni muy fuerte ni muy suave, perfecto._
+  - I said: ~~no fría, pero 100% no, no hace calor~~
+  - "Ni… ni…" = neither… nor. "Hace calor" is only for the weather; for water or food say "está caliente".
+  - Added 2026-11-24
+- **Es una de mis playas favoritas en este momento.** — It's one of my favourite beaches right now. 🌎 [my mistake]
+  - _Esa canción es mi favorita en este momento._
+  - I said: ~~en ese momento~~
+  - "En este momento" = right now. "En ese momento" = at that time (in the past).
+  - Added 2026-11-24
+- **Visité Fiyi cuando tenía 14 años, porque en esa época jugaba mucho rugby.** — I visited Fiji when I was 14, because back then I played a lot of rugby. 🌎 [my mistake]
+  - _Cuando era niño, jugaba fútbol todos los días._
+  - I said: ~~I'm playing lots of footy~~
+  - Past habits use the imperfect: jugaba = I used to play.
+  - Added 2026-11-24
+- **Voy a estar por fuera casi diez días.** — I'll be away for almost ten days. 🌎 [my mistake]
+  - _La próxima semana voy a estar por fuera._
+  - I said: ~~I will be gone por casi 10 días~~
+  - "I'll be gone / away" = voy a estar por fuera.
+  - Added 2026-11-24
+- **Vuelvo el catorce de enero.** — I'm back on the 14th of January. 🌎 [my mistake]
+  - _Me voy el tres y vuelvo el catorce._
+  - I said: ~~vuelvo el 40 de enero~~
+  - Catorce = 14. Cuarenta = 40. You said 40 twice.
+  - Added 2026-11-24
+- **Me voy a Fiyi justo después de fin de año.** — I'm going to Fiji right after New Year's. 🌎 [my mistake]
+  - _Justo después del trabajo me voy para el gym._
+  - I said: ~~right after… New Year's Eve~~
+  - Right after = justo después de. "Nochevieja" is Spain; in South America say "fin de año".
+  - Added 2026-11-24
+
+## Work (2)
+
+- **No importa cómo lo hagan.** — It doesn't matter how they do it. 🌎
+  - _No importa lo que digan, yo voy a seguir._
+  - Added 2026-11-26
+- **Quiero que lo hagan hoy.** — I want you guys / them to do it today. 🌎
+  - _Mi jefe quiere que lo haga antes del viernes._
+  - "Quiero que…" + subjunctive (hagan, haga).
+  - Added 2026-11-26
+

@@ -1,0 +1,156 @@
+[
+{
+  "id": "cafe",
+  "title": "Ordering at a café",
+  "category": "Café",
+  "intro": "A real Colombian café order, from walking in to walking out. Press play to hear the whole thing; each play picks different lines, so you hear all the ways people say it. Note: in Colombia staff and customers usually use \"usted\" with each other, and \"porfa\" is the casual \"please\".",
+  "vocab": [
+    {"es": "un tinto", "en": "a small black coffee", "country": ["CO"]},
+    {"es": "un perico / un pintado", "en": "coffee with a splash of milk", "country": ["CO"]},
+    {"es": "negrito", "en": "black (no milk)", "country": ["CO"]},
+    {"es": "un cortado", "en": "espresso with a little milk", "country": ["AR", "PY"]},
+    {"es": "una aromática", "en": "a herbal / fruit tea", "country": ["CO"]},
+    {"es": "deslactosada", "en": "lactose-free (milk)", "country": ["general"]},
+    {"es": "porfa", "en": "please (casual)", "country": ["general"]},
+    {"es": "regáleme…", "en": "can I get… (polite way to order)", "country": ["CO"]},
+    {"es": "qué pena", "en": "sorry / excuse me (not \"what a shame\")", "country": ["CO"]},
+    {"es": "voy de afán", "en": "I'm in a rush", "country": ["CO"]},
+    {"es": "un momentico", "en": "just a sec", "country": ["CO"]},
+    {"es": "con gusto", "en": "you're welcome / my pleasure", "country": ["CO"]},
+    {"es": "la propina", "en": "the tip", "country": ["general"]},
+    {"es": "un pandebono", "en": "a cheesy bread roll", "country": ["CO"]},
+    {"es": "una medialuna", "en": "a small croissant", "country": ["AR", "PY"]}
+  ],
+  "steps": [
+    {
+      "label": "Greeting",
+      "them": [
+        {"es": "¡Buenas! ¿Qué le provoca?", "en": "Hi! What would you like?", "country": ["CO", "VE"]},
+        {"es": "Hola, ¿bien o qué? ¿Qué le sirvo?", "en": "Hey, how's it going? What can I get you?", "country": ["CO"]},
+        {"es": "Buenas, ¿qué va a llevar?", "en": "Hi, what are you having?", "country": ["general"]}
+      ],
+      "you": [
+        {"es": "¡Buenas! Regáleme un tinto, porfa.", "en": "Hi! A black coffee, please.", "country": ["CO"], "note": "\"Regáleme\" sounds like \"gift me\", but it's just how Colombians order. You still pay."},
+        {"es": "Hola, ¿me da un café con leche, porfa?", "en": "Hi, can I get a milky coffee, please?", "country": ["general"]},
+        {"es": "Para mí un americano, porfa.", "en": "An americano for me, please.", "country": ["general"]},
+        {"es": "Uy, no sé todavía… ¿qué me recomienda?", "en": "Oh, I don't know yet… what do you recommend?", "country": ["general"]}
+      ]
+    },
+    {
+      "label": "Size",
+      "them": [
+        {"es": "¿Pequeño, mediano o grande?", "en": "Small, medium or large?", "country": ["general"]},
+        {"es": "¿De qué tamaño lo quiere?", "en": "What size do you want it?", "country": ["general"]}
+      ],
+      "you": [
+        {"es": "Mediano, porfa.", "en": "Medium, please.", "country": ["general"]},
+        {"es": "Grande, que hoy sí lo necesito.", "en": "Large, I really need it today.", "country": ["general"]},
+        {"es": "Pequeñito está bien.", "en": "A small one is fine.", "country": ["general"]}
+      ]
+    },
+    {
+      "label": "Milk",
+      "them": [
+        {"es": "¿Con leche entera o deslactosada?", "en": "Whole milk or lactose-free?", "country": ["general"]},
+        {"es": "¿Le pongo leche?", "en": "Shall I put milk in?", "country": ["general"]}
+      ],
+      "you": [
+        {"es": "Con leche de avena, si tiene.", "en": "Oat milk, if you've got it.", "country": ["general"]},
+        {"es": "Deslactosada, porfa.", "en": "Lactose-free, please.", "country": ["general"]},
+        {"es": "No, así negrito está bien.", "en": "No, black is fine.", "country": ["CO"]},
+        {"es": "Con poquita leche, nada más.", "en": "Just a little milk.", "country": ["general"]}
+      ]
+    },
+    {
+      "label": "Sugar",
+      "them": [
+        {"es": "¿Le echo azúcar?", "en": "Shall I add sugar?", "country": ["general"]},
+        {"es": "¿Con azúcar o así?", "en": "With sugar, or as it is?", "country": ["general"]}
+      ],
+      "you": [
+        {"es": "Sin azúcar, gracias.", "en": "No sugar, thanks.", "country": ["general"]},
+        {"es": "Con poquita, porfa.", "en": "Just a little, please.", "country": ["general"]},
+        {"es": "No, tranquilo, yo le echo.", "en": "No worries, I'll add it myself.", "country": ["general"]}
+      ]
+    },
+    {
+      "label": "Something to eat",
+      "them": [
+        {"es": "¿Algo más? ¿Algo de comer?", "en": "Anything else? Something to eat?", "country": ["general"]},
+        {"es": "¿Le provoca algo de comer? Hay pandebonos recién salidos.", "en": "Fancy something to eat? The pandebonos just came out.", "country": ["CO"]},
+        {"es": "Las empanadas están recién hechas, ¿le provoca una?", "en": "The empanadas are freshly made, fancy one?", "country": ["CO", "VE"]}
+      ],
+      "you": [
+        {"es": "Uy, sí, regáleme un pandebono.", "en": "Oh yeah, I'll have a pandebono.", "country": ["CO"]},
+        {"es": "Sí, ¿qué me recomienda?", "en": "Yes, what do you recommend?", "country": ["general"]},
+        {"es": "¿Tiene algo sin gluten?", "en": "Have you got anything gluten-free?", "country": ["general"]},
+        {"es": "Dos medialunas, por favor.", "en": "Two croissants, please.", "country": ["AR", "PY"]},
+        {"es": "No, así está bien, gracias.", "en": "No, that's all, thanks.", "country": ["general"]}
+      ]
+    },
+    {
+      "label": "Here or to go",
+      "them": [
+        {"es": "¿Para tomar aquí o para llevar?", "en": "To have here or to go?", "country": ["general"]},
+        {"es": "¿Es para llevar?", "en": "Is it to go?", "country": ["general"]}
+      ],
+      "you": [
+        {"es": "Para llevar, porfa, que voy de afán.", "en": "To go, please, I'm in a rush.", "country": ["CO"]},
+        {"es": "Para tomar aquí.", "en": "To have here.", "country": ["general"]},
+        {"es": "El café para llevar y el pandebono para comer aquí.", "en": "The coffee to go and the pandebono to eat here.", "country": ["general"]}
+      ]
+    },
+    {
+      "label": "Name",
+      "them": [
+        {"es": "¿A nombre de quién?", "en": "What name is it under?", "country": ["general"]},
+        {"es": "¿Su nombre, porfa?", "en": "Your name, please?", "country": ["general"]}
+      ],
+      "you": [
+        {"es": "Josh.", "en": "Josh.", "country": ["general"]},
+        {"es": "Josh, con jota.", "en": "Josh, with a J.", "country": ["general"], "note": "\"Jota\" is how you say the letter J."}
+      ]
+    },
+    {
+      "label": "Paying",
+      "them": [
+        {"es": "Listo, serían doce mil.", "en": "OK, that'll be twelve thousand.", "country": ["CO"]},
+        {"es": "¿Cómo va a pagar, efectivo o tarjeta?", "en": "How are you paying, cash or card?", "country": ["general"]},
+        {"es": "¿Le incluyo la propina?", "en": "Shall I include the tip?", "country": ["CO"], "note": "In Colombia the card machine or bill often asks about a 10% tip. It's optional."}
+      ],
+      "you": [
+        {"es": "Con tarjeta, porfa.", "en": "Card, please.", "country": ["general"]},
+        {"es": "En efectivo.", "en": "Cash.", "country": ["general"]},
+        {"es": "¿Puedo pagar con el celular?", "en": "Can I pay with my phone?", "country": ["general"]},
+        {"es": "Sí, claro, inclúyala.", "en": "Yes, sure, include it.", "country": ["general"]},
+        {"es": "Así está bien, quédese con el cambio.", "en": "That's fine, keep the change.", "country": ["general"]}
+      ]
+    },
+    {
+      "label": "Waiting and small problems",
+      "them": [
+        {"es": "En un momentico sale.", "en": "It'll be out in just a sec.", "country": ["CO"]},
+        {"es": "Listo, ya se lo llamo cuando esté.", "en": "OK, I'll call you when it's ready.", "country": ["general"]}
+      ],
+      "you": [
+        {"es": "Qué pena, yo lo pedí sin azúcar.", "en": "Sorry, I ordered it without sugar.", "country": ["CO"], "note": "\"Qué pena\" = sorry / excuse me in Colombia."},
+        {"es": "Qué pena, ¿me regala una servilleta?", "en": "Excuse me, could I get a napkin?", "country": ["CO"]},
+        {"es": "¿Tienen wifi? ¿Cuál es la clave?", "en": "Do you have wifi? What's the password?", "country": ["general"]},
+        {"es": "¿Dónde queda el baño?", "en": "Where's the bathroom?", "country": ["general"]}
+      ]
+    },
+    {
+      "label": "Leaving",
+      "them": [
+        {"es": "¡Que lo disfrute!", "en": "Enjoy!", "country": ["general"]},
+        {"es": "¡Con gusto! Que le vaya bien.", "en": "My pleasure! Have a good one.", "country": ["CO"]}
+      ],
+      "you": [
+        {"es": "¡Muchas gracias, muy amable!", "en": "Thanks so much, very kind!", "country": ["general"]},
+        {"es": "¡Gracias, igualmente!", "en": "Thanks, you too!", "country": ["general"]},
+        {"es": "Listo, chao, que esté bien.", "en": "Right, bye, take care.", "country": ["CO"]}
+      ]
+    }
+  ]
+}
+]
