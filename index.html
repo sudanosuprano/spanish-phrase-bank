@@ -14,6 +14,10 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Frases">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>
+  // Apply the saved light/dark choice before the page paints (no flash).
+  try { var t = localStorage.getItem("phrasebank.theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:ital,wght@0,400;0,500;0,600;1,400&display=swap">
@@ -59,6 +63,8 @@ header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; backg
 .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 14px 10px; flex-wrap: wrap; }
 h1 { font-family: var(--display); font-weight: 800; font-size: 1.45rem; letter-spacing: -0.01em; margin: 0; line-height: 1.1; }
 h1 small { display: block; font-family: var(--body); font-weight: 500; font-size: 0.78rem; color: var(--muted); letter-spacing: 0; margin-top: 3px; }
+.head-right { display: flex; align-items: center; gap: 8px; }
+.theme-btn { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; height: 36px; min-width: 36px; padding: 0 10px; font-size: 0.85rem; font-weight: 600; color: var(--muted); white-space: nowrap; }
 .tabs { display: flex; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
 .tabs button { border: 0; background: transparent; padding: 6px 14px; border-radius: 999px; font-weight: 600; font-size: 0.9rem; color: var(--muted); }
 .tabs button[aria-selected="true"] { background: var(--accent); color: var(--surface); }
@@ -165,10 +171,13 @@ main { padding-block: 16px 48px; }
   <div class="wrap">
     <div class="head">
       <h1>Mi banco de frases<small id="subtitle">Loading phrases…</small></h1>
+      <div class="head-right">
       <div class="tabs" role="tablist">
         <button id="tab-browse" role="tab" aria-selected="true">Browse</button>
         <button id="tab-practise" role="tab" aria-selected="false">Practise</button>
         <button id="tab-dialogues" role="tab" aria-selected="false">Dialogues</button>
+      </div>
+      <button id="theme-btn" class="theme-btn" type="button" aria-label="Switch light or dark mode" title="Light / dark mode"></button>
       </div>
     </div>
     <div class="controls" id="controls">
@@ -661,6 +670,31 @@ main { padding-block: 16px 48px; }
     if (state.tab !== "practise" || e.target.tagName === "INPUT") return;
     if (e.key === " " || e.key === "Enter") { var r = $("reveal"); if (r) { e.preventDefault(); r.click(); } }
   });
+
+  // ---------- light / dark mode: Auto (follows the phone) -> Light -> Dark ----------
+  var THEME_KEY = "phrasebank.theme";
+  function getTheme() { try { var t = localStorage.getItem(THEME_KEY); return t === "light" || t === "dark" ? t : "auto"; } catch (e) { return "auto"; } }
+  function applyTheme(t) {
+    var root = document.documentElement;
+    if (t === "auto") root.removeAttribute("data-theme"); else root.setAttribute("data-theme", t);
+    try { if (t === "auto") localStorage.removeItem(THEME_KEY); else localStorage.setItem(THEME_KEY, t); } catch (e) {}
+    var dark = t === "dark" || (t === "auto" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    var metas = document.querySelectorAll('meta[name="theme-color"]');
+    for (var i = 0; i < metas.length; i++) { metas[i].removeAttribute("media"); metas[i].setAttribute("content", dark ? "#0E1613" : "#EEF3F0"); }
+    var b = $("theme-btn");
+    b.textContent = t === "light" ? "☀️ Light" : t === "dark" ? "\u{1F319} Dark" : "◐ Auto";
+    b.setAttribute("aria-label", "Theme: " + t + ". Tap to change.");
+  }
+  $("theme-btn").addEventListener("click", function () {
+    var order = ["auto", "light", "dark"];
+    applyTheme(order[(order.indexOf(getTheme()) + 1) % 3]);
+  });
+  if (window.matchMedia) {
+    var mq = window.matchMedia("(prefers-color-scheme: dark)");
+    var onSys = function () { if (getTheme() === "auto") applyTheme("auto"); };
+    if (mq.addEventListener) mq.addEventListener("change", onSys); else if (mq.addListener) mq.addListener(onSys);
+  }
+  applyTheme(getTheme());
 
   loadLocal();
   connectTts();
