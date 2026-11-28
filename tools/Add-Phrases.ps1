@@ -15,7 +15,8 @@
 param(
     [string]$NewFile,
     [string]$BankDir = (Split-Path -Parent $PSScriptRoot),
-    [switch]$RebuildOnly
+    [switch]$RebuildOnly,
+    [string]$Title = 'Spanish Phrase Bank'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -61,9 +62,9 @@ function Get-Flag([string]$code) {
     }
 }
 
-$countryNames = @{ general = 'General'; CO = 'Colombia'; VE = 'Venezuela'; AR = 'Argentina'; PY = 'Paraguay' }
+$countryNames = @{ general = 'General'; CO = 'Colombia'; VE = 'Venezuela'; AR = 'Argentina'; PY = 'Paraguay'; IT = 'Italy'; BR = 'Brazil' }
 $knownCategories = @('Cafe', 'Restaurant', 'Gym', 'Meeting someone new', 'Directions', 'Going out / friends',
-                     'Work', 'Shopping', 'Travel', 'Food & cooking', 'Everyday sayings')
+                     'Work', 'Shopping', 'Travel', 'Food & cooking', 'Basics', 'Everyday sayings')
 
 $bank = Read-JsonArray $bankPath
 $byKey = @{}
@@ -124,7 +125,7 @@ if (-not $RebuildOnly) {
     }
 
     # Save the bank: one phrase per line, id first.
-    $order = @('id', 'es', 'en', 'example', 'country', 'category', 'type', 'youSaid', 'note', 'times', 'lastSeen', 'added')
+    $order = @('id', 'es', 'say', 'en', 'example', 'country', 'category', 'type', 'youSaid', 'note', 'times', 'lastSeen', 'added')
     $lines = foreach ($p in $bank) {
         $o = [ordered]@{}
         foreach ($k in $order) { if ($p.PSObject.Properties[$k] -and $null -ne $p.$k -and $p.$k -ne '') { $o[$k] = $p.$k } }
@@ -140,7 +141,7 @@ if (-not $RebuildOnly) {
 # ---------- Rebuild the backup document ----------
 $em = [char]0x2014
 $md = New-Object System.Text.StringBuilder
-[void]$md.AppendLine('# Spanish Phrase Bank')
+[void]$md.AppendLine("# $Title")
 [void]$md.AppendLine()
 $fixCount = @($bank | Where-Object { $_.type -ne 'phrase' }).Count
 [void]$md.AppendLine("Backup copy. $($bank.Count) phrases ($fixCount from my own mistakes). Last updated $today.")
@@ -159,6 +160,7 @@ foreach ($g in $groups) {
         if ($p.type -eq 'swap') { $tag = ' [instead of Spain/Mexico slang]' }
         if ($p.type -eq 'bonus') { $tag = ' [bonus]' }
         [void]$md.AppendLine("- **$($p.es)** $em $($p.en) $flags$tag")
+        if ($p.say) { [void]$md.AppendLine("  - Say it: $($p.say)") }
         [void]$md.AppendLine("  - _$($p.example)_")
         if ($p.youSaid) { [void]$md.AppendLine("  - I said: ~~$($p.youSaid)~~") }
         if ($p.note) { [void]$md.AppendLine("  - $($p.note)") }

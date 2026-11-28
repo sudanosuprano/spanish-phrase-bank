@@ -1,0 +1,78 @@
+[
+{"id":"ao","title":"The nasal ÃO","rule":"ÃO is the most Brazilian sound there is. Say \"ow\" (as in \"now\") while letting air go through your nose, and don't close with an N or G.","tip":"Pinch your nose while saying it: if it buzzes, you're doing it right.","items":[
+  {"w":"não","say":"NOWNG","en":"no / not"},
+  {"w":"pão","say":"POWNG","en":"bread"},
+  {"w":"mão","say":"MOWNG","en":"hand"},
+  {"w":"coração","say":"ko-ra-SOWNG","en":"heart"},
+  {"w":"São Paulo","say":"sowng POW-loo","en":"São Paulo"}
+]},
+{"id":"nasal-ends","title":"Nasal endings: -em, -im, -om, -um","rule":"An M or N at the end of a syllable isn't really said. It just makes the vowel nasal.","tip":"Bem sounds like \"bay\" through your nose. Bom is \"bohn\" without touching the N.","items":[
+  {"w":"bem","say":"BAYN","en":"well"},
+  {"w":"sim","say":"SEENG","en":"yes"},
+  {"w":"bom","say":"BOHNG","en":"good"},
+  {"w":"um","say":"OONG","en":"one / a"},
+  {"w":"também","say":"tam-BAYN","en":"also"}
+]},
+{"id":"e-o-endings","title":"Final -E = \"ee\", final -O = \"oo\"","rule":"At the end of a word, unstressed E sounds like \"ee\" and unstressed O sounds like \"oo\".","tip":"Leite (milk) = LAY-tchee. Bonito = bo-NEE-too.","items":[
+  {"w":"bonito","say":"bo-NEE-too","en":"pretty / nice"},
+  {"w":"obrigado","say":"o-bree-GAH-doo","en":"thank you"},
+  {"w":"gente","say":"ZHEN-tchee","en":"people"},
+  {"w":"leite","say":"LAY-tchee","en":"milk"},
+  {"w":"tarde","say":"TAR-djee","en":"afternoon / late"}
+]},
+{"id":"dj-tch","title":"DI = \"djee\", TI = \"tchee\"","rule":"In most of Brazil, D before an \"ee\" sound becomes DJ (like \"jeep\") and T becomes TCH (like \"cheap\"). That includes final -de and -te.","tip":"Dia = DJEE-a. Noite = NOY-tchee. Cidade = see-DA-djee.","items":[
+  {"w":"dia","say":"DJEE-a","en":"day"},
+  {"w":"cidade","say":"see-DA-djee","en":"city"},
+  {"w":"tia","say":"TCHEE-a","en":"aunt"},
+  {"w":"noite","say":"NOY-tchee","en":"night"},
+  {"w":"leite","say":"LAY-tchee","en":"milk"}
+]},
+{"id":"r-h","title":"R at the start, and RR = English H","rule":"An R at the start of a word, and a double RR, sound like an English H (a breathy sound from the throat).","tip":"Rio = HEE-oo. Carro (car) = KA-hoo. Real = heh-OW.","items":[
+  {"w":"Rio","say":"HEE-oo","en":"Rio / river"},
+  {"w":"rua","say":"HOO-a","en":"street"},
+  {"w":"carro","say":"KA-hoo","en":"car"},
+  {"w":"terra","say":"TEH-ha","en":"land"},
+  {"w":"real","say":"heh-OW","en":"real (Brazil's money)"}
+]},
+{"id":"r-tap","title":"R between vowels = quick tap","rule":"A single R between vowels is one quick tongue tap, like the \"tt\" in American \"butter\". So caro (expensive) and carro (car) sound totally different.","tip":"Para = PA-ra (tap). Carro = KA-hoo (H sound).","pairs":[
+  {"a":{"w":"caro","say":"KA-roo","en":"expensive"},"b":{"w":"carro","say":"KA-hoo","en":"car"}},
+  {"a":{"w":"era","say":"EH-ra","en":"was"},"b":{"w":"erra","say":"EH-ha","en":"(he) makes a mistake"}},
+  {"a":{"w":"muro","say":"MOO-roo","en":"wall"},"b":{"w":"murro","say":"MOO-hoo","en":"punch"}}
+]},
+{"id":"l-w","title":"L at the end sounds like \"w\"","rule":"An L at the end of a syllable sounds like \"oo\" or \"w\".","tip":"Brasil = bra-ZEEW. Legal = lee-GOW. Sol = SOW.","items":[
+  {"w":"Brasil","say":"bra-ZEEW","en":"Brazil"},
+  {"w":"legal","say":"lee-GOW","en":"cool"},
+  {"w":"sol","say":"SOW","en":"sun"},
+  {"w":"mil","say":"MEEW","en":"thousand"},
+  {"w":"futebol","say":"foo-tchee-BOW","en":"football"}
+]},
+{"id":"lh-nh","title":"LH and NH","rule":"LH sounds like the \"lli\" in million. NH sounds like the \"ny\" in canyon.","tip":"Trabalho = tra-BAL-yoo. Vinho = VEEN-yoo.","items":[
+  {"w":"trabalho","say":"tra-BAL-yoo","en":"work"},
+  {"w":"mulher","say":"mool-YEHR","en":"woman"},
+  {"w":"filho","say":"FEEL-yoo","en":"son"},
+  {"w":"vinho","say":"VEEN-yoo","en":"wine"},
+  {"w":"amanhã","say":"a-man-YAH","en":"tomorrow"}
+]},
+{"id":"s-z","title":"S between vowels = Z, Ç = S","rule":"A single S between two vowels sounds like Z. Ç (with the little tail) always sounds like S.","tip":"Casa = KA-za. Praça = PRA-sa.","items":[
+  {"w":"casa","say":"KA-za","en":"house"},
+  {"w":"mesa","say":"MEH-za","en":"table"},
+  {"w":"coisa","say":"KOY-za","en":"thing"},
+  {"w":"praça","say":"PRA-sa","en":"square"},
+  {"w":"almoço","say":"al-MOH-soo","en":"lunch"}
+]},
+{"id":"open-closed","title":"Open É/Ó vs closed Ê/Ô","rule":"É and Ó are open (mouth wide: \"eh\", \"aw\"). Ê and Ô are closed (\"ay\", \"oh\"). Sometimes it's the only difference between two words.","tip":"Avó (grandma) has an open AW. Avô (grandpa) has a closed OH.","pairs":[
+  {"a":{"w":"avó","say":"a-VAW","en":"grandma"},"b":{"w":"avô","say":"a-VOH","en":"grandpa"}},
+  {"a":{"w":"é","say":"EH","en":"is"},"b":{"w":"ê","say":"AY","en":"the letter E"}}
+],"items":[
+  {"w":"café","say":"ka-FEH","en":"coffee"},
+  {"w":"você","say":"vo-SAY","en":"you"},
+  {"w":"pé","say":"PEH","en":"foot"}
+]},
+{"id":"x","title":"X often sounds like SH","rule":"X is usually SH, especially at the start of a word or after a diphthong (ai, ei).","tip":"Xícara (cup) = SHEE-ka-ra. Abacaxi (pineapple) = a-ba-ka-SHEE.","items":[
+  {"w":"xícara","say":"SHEE-ka-ra","en":"cup"},
+  {"w":"caixa","say":"KAI-sha","en":"box / checkout"},
+  {"w":"baixo","say":"BAI-shoo","en":"low / short"},
+  {"w":"abacaxi","say":"a-ba-ka-SHEE","en":"pineapple"},
+  {"w":"peixe","say":"PAY-shee","en":"fish"}
+]}
+]

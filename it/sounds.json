@@ -1,0 +1,78 @@
+[
+{"id":"vowels","title":"The 5 pure vowels","rule":"Italian has 5 vowel sounds: a, e, i, o, u. They're short and clean. Never slide them like English \"ay\" or \"oh-w\". \"No\" is a crisp \"no\", not \"noh-oo\".","tip":"Keep your mouth still while you say each vowel. If your jaw moves mid-vowel, it sounds English.","items":[
+  {"w":"casa","say":"KAH-za","en":"house"},
+  {"w":"vino","say":"VEE-no","en":"wine"},
+  {"w":"bene","say":"BEH-neh","en":"well / good"},
+  {"w":"otto","say":"OT-to","en":"eight"},
+  {"w":"luna","say":"LOO-na","en":"moon"}
+]},
+{"id":"c-g-soft","title":"C and G before E or I","rule":"Before e or i, C sounds like English CH and G sounds like English J. Everywhere else they're hard (K and G).","tip":"ce, ci = CH (ciao, cena). ge, gi = J (gelato, giorno).","items":[
+  {"w":"ciao","say":"CHOW","en":"hi / bye"},
+  {"w":"cena","say":"CHEH-na","en":"dinner"},
+  {"w":"dieci","say":"DYEH-chee","en":"ten"},
+  {"w":"gelato","say":"jeh-LAH-to","en":"ice cream"},
+  {"w":"buongiorno","say":"bwon-JOR-no","en":"good morning"}
+]},
+{"id":"ch-gh","title":"CH and GH are hard","rule":"The H makes C and G stay hard. CH = K, GH = hard G. This is the opposite of English!","tip":"\"Chi\" (who) is KEE, not \"chee\". \"Spaghetti\" is spa-GET-tee.","items":[
+  {"w":"che","say":"KEH","en":"what / that"},
+  {"w":"chi","say":"KEE","en":"who"},
+  {"w":"chiesa","say":"KYEH-za","en":"church"},
+  {"w":"spaghetti","say":"spa-GET-tee","en":"spaghetti"},
+  {"w":"funghi","say":"FOON-ghee","en":"mushrooms"}
+]},
+{"id":"gli","title":"GLI","rule":"GLI sounds like the \"lli\" in million. Press the middle of your tongue against the roof of your mouth. There's no hard G at all.","tip":"Famiglia = fa-MEEL-lya.","items":[
+  {"w":"famiglia","say":"fa-MEEL-lya","en":"family"},
+  {"w":"figlio","say":"FEEL-lyo","en":"son"},
+  {"w":"voglio","say":"VOL-lyo","en":"I want"},
+  {"w":"aglio","say":"AHL-lyo","en":"garlic"},
+  {"w":"biglietto","say":"beel-LYET-to","en":"ticket"}
+]},
+{"id":"gn","title":"GN","rule":"GN sounds like the \"ny\" in canyon (or Spanish ñ).","tip":"Gnocchi = NYOK-kee. Don't say the G.","items":[
+  {"w":"gnocchi","say":"NYOK-kee","en":"gnocchi"},
+  {"w":"bagno","say":"BAN-yo","en":"bathroom"},
+  {"w":"signora","say":"seen-YOH-ra","en":"madam / Mrs"},
+  {"w":"lasagna","say":"la-ZAN-ya","en":"lasagne"},
+  {"w":"sogno","say":"SON-yo","en":"dream"}
+]},
+{"id":"sc","title":"SC: SH or SK","rule":"SCE and SCI sound like SH. SCA, SCO, SCU, SCHE and SCHI sound like SK.","tip":"Pesce (fish) = PEH-sheh. Scuola (school) = SKWOH-la.","items":[
+  {"w":"pesce","say":"PEH-sheh","en":"fish"},
+  {"w":"uscita","say":"oo-SHEE-ta","en":"exit"},
+  {"w":"scienza","say":"SHEN-tsa","en":"science"},
+  {"w":"scuola","say":"SKWOH-la","en":"school"},
+  {"w":"scherzo","say":"SKEHR-tso","en":"joke"}
+]},
+{"id":"doubles","title":"Double consonants","rule":"Double letters (tt, ll, nn, pp…) are held longer, with a tiny pause, like the \"tt\" in \"cat tail\". Getting this wrong changes the word!","tip":"Say each pair and feel the difference. Anno (year) vs ano: you really want the double N.","pairs":[
+  {"a":{"w":"pala","say":"PAH-la","en":"shovel"},"b":{"w":"palla","say":"PAL-la","en":"ball"}},
+  {"a":{"w":"sete","say":"SEH-teh","en":"thirst"},"b":{"w":"sette","say":"SET-teh","en":"seven"}},
+  {"a":{"w":"caro","say":"KAH-ro","en":"dear / expensive"},"b":{"w":"carro","say":"KAR-ro","en":"cart"}},
+  {"a":{"w":"nono","say":"NOH-no","en":"ninth"},"b":{"w":"nonno","say":"NON-no","en":"grandpa"}},
+  {"a":{"w":"papa","say":"PAH-pa","en":"pope"},"b":{"w":"pappa","say":"PAP-pa","en":"baby food"}}
+]},
+{"id":"r","title":"The rolled R","rule":"A single R is one quick tap of the tongue (like the \"tt\" in American \"butter\"). A double RR is a proper roll.","tip":"Practise \"butter, butter\" fast, then say \"caro\". For RR, hold the tap and let it trill.","items":[
+  {"w":"Roma","say":"ROH-ma","en":"Rome"},
+  {"w":"grazie","say":"GRAHT-tsee-eh","en":"thank you"},
+  {"w":"birra","say":"BEER-ra","en":"beer"},
+  {"w":"arrivederci","say":"ar-ree-veh-DEHR-chee","en":"goodbye"},
+  {"w":"terra","say":"TEHR-ra","en":"earth / ground"}
+]},
+{"id":"z","title":"Z = TS or DZ","rule":"Z is never an English Z. It's usually TS (like \"cats\") and sometimes DZ (like \"adze\").","tip":"Pizza = PEET-tsa. Grazie = GRAHT-tsee-eh.","items":[
+  {"w":"pizza","say":"PEET-tsa","en":"pizza"},
+  {"w":"grazie","say":"GRAHT-tsee-eh","en":"thank you"},
+  {"w":"piazza","say":"PYAHT-tsa","en":"square"},
+  {"w":"zero","say":"DZEH-ro","en":"zero"},
+  {"w":"zucchero","say":"DZOOK-keh-ro","en":"sugar"}
+]},
+{"id":"h","title":"H is silent","rule":"H is never pronounced in Italian. It only appears to change C and G, or in a few short verbs.","tip":"Ho (I have) is just \"o\". Hanno (they have) is \"AN-no\".","items":[
+  {"w":"ho","say":"OH","en":"I have"},
+  {"w":"hai","say":"AI","en":"you have"},
+  {"w":"hanno","say":"AN-no","en":"they have"},
+  {"w":"hotel","say":"o-TEL","en":"hotel"}
+]},
+{"id":"stress","title":"Where the stress goes","rule":"Most words stress the second-last syllable. An accent mark on the last letter (à, è, ò, ù) means stress the end.","tip":"Città = cheet-TAH. Caffè = kaf-FEH. Perché = pehr-KEH.","items":[
+  {"w":"città","say":"cheet-TAH","en":"city"},
+  {"w":"caffè","say":"kaf-FEH","en":"coffee"},
+  {"w":"perché","say":"pehr-KEH","en":"why / because"},
+  {"w":"università","say":"oo-nee-vehr-see-TAH","en":"university"},
+  {"w":"italiano","say":"ee-ta-LYAH-no","en":"Italian"}
+]}
+]

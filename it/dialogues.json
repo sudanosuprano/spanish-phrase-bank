@@ -1,0 +1,67 @@
+[
+{
+  "id": "bar",
+  "title": "Ordering at an Italian bar",
+  "themName": "Barista",
+  "intro": "In Italy a \"bar\" is a café. Locals usually order and drink standing at the counter (al banco), which is cheaper than sitting at a table. Press play to hear the whole thing.",
+  "vocab": [
+    {"es": "un caffè", "en": "an espresso", "country": ["IT"]},
+    {"es": "un cappuccino", "en": "a cappuccino (mornings only!)", "country": ["IT"]},
+    {"es": "un caffè macchiato", "en": "espresso with a dash of milk foam", "country": ["IT"]},
+    {"es": "un cornetto", "en": "an Italian croissant", "country": ["IT"]},
+    {"es": "al banco", "en": "at the counter", "country": ["IT"]},
+    {"es": "al tavolo", "en": "at a table", "country": ["IT"]},
+    {"es": "lo scontrino", "en": "the receipt", "country": ["IT"]},
+    {"es": "da portare via", "en": "to take away", "country": ["IT"]}
+  ],
+  "steps": [
+    {"label": "Greeting",
+     "them": [
+       {"es": "Buongiorno! Cosa le preparo?", "en": "Good morning! What can I make you?", "country": ["IT"]},
+       {"es": "Ciao, dimmi!", "en": "Hi, tell me! (what'll it be?)", "country": ["IT"]}
+     ],
+     "you": [
+       {"es": "Buongiorno! Un caffè, per favore.", "en": "Good morning! An espresso, please.", "country": ["IT"]},
+       {"es": "Un cappuccino e un cornetto, per favore.", "en": "A cappuccino and a croissant, please.", "country": ["IT"]},
+       {"es": "Vorrei un caffè macchiato, grazie.", "en": "I'd like a macchiato, thanks.", "country": ["IT"]}
+     ]},
+    {"label": "Pastry",
+     "them": [
+       {"es": "Il cornetto vuoto o alla crema?", "en": "Plain croissant or with custard?", "country": ["IT"]},
+       {"es": "Altro?", "en": "Anything else?", "country": ["IT"]}
+     ],
+     "you": [
+       {"es": "Alla crema, per favore.", "en": "With custard, please.", "country": ["IT"]},
+       {"es": "Vuoto, grazie.", "en": "Plain, thanks.", "country": ["IT"]},
+       {"es": "No, basta così, grazie.", "en": "No, that's it, thanks.", "country": ["IT"]}
+     ]},
+    {"label": "Counter or table",
+     "them": [
+       {"es": "Al banco o al tavolo?", "en": "At the counter or at a table?", "country": ["IT"]}
+     ],
+     "you": [
+       {"es": "Al banco, grazie.", "en": "At the counter, thanks.", "country": ["IT"]},
+       {"es": "Al tavolo, per favore.", "en": "At a table, please.", "country": ["IT"]}
+     ]},
+    {"label": "Paying",
+     "them": [
+       {"es": "Sono tre euro e cinquanta.", "en": "That's three fifty.", "country": ["IT"]},
+       {"es": "Paga con carta o contanti?", "en": "Card or cash?", "country": ["IT"]}
+     ],
+     "you": [
+       {"es": "Con la carta, grazie.", "en": "By card, thanks.", "country": ["IT"]},
+       {"es": "In contanti. Ecco a lei.", "en": "Cash. Here you go.", "country": ["IT"]},
+       {"es": "Quanto le devo?", "en": "How much do I owe you?", "country": ["IT"]}
+     ]},
+    {"label": "Leaving",
+     "them": [
+       {"es": "Grazie a lei, buona giornata!", "en": "Thank you, have a good day!", "country": ["IT"]},
+       {"es": "Ciao, a domani!", "en": "Bye, see you tomorrow!", "country": ["IT"]}
+     ],
+     "you": [
+       {"es": "Grazie, altrettanto!", "en": "Thanks, you too!", "country": ["IT"]},
+       {"es": "Ciao, buona giornata!", "en": "Bye, have a good day!", "country": ["IT"]}
+     ]}
+  ]
+}
+]

@@ -1,0 +1,62 @@
+[
+{
+  "id": "padaria",
+  "title": "Ordering at a Brazilian padaria",
+  "themName": "Atendente",
+  "intro": "The padaria (bakery-café) is where Brazilians grab coffee, pão de queijo and breakfast. It's casual: \"você\", \"me vê…\" and lots of \"beleza\". Press play to hear the whole thing.",
+  "vocab": [
+    {"es": "um cafezinho", "en": "a small black coffee", "country": ["BR"]},
+    {"es": "um pingado", "en": "coffee with a drop of milk", "country": ["BR"]},
+    {"es": "um pão de queijo", "en": "a cheese bread ball", "country": ["BR"]},
+    {"es": "um pão na chapa", "en": "buttered bread toasted on the grill", "country": ["BR"]},
+    {"es": "um suco de laranja", "en": "an orange juice", "country": ["BR"]},
+    {"es": "para viagem", "en": "to go / takeaway", "country": ["BR"]},
+    {"es": "o Pix", "en": "instant bank transfer (everyone uses it)", "country": ["BR"]}
+  ],
+  "steps": [
+    {"label": "Greeting",
+     "them": [
+       {"es": "Bom dia! O que vai ser?", "en": "Good morning! What'll it be?", "country": ["BR"]},
+       {"es": "Oi, tudo bem? Posso ajudar?", "en": "Hi, how are you? Can I help?", "country": ["BR"]}
+     ],
+     "you": [
+       {"es": "Bom dia! Me vê um cafezinho, por favor.", "en": "Morning! A small coffee, please.", "country": ["BR"]},
+       {"es": "Tudo bem! Eu vou querer um pingado e um pão de queijo.", "en": "Good! I'll have a coffee with milk and a cheese bread.", "country": ["BR"]}
+     ]},
+    {"label": "Anything else",
+     "them": [
+       {"es": "Mais alguma coisa?", "en": "Anything else?", "country": ["BR"]},
+       {"es": "Vai querer um pão na chapa também?", "en": "Want some toasted bread too?", "country": ["BR"]}
+     ],
+     "you": [
+       {"es": "Sim, um suco de laranja, por favor.", "en": "Yes, an orange juice, please.", "country": ["BR"]},
+       {"es": "Não, só isso, obrigado.", "en": "No, just that, thanks.", "country": ["BR"]}
+     ]},
+    {"label": "Here or to go",
+     "them": [
+       {"es": "É pra comer aqui ou pra viagem?", "en": "Is it to eat here or to go?", "country": ["BR"]}
+     ],
+     "you": [
+       {"es": "Pra comer aqui.", "en": "To eat here.", "country": ["BR"]},
+       {"es": "Pra viagem, por favor.", "en": "To go, please.", "country": ["BR"]}
+     ]},
+    {"label": "Paying",
+     "them": [
+       {"es": "Deu doze reais.", "en": "That comes to twelve reais.", "country": ["BR"]},
+       {"es": "Vai ser no cartão ou no Pix?", "en": "Card or Pix?", "country": ["BR"]}
+     ],
+     "you": [
+       {"es": "No cartão, por favor.", "en": "By card, please.", "country": ["BR"]},
+       {"es": "Pode ser no débito?", "en": "Can it be on debit?", "country": ["BR"]}
+     ]},
+    {"label": "Leaving",
+     "them": [
+       {"es": "Valeu, bom dia pra você!", "en": "Thanks, have a good day!", "country": ["BR"]}
+     ],
+     "you": [
+       {"es": "Valeu, pra você também!", "en": "Thanks, you too!", "country": ["BR"]},
+       {"es": "Obrigado, até mais!", "en": "Thanks, see you!", "country": ["BR"]}
+     ]}
+  ]
+}
+]

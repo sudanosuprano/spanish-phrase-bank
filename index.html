@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Spanish Phrase Bank</title>
+<title>Phrase Bank</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0B7353" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E1613" media="(prefers-color-scheme: dark)">
@@ -121,6 +121,48 @@ main { padding-block: 16px 48px; }
 
 .tag.bonus { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
 
+/* Languages, pronunciation helpers */
+.langs { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); padding: 3px; gap: 2px; }
+.langs button { border: 0; background: transparent; border-radius: 999px; padding: 5px 10px; font-weight: 700; font-size: 0.8rem; color: var(--muted); letter-spacing: 0.03em; }
+.langs button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); }
+.langs .lf { font-size: 0.95rem; }
+.say { margin: 2px 0 0; font-size: 0.84rem; color: var(--mango); font-weight: 500; letter-spacing: 0.01em; }
+.speak.inline { display: inline; padding: 0 4px; font-size: 0.95rem; vertical-align: 1px; }
+.flash .speak.inline { font-size: 1.2rem; }
+.mic-wrap { display: grid; gap: 4px; justify-items: center; }
+.mic { border: 1px solid var(--accent); background: transparent; color: var(--accent); border-radius: 999px; padding: 6px 14px; font-weight: 600; font-size: 0.85rem; }
+.mic.listening { background: var(--accent); color: var(--surface); }
+.mic-out { margin: 0; font-size: 0.85rem; min-height: 0; text-align: center; }
+.mic-out.good { color: var(--accent); }
+.mic-out.close { color: var(--mango); }
+.mic-out.miss { color: var(--fix); }
+.btn.small { padding: 5px 12px; font-size: 0.82rem; }
+.snd-intro h2 { font-family: var(--display); font-weight: 800; font-size: 1.3rem; margin: 0 0 6px; }
+.snd-intro p { margin: 0 0 12px; color: var(--muted); max-width: 62ch; }
+.snd-intro .warn { color: var(--mango); }
+.lessons { display: grid; gap: 10px; }
+.lesson { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.lesson summary { cursor: pointer; padding: 12px 16px; font-family: var(--display); font-weight: 600; font-size: 1.05rem; list-style-position: inside; }
+.lesson-body { padding: 0 16px 16px; display: grid; gap: 10px; }
+.lesson .rule { margin: 0; }
+.lesson .tip { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.snd-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 8px; }
+.snd { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; background: var(--bg); min-width: 0; }
+.snd .mic-wrap { justify-items: start; }
+.snd .mic-out { text-align: left; }
+.snd-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.snd-w { font-family: var(--display); font-weight: 600; font-size: 1.2rem; }
+.snd-say { color: var(--mango); font-weight: 600; font-size: 0.85rem; }
+.snd-en { color: var(--muted); font-size: 0.85rem; width: 100%; }
+.snd-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+.pairs { display: grid; gap: 8px; }
+.pair { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 8px; }
+.pair .vs { color: var(--muted); font-size: 0.8rem; font-weight: 600; }
+.voice-help { color: var(--muted); font-size: 0.88rem; padding: 6px 4px; }
+.voice-help h3 { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin: 8px 0 4px; }
+.voice-help p { margin: 0 0 6px; }
+@media (max-width: 520px) { .pair { grid-template-columns: 1fr; } .pair .vs { justify-self: center; } }
+
 /* Dialogues */
 #dlg-chips { margin-bottom: 14px; }
 .dlg-head h2 { font-family: var(--display); font-weight: 800; font-size: 1.3rem; margin: 0 0 6px; text-wrap: balance; }
@@ -170,18 +212,20 @@ main { padding-block: 16px 48px; }
 <header>
   <div class="wrap">
     <div class="head">
-      <h1>Mi banco de frases<small id="subtitle">Loading phrases…</small></h1>
+      <h1><span id="title">Mi banco de frases</span><small id="subtitle">Loading phrases…</small></h1>
       <div class="head-right">
+        <div class="langs" role="group" aria-label="Language" id="langs"></div>
+        <button id="theme-btn" class="theme-btn" type="button" aria-label="Switch light or dark mode" title="Light / dark mode"></button>
+      </div>
       <div class="tabs" role="tablist">
         <button id="tab-browse" role="tab" aria-selected="true">Browse</button>
         <button id="tab-practise" role="tab" aria-selected="false">Practise</button>
         <button id="tab-dialogues" role="tab" aria-selected="false">Dialogues</button>
-      </div>
-      <button id="theme-btn" class="theme-btn" type="button" aria-label="Switch light or dark mode" title="Light / dark mode"></button>
+        <button id="tab-sounds" role="tab" aria-selected="false" hidden>Sounds</button>
       </div>
     </div>
     <div class="controls" id="controls">
-      <input id="q" class="search" type="search" placeholder="Search Spanish or English…" autocomplete="off">
+      <input id="q" class="search" type="search" placeholder="Search…" autocomplete="off">
       <div class="chips" id="cat-chips" aria-label="Category"></div>
       <div class="chips" id="country-chips" aria-label="Country and status"></div>
     </div>
@@ -213,25 +257,36 @@ main { padding-block: 16px 48px; }
     <div class="chips" id="dlg-chips" aria-label="Dialogue"></div>
     <div id="dlg"></div>
   </section>
+
+  <section id="view-sounds" hidden>
+    <div class="snd-intro" id="snd-intro"></div>
+    <div class="lessons" id="lessons"></div>
+  </section>
 </main>
 
 <script>
 (function () {
-  var COUNTRIES = {
-    general: { flag: "\u{1F30E}", name: "General" },
-    CO: { flag: "\u{1F1E8}\u{1F1F4}", name: "Colombia" },
-    VE: { flag: "\u{1F1FB}\u{1F1EA}", name: "Venezuela" },
-    AR: { flag: "\u{1F1E6}\u{1F1F7}", name: "Argentina" },
-    PY: { flag: "\u{1F1F5}\u{1F1FE}", name: "Paraguay" }
+  // ---------- languages ----------
+  var LANGS = {
+    es: { code: "es", label: "ES", flag: "\u{1F1E8}\u{1F1F4}", name: "Spanish", native: "Español", base: "", title: "Mi banco de frases",
+          speech: ["es-CO", "es-419", "es-US", "es-MX", "es-AR", "es-VE", "es-CL", "es-PE", "es"], learnedKey: "phrasebank.learned",
+          swapLabel: "Not Spain/Mexico", done: "¡Listo!",
+          countries: { general: { flag: "\u{1F30E}", name: "General" }, CO: { flag: "\u{1F1E8}\u{1F1F4}", name: "Colombia" }, VE: { flag: "\u{1F1FB}\u{1F1EA}", name: "Venezuela" }, AR: { flag: "\u{1F1E6}\u{1F1F7}", name: "Argentina" }, PY: { flag: "\u{1F1F5}\u{1F1FE}", name: "Paraguay" } } },
+    it: { code: "it", label: "IT", flag: "\u{1F1EE}\u{1F1F9}", name: "Italian", native: "Italiano", base: "it/", title: "Le mie frasi",
+          speech: ["it-IT", "it"], learnedKey: "phrasebank.learned.it", swapLabel: "Swap", done: "Fatto!",
+          countries: { IT: { flag: "\u{1F1EE}\u{1F1F9}", name: "Italy" } } },
+    pt: { code: "pt", label: "PT", flag: "\u{1F1E7}\u{1F1F7}", name: "Portuguese", native: "Português", base: "pt/", title: "Minhas frases",
+          speech: ["pt-BR"], learnedKey: "phrasebank.learned.pt", swapLabel: "Not Portugal", done: "Pronto!",
+          countries: { BR: { flag: "\u{1F1E7}\u{1F1F7}", name: "Brazil" } } }
   };
+  var L = LANGS.es;
   var PAGE = 60;
-  var LS_KEY = "phrasebank.learned";
 
-  var phrases = [];
+  var phrases = [], dlgs = [], lessons = [];
   var learned = new Set();
-  var db = null;
   var state = { q: "", cat: "All", country: "All", show: "All", shown: PAGE, tab: "browse" };
   var prac = { dir: "es", queue: [], current: null, revealed: false, right: 0, again: 0, key: "" };
+  var dlg = { sel: 0, hideEn: false, practise: false, shown: {} };
 
   function $(id) { return document.getElementById(id); }
   function h(tag, attrs, kids) {
@@ -253,37 +308,118 @@ main { padding-block: 16px 48px; }
     return (+p[2]) + " " + m + " " + p[0];
   }
   function countriesOf(p) { var c = p.country; return Array.isArray(c) ? c : [c || "general"]; }
-  function flags(p) { return countriesOf(p).map(function (c) { return (COUNTRIES[c] || { flag: c }).flag; }).join(" "); }
+  function flags(p) { return countriesOf(p).map(function (c) { return (L.countries[c] || { flag: c }).flag; }).join(" "); }
   function newestDate() { return phrases.reduce(function (m, p) { return p.added > m ? p.added : m; }, ""); }
 
-  // ---------- learned state (synced via the artifact store, cached locally) ----------
-  function loadLocal() {
-    try { var raw = localStorage.getItem(LS_KEY); if (raw) learned = new Set(JSON.parse(raw)); } catch (e) {}
-  }
-  function saveLocal() {
-    try { localStorage.setItem(LS_KEY, JSON.stringify(Array.from(learned))); } catch (e) {}
-  }
-  function connectDb() {
-    if (!window.claude || !window.claude.use) return;
-    window.claude.use("db").then(function (d) {
-      if (!d) return;
-      db = d;
-      db.collection("learned").onSnapshot(function (snap) {
-        if (snap.metadata.fromCache && snap.empty) return;
-        var next = new Set();
-        snap.docs.forEach(function (doc) { if (doc.exists) next.add(doc.id); });
-        learned = next; saveLocal(); renderAll();
-      }, function () { db = null; });
-    }).catch(function () {});
+  // ---------- learned (saved in this browser, per language) ----------
+  function loadLearned() {
+    learned = new Set();
+    try { var raw = localStorage.getItem(L.learnedKey); if (raw) learned = new Set(JSON.parse(raw)); } catch (e) {}
   }
   function setLearned(id, on) {
     if (on) learned.add(id); else learned.delete(id);
-    saveLocal();
-    if (db) {
-      var ref = db.collection("learned").doc(id);
-      (on ? ref.set({ learned: true, at: new Date().toISOString().slice(0, 10) }) : ref.delete())
-        .catch(function () { /* stays saved on this device */ });
+    try { localStorage.setItem(L.learnedKey, JSON.stringify(Array.from(learned))); } catch (e) {}
+  }
+
+  // ---------- speech out (the device's own voices) ----------
+  var syn = ("speechSynthesis" in window) && typeof SpeechSynthesisUtterance === "function" ? window.speechSynthesis : null;
+  var voiceCache = {};
+  if (syn) { try { syn.getVoices(); syn.onvoiceschanged = function () { voiceCache = {}; }; } catch (e) { syn = null; } }
+  function pickVoice() {
+    if (voiceCache[L.code] !== undefined) return voiceCache[L.code];
+    var all = syn.getVoices().filter(function (v) { return v.lang.toLowerCase().indexOf(L.code) === 0; });
+    var good = /natural|neural|premium|enhanced|google|siri/i;
+    var pick = null;
+    for (var i = 0; i < L.speech.length && !pick; i++) {
+      var want = L.speech[i].toLowerCase();
+      var hits = all.filter(function (v) { var l = v.lang.replace("_", "-").toLowerCase(); return l === want || (want.length === 2 && l.indexOf(want) === 0); });
+      if (L.code === "pt") hits = hits.filter(function (v) { return !/pt[-_]pt/i.test(v.lang); });
+      if (hits.length) pick = hits.sort(function (a, b) { return (good.test(b.name) ? 1 : 0) - (good.test(a.name) ? 1 : 0); })[0];
     }
+    if (!pick && L.code !== "pt") pick = all[0] || null;
+    if (!pick && L.code === "pt") pick = all.filter(function (v) { return !/pt[-_]pt/i.test(v.lang); })[0] || null;
+    if (syn.getVoices().length) voiceCache[L.code] = pick;
+    return pick;
+  }
+  function utter(text, rate, pitch) {
+    var u = new SpeechSynthesisUtterance(text), v = pickVoice();
+    u.lang = v ? v.lang : L.speech[0];
+    if (v) u.voice = v;
+    u.rate = rate || 1; u.pitch = pitch || 1;
+    return u;
+  }
+  function say(text, rate) {
+    if (!syn) return;
+    stopPlayback(true);
+    syn.cancel();
+    syn.speak(utter(text, rate));
+  }
+  function speakBtn(text, extraClass) {
+    if (!syn) return null;
+    return h("button", { class: "speak" + (extraClass ? " " + extraClass : ""), type: "button", "aria-label": "Listen", title: "Listen", onclick: function (e) { e.stopPropagation(); say(text); } }, ["\u{1F50A}"]);
+  }
+
+  // ---------- speech in (pronunciation check) ----------
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+  var activeRec = null;
+  function lev(a, b) {
+    var m = a.length, n = b.length, d = [], i, j;
+    for (i = 0; i <= m; i++) { d[i] = [i]; }
+    for (j = 1; j <= n; j++) d[0][j] = j;
+    for (i = 1; i <= m; i++) for (j = 1; j <= n; j++)
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    return d[m][n];
+  }
+  function clean(s) { return norm(s).replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim(); }
+  function similarity(target, heard) {
+    var a = clean(target), b = clean(heard);
+    if (!a || !b) return 0;
+    return 1 - lev(a, b) / Math.max(a.length, b.length);
+  }
+  // Renders a mic button + result line. target = what you should say.
+  function micCheck(target) {
+    if (!SR) return null;
+    var out = h("p", { class: "mic-out", "aria-live": "polite" });
+    var btn = h("button", { class: "mic", type: "button", "aria-label": "Say it and check my pronunciation", title: "Say it" }, ["\u{1F3A4} Say it"]);
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      if (activeRec) { try { activeRec.abort(); } catch (x) {} activeRec = null; }
+      if (syn) syn.cancel();
+      var rec = new SR();
+      activeRec = rec;
+      rec.lang = L.speech[0].length > 2 ? L.speech[0] : (L.code === "it" ? "it-IT" : L.code);
+      rec.interimResults = false;
+      rec.maxAlternatives = 5;
+      btn.classList.add("listening"); btn.textContent = "\u{1F3A4} Listening…";
+      out.className = "mic-out"; out.textContent = "";
+      var got = false;
+      rec.onresult = function (ev) {
+        got = true;
+        var best = { s: 0, t: "" }, alts = ev.results[0];
+        for (var i = 0; i < alts.length; i++) {
+          var s = similarity(target, alts[i].transcript);
+          if (s > best.s) best = { s: s, t: alts[i].transcript };
+        }
+        var pct = Math.round(best.s * 100);
+        if (best.s >= 0.85) { out.className = "mic-out good"; out.textContent = "✅ Spot on (" + pct + "%). Heard: “" + best.t + "”"; }
+        else if (best.s >= 0.6) { out.className = "mic-out close"; out.textContent = "\u{1F7E1} Close (" + pct + "%). Heard: “" + best.t + "”. Listen again and copy the rhythm."; }
+        else { out.className = "mic-out miss"; out.textContent = "❌ Try again (" + pct + "%). Heard: “" + best.t + "”"; }
+      };
+      rec.onerror = function (ev) {
+        got = true;
+        out.className = "mic-out miss";
+        out.textContent = ev.error === "not-allowed" || ev.error === "service-not-allowed"
+          ? "Microphone blocked. Allow the mic for this site in your browser settings."
+          : ev.error === "no-speech" ? "Didn't hear anything. Tap and speak right away." : "Couldn't check that one (" + ev.error + "). Try again.";
+      };
+      rec.onend = function () {
+        btn.classList.remove("listening"); btn.textContent = "\u{1F3A4} Say it";
+        if (!got) { out.className = "mic-out miss"; out.textContent = "Didn't catch that. Tap and try again."; }
+        if (activeRec === rec) activeRec = null;
+      };
+      try { rec.start(); } catch (x) { btn.textContent = "\u{1F3A4} Say it"; }
+    });
+    return h("div", { class: "mic-wrap" }, [btn, out]);
   }
 
   // ---------- filtering ----------
@@ -294,7 +430,7 @@ main { padding-block: 16px 48px; }
     if (state.show === "Learned" && !learned.has(p.id)) return false;
     if (state.show === "My mistakes" && p.type === "phrase") return false;
     if (state.q) {
-      var hay = norm([p.es, p.en, p.example, p.youSaid, p.note, p.category].join(" "));
+      var hay = norm([p.es, p.en, p.example, p.youSaid, p.note, p.category, p.say].join(" "));
       if (hay.indexOf(norm(state.q)) === -1) return false;
     }
     return true;
@@ -324,11 +460,14 @@ main { padding-block: 16px 48px; }
     });
 
     var ct = $("country-chips"); ct.textContent = "";
-    ct.appendChild(chip("All countries", null, state.country === "All", function () { state.country = "All"; state.shown = PAGE; renderAll(); }));
-    Object.keys(COUNTRIES).forEach(function (code) {
-      var label = COUNTRIES[code].flag + " " + COUNTRIES[code].name;
-      ct.appendChild(chip(label, null, state.country === code, function () { state.country = state.country === code ? "All" : code; state.shown = PAGE; renderAll(); }));
-    });
+    var codes = Object.keys(L.countries);
+    if (codes.length > 1) {
+      ct.appendChild(chip("All countries", null, state.country === "All", function () { state.country = "All"; state.shown = PAGE; renderAll(); }));
+      codes.forEach(function (code) {
+        var label = L.countries[code].flag + " " + L.countries[code].name;
+        ct.appendChild(chip(label, null, state.country === code, function () { state.country = state.country === code ? "All" : code; state.shown = PAGE; renderAll(); }));
+      });
+    }
     ["Not learned", "Learned", "My mistakes"].forEach(function (s) {
       ct.appendChild(chip(s, null, state.show === s, function () { state.show = state.show === s ? "All" : s; state.shown = PAGE; renderAll(); }));
     });
@@ -338,19 +477,20 @@ main { padding-block: 16px 48px; }
   function card(p, newest) {
     var isL = learned.has(p.id);
     var body = h("div", { class: "body" }, [
-      h("p", { class: "es", lang: "es", text: p.es }),
+      h("p", { class: "es", lang: L.code }, [p.es + " ", speakBtn(p.es, "inline")]),
+      p.say ? h("p", { class: "say", text: "\u{1F5E3} " + p.say }) : null,
       h("p", { class: "en", text: p.en }),
-      h("p", { class: "ex", lang: "es", text: p.example }),
-      p.youSaid ? h("p", { class: "said" }, ["You said: ", h("s", { lang: "es", text: p.youSaid })]) : null,
+      h("p", { class: "ex", lang: L.code, text: p.example }),
+      p.youSaid ? h("p", { class: "said" }, ["You said: ", h("s", { lang: L.code, text: p.youSaid })]) : null,
       p.note ? h("p", { class: "note", text: p.note }) : null
     ]);
     var btn = h("button", { class: "learn", "aria-pressed": String(isL), onclick: function () { setLearned(p.id, !learned.has(p.id)); renderAll(); } },
       [isL ? "✓ Learned" : "Mark learned"]);
     var meta = h("div", { class: "meta" }, [
-      h("span", { class: "tag", text: flags(p) + " " + countriesOf(p).map(function (c) { return (COUNTRIES[c] || { name: c }).name; }).join(", ") }),
+      h("span", { class: "tag", text: flags(p) + " " + countriesOf(p).map(function (c) { return (L.countries[c] || { name: c }).name; }).join(", ") }),
       h("span", { class: "tag", text: p.category }),
       p.type === "fix" ? h("span", { class: "tag fix", text: p.times > 1 ? "My mistake ×" + p.times : "My mistake" }) : null,
-      p.type === "swap" ? h("span", { class: "tag swap", text: "Not Spain/Mexico" }) : null,
+      p.type === "swap" ? h("span", { class: "tag swap", text: L.swapLabel }) : null,
       p.type === "bonus" ? h("span", { class: "tag bonus", text: "Bonus" }) : null,
       p.added === newest ? h("span", { class: "tag new", text: "New" }) : null,
       h("span", { class: "date", text: fmtDate(p.added) })
@@ -365,7 +505,7 @@ main { padding-block: 16px 48px; }
       ? res.length + " phrases, newest first"
       : res.length + " of " + phrases.length + " phrases";
     if (!phrases.length) {
-      list.appendChild(h("div", { class: "empty" }, ["No phrases yet. After a Spanish conversation, run ", h("code", { text: "/spanish" }), " in Claude Code and paste the transcript."]));
+      list.appendChild(h("div", { class: "empty", text: "No phrases yet. After a " + L.name + " conversation, the nightly update adds them here." }));
     } else if (!res.length) {
       list.appendChild(h("div", { class: "empty", text: "Nothing matches. Try a different search or clear a filter." }));
     }
@@ -376,7 +516,7 @@ main { padding-block: 16px 48px; }
 
   // ---------- practise ----------
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-  function poolKey() { return [state.q, state.cat, state.country, state.show, $("incl-learned").checked, $("newest-only").checked, phrases.length].join("|"); }
+  function poolKey() { return [L.code, state.q, state.cat, state.country, state.show, $("incl-learned").checked, $("newest-only").checked, phrases.length].join("|"); }
   function buildQueue() {
     var newest = newestDate();
     var pool = phrases.filter(function (p) {
@@ -391,12 +531,14 @@ main { padding-block: 16px 48px; }
   }
   function nextCard() { prac.current = prac.queue.shift() || null; prac.revealed = false; renderPractise(); }
   function renderPractise() {
+    $("dir-es").textContent = L.name + " → English";
+    $("dir-en").textContent = "English → " + L.name;
     if (prac.key !== poolKey()) { buildQueue(); return; }
     var f = $("flash"), b = $("flash-btns"); f.textContent = ""; b.textContent = "";
     var p = prac.current;
     if (!p) {
       var done = prac.right + prac.again > 0;
-      f.appendChild(h("p", { class: "q", text: done ? "¡Listo!" : "No cards here" }));
+      f.appendChild(h("p", { class: "q", text: done ? L.done : "No cards here" }));
       f.appendChild(h("p", { class: "hint", text: done
         ? "You got " + prac.right + " right first time. Go again to repeat the set."
         : "Your filters leave nothing to practise. Clear a filter, or tick “Include learned”." }));
@@ -404,144 +546,73 @@ main { padding-block: 16px 48px; }
       $("score").textContent = "";
       return;
     }
-    var esFirst = prac.dir === "es";
-    f.appendChild(h("span", { class: "dir", text: (esFirst ? "What does this mean?" : "Say it in Spanish") + " · " + flags(p) + " " + p.category }));
-    f.appendChild(h("p", { class: "q", lang: esFirst ? "es" : "en", text: esFirst ? p.es : p.en }));
+    var tFirst = prac.dir === "es";
+    f.appendChild(h("span", { class: "dir", text: (tFirst ? "What does this mean?" : "Say it in " + L.name) + " · " + flags(p) + " " + p.category }));
+    if (tFirst) {
+      f.appendChild(h("p", { class: "q", lang: L.code }, [p.es + " ", speakBtn(p.es, "inline")]));
+      if (p.say) f.appendChild(h("p", { class: "say", text: "\u{1F5E3} " + p.say }));
+    } else {
+      f.appendChild(h("p", { class: "q", lang: "en", text: p.en }));
+      if (!prac.revealed) f.appendChild(micCheck(p.es));
+    }
     if (prac.revealed) {
-      f.appendChild(h("p", { class: "a", lang: esFirst ? "en" : "es", text: esFirst ? p.en : p.es }));
-      f.appendChild(h("p", { class: "ex", lang: "es", text: p.example }));
+      if (tFirst) f.appendChild(h("p", { class: "a", text: p.en }));
+      else {
+        f.appendChild(h("p", { class: "a", lang: L.code }, [p.es + " ", speakBtn(p.es, "inline")]));
+        if (p.say) f.appendChild(h("p", { class: "say", text: "\u{1F5E3} " + p.say }));
+        f.appendChild(micCheck(p.es));
+      }
+      f.appendChild(h("p", { class: "ex", lang: L.code, text: p.example }));
       if (p.youSaid) f.appendChild(h("p", { class: "said" }, ["You once said: ", h("s", { text: p.youSaid })]));
       b.appendChild(h("button", { class: "btn", onclick: function () { prac.again++; prac.queue.splice(Math.min(3, prac.queue.length), 0, p); nextCard(); }, text: "Again" }));
       b.appendChild(h("button", { class: "btn primary", onclick: function () { prac.right++; nextCard(); }, text: "Got it" }));
       b.appendChild(h("button", { class: "btn", onclick: function () { setLearned(p.id, true); prac.right++; prac.key = poolKey(); nextCard(); }, text: "Mark learned" }));
     } else {
-      f.appendChild(h("p", { class: "hint", text: "Say your answer out loud, then check." }));
+      f.appendChild(h("p", { class: "hint", text: tFirst ? "Say your answer out loud, then check." : (SR ? "Tap \u{1F3A4} and say it, or just say it out loud, then check." : "Say it out loud, then check.") }));
       b.appendChild(h("button", { class: "btn primary", id: "reveal", onclick: function () { prac.revealed = true; renderPractise(); }, text: "Show answer" }));
     }
     $("score").textContent = prac.queue.length + " left · " + prac.right + " got it · " + prac.again + " again";
   }
 
   // ---------- dialogues ----------
-  var dlgs = [];
-  var dlg = { sel: 0, hideEn: false, practise: false, shown: {} };
-  var tts = null;          // Claude's voice, where this view offers it
-  var ttsOff = false;      // the viewer turned reading aloud off: respect it, no fallback
-  var webSpeech = ("speechSynthesis" in window) && typeof SpeechSynthesisUtterance === "function";
-  var player = { state: "idle", cur: null, label: "", via: null };
-
-  function canSpeak() { return !ttsOff && (!!tts || webSpeech); }
-
-  function connectTts() {
-    if (!window.claude || !window.claude.use) return;
-    window.claude.use("tts").then(function (t) {
-      if (!t) return;
-      tts = t;
-      t.onLine(function (e) { if (e.id) setCur(e.id); });
-      t.onState(function (e) {
-        if (player.via !== "tts") return;
-        if (e.state === "idle") {
-          if (e.reason === "not_granted") { ttsOff = true; tts = null; }
-          if (e.reason === "unavailable") { tts = null; }
-          setPlayer("idle");
-        } else setPlayer(e.state === "starting" ? "speaking" : e.state);
-      });
-      if (state.tab === "dialogues") renderDialogues();
-    }).catch(function () {});
-  }
-
-  // Phone fallback: the browser's own Spanish voice, preferring Latin American accents.
-  function pickWebVoice() {
-    var vs = window.speechSynthesis.getVoices().filter(function (v) { return /^es/i.test(v.lang); });
-    var prefs = ["es-CO", "es-419", "es-US", "es-MX", "es-AR", "es-VE", "es-CL", "es-PE"];
-    for (var i = 0; i < prefs.length; i++) {
-      var hit = vs.filter(function (v) { return v.lang.replace("_", "-").toLowerCase() === prefs[i].toLowerCase(); });
-      if (hit.length) { return hit.sort(function (a, b) { return (/natural|neural|premium|enhanced|google/i.test(b.name) ? 1 : 0) - (/natural|neural|premium|enhanced|google/i.test(a.name) ? 1 : 0); })[0]; }
-    }
-    return vs[0] || null;
-  }
-  if (webSpeech) { try { window.speechSynthesis.getVoices(); window.speechSynthesis.onvoiceschanged = function () {}; } catch (e) { webSpeech = false; } }
-
+  var player = { state: "idle", cur: null, label: "" };
   function setCur(id) {
     player.cur = id;
     var els = document.querySelectorAll(".bubble.playing");
     for (var i = 0; i < els.length; i++) els[i].classList.remove("playing");
-    if (!id) return;
-    var el = document.querySelector('[data-line="' + id + '"]');
-    if (el) {
-      el.classList.add("playing");
-      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      el.scrollIntoView({ block: "center", behavior: reduce ? "auto" : "smooth" });
-      var step = el.getAttribute("data-step");
-      player.label = step || "";
+    if (id) {
+      var el = document.querySelector('[data-line="' + id + '"]');
+      if (el) {
+        el.classList.add("playing");
+        var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        el.scrollIntoView({ block: "center", behavior: reduce ? "auto" : "smooth" });
+        player.label = el.getAttribute("data-step") || "";
+      }
     }
     updatePlayerUI();
   }
-  function setPlayer(s) {
-    player.state = s;
-    if (s === "idle") { player.via = null; setCur(null); }
-    updatePlayerUI();
-  }
+  function setPlayer(s) { player.state = s; if (s === "idle") setCur(null); else updatePlayerUI(); }
   function updatePlayerUI() {
     var main = $("pl-main"), stop = $("pl-stop"), st = $("pl-status");
     if (!main) return;
     main.textContent = player.state === "speaking" ? "⏸ Pause" : player.state === "paused" ? "▶ Resume" : "▶ Play the whole conversation";
     stop.hidden = player.state === "idle";
     st.textContent = player.state === "idle" ? "" : (player.state === "paused" ? "Paused" : "Playing") + (player.label ? " · " + player.label : "");
-    var btns = document.querySelectorAll(".speak");
-    for (var i = 0; i < btns.length; i++) {
-      var on = btns[i].getAttribute("data-for") === player.cur && player.state !== "idle";
-      btns[i].setAttribute("aria-pressed", String(on));
-    }
   }
-
-  // lines: [{id, text, who}]
+  var playToken = 0;
   function playLines(lines) {
-    stopPlayback(true);
-    if (tts) {
-      player.via = "tts";
-      setPlayer("speaking");
-      tts.speak(lines.map(function (l) {
-        return { text: l.text, id: l.id, language: "es-CO", voice: l.who === "them" ? "airy" : "buttery" };
-      }), { language: "es-CO", rate: 1 }).catch(function (err) {
-        if (!err) return;
-        if (err.code === "not_granted") { ttsOff = true; tts = null; setPlayer("idle"); renderDialogues(); }
-        else if (err.code !== "stopped") { setPlayer("idle"); }
-      });
-      return;
-    }
-    if (!webSpeech || ttsOff) return;
-    var syn = window.speechSynthesis, v = pickWebVoice();
+    if (!syn) return;
     syn.cancel();
-    player.via = "web";
+    var token = ++playToken;
     lines.forEach(function (l, i) {
-      var u = new SpeechSynthesisUtterance(l.text);
-      u.lang = v ? v.lang : "es-US";
-      if (v) u.voice = v;
-      u.rate = 1;
-      u.pitch = l.who === "them" ? 1.12 : 0.9;   // two different-sounding speakers
-      u.onstart = function () { if (player.via === "web") setCur(l.id); };
-      if (i === lines.length - 1) {
-        u.onend = u.onerror = function () { if (player.via === "web") setPlayer("idle"); };
-      }
+      var u = utter(l.text, 1, l.who === "them" ? 1.12 : 0.9);
+      u.onstart = function () { if (token === playToken) setCur(l.id); };
+      if (i === lines.length - 1) u.onend = u.onerror = function () { if (token === playToken) setPlayer("idle"); };
       syn.speak(u);
     });
     setPlayer("speaking");
   }
-  function pausePlayback() {
-    if (player.via === "tts" && tts) tts.pause().catch(function () {});
-    else if (player.via === "web") { window.speechSynthesis.pause(); setPlayer("paused"); }
-  }
-  function resumePlayback() {
-    if (player.via === "tts" && tts) tts.resume().catch(function () {});
-    else if (player.via === "web") { window.speechSynthesis.resume(); setPlayer("speaking"); }
-  }
-  function stopPlayback(quiet) {
-    var via = player.via;
-    player.via = null;
-    if (via === "tts" && tts) tts.stop().catch(function () {});
-    if (via === "web") window.speechSynthesis.cancel();
-    if (!quiet) setPlayer("idle");
-  }
+  function stopPlayback(quiet) { playToken++; if (syn) syn.cancel(); if (!quiet) setPlayer("idle"); else { player.state = "idle"; player.cur = null; } }
   function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
   function playWhole() {
     var d = dlgs[dlg.sel], lines = [];
@@ -553,18 +624,14 @@ main { padding-block: 16px 48px; }
     if (dlg.practise) { dlg.shown = {}; d.steps.forEach(function (s, i) { dlg.shown[i] = true; }); renderDialogues(); }
     playLines(lines);
   }
-
   function bubble(line, id, stepLabel, who) {
     var btn = null;
-    if (canSpeak()) {
-      btn = h("button", { class: "speak", "data-for": id, "aria-pressed": "false", "aria-label": "Play this line", title: "Play this line" }, ["\u{1F50A}"]);
-      btn.addEventListener("click", function () {
-        if (player.cur === id && player.state !== "idle") { stopPlayback(); return; }
-        playLines([{ id: id, text: line.es, who: who }]);
-      });
+    if (syn) {
+      btn = h("button", { class: "speak", "aria-label": "Play this line", title: "Play this line" }, ["\u{1F50A}"]);
+      btn.addEventListener("click", function () { playLines([{ id: id, text: line.es, who: who }]); });
     }
     return h("div", { class: "bubble", "data-line": id, "data-step": stepLabel }, [
-      h("p", { class: "l-es", lang: "es" }, [line.es + "  ", h("span", { class: "fl", text: flags(line) })]),
+      h("p", { class: "l-es", lang: L.code }, [line.es + "  ", h("span", { class: "fl", text: flags(line) })]),
       btn,
       h("p", { class: "l-en", text: line.en }),
       line.note ? h("p", { class: "l-note", text: line.note }) : null
@@ -573,12 +640,13 @@ main { padding-block: 16px 48px; }
   function renderDialogues() {
     var chips = $("dlg-chips"), box = $("dlg");
     chips.textContent = ""; box.textContent = "";
-    if (!dlgs.length) { box.appendChild(h("div", { class: "empty", text: "No dialogues yet." })); return; }
+    if (!dlgs.length) { box.appendChild(h("div", { class: "empty", text: "No dialogues yet for " + L.name + "." })); return; }
+    if (dlg.sel >= dlgs.length) dlg.sel = 0;
     chips.hidden = dlgs.length < 2;
     dlgs.forEach(function (d, i) {
       chips.appendChild(chip(d.title, null, dlg.sel === i, function () { stopPlayback(); dlg.sel = i; dlg.shown = {}; renderDialogues(); }));
     });
-    var d = dlgs[dlg.sel];
+    var d = dlgs[dlg.sel], themName = d.themName || "Barista";
     box.className = dlg.hideEn ? "dlg-hide-en" : "";
     box.appendChild(h("div", { class: "dlg-head" }, [h("h2", { text: d.title }), h("p", { text: d.intro })]));
 
@@ -586,23 +654,30 @@ main { padding-block: 16px 48px; }
     en.addEventListener("change", function () { dlg.hideEn = !en.checked; renderDialogues(); });
     var pr = h("input", { type: "checkbox", id: "dlg-pr" }); pr.checked = dlg.practise;
     pr.addEventListener("change", function () { dlg.practise = pr.checked; dlg.shown = {}; renderDialogues(); });
-    box.appendChild(h("div", { class: "dlg-opts" }, [
-      h("label", null, [en, "Show English"]),
-      h("label", null, [pr, "Practise: hide my lines"])
-    ]));
+    box.appendChild(h("div", { class: "dlg-opts" }, [h("label", null, [en, "Show English"]), h("label", null, [pr, "Practise: hide my lines"])]));
 
+    if (syn) {
+      box.appendChild(h("div", { class: "player" }, [
+        h("button", { class: "btn primary", id: "pl-main", onclick: function () {
+          if (player.state === "speaking") { syn.pause(); setPlayer("paused"); }
+          else if (player.state === "paused") { syn.resume(); setPlayer("speaking"); }
+          else playWhole();
+        } }),
+        h("button", { class: "btn", id: "pl-stop", onclick: function () { stopPlayback(); }, text: "■ Stop" }),
+        h("span", { class: "pl-status", id: "pl-status" })
+      ]));
+    }
     if (d.vocab && d.vocab.length) {
       box.appendChild(h("div", { class: "vocab" }, [
         h("h3", { text: "Words you'll hear" }),
         h("ul", null, d.vocab.map(function (v) {
-          return h("li", null, [h("b", { lang: "es", text: v.es }), " ", h("span", { text: "· " + v.en + " " + flags(v) })]);
+          return h("li", null, [h("b", { lang: L.code, text: v.es }), " ", h("span", { text: "· " + v.en + " " + flags(v) })]);
         }))
       ]));
     }
-
     var steps = h("div", { class: "steps" });
     d.steps.forEach(function (s, i) {
-      var them = h("div", { class: "side them" }, [h("span", { class: "who", text: "Barista · " + s.label })]
+      var them = h("div", { class: "side them" }, [h("span", { class: "who", text: themName + " · " + s.label })]
         .concat(s.them.map(function (l, j) { return bubble(l, "s" + i + "-t" + j, s.label, "them"); })));
       var youKids = [h("span", { class: "who", text: "You (any of these)" })];
       if (dlg.practise && !dlg.shown[i]) {
@@ -613,40 +688,74 @@ main { padding-block: 16px 48px; }
       steps.appendChild(h("div", { class: "step" }, [them, h("div", { class: "side you" }, youKids)]));
     });
     box.appendChild(steps);
-
-    if (canSpeak()) {
-      var bar = h("div", { class: "player" }, [
-        h("button", { class: "btn primary", id: "pl-main", onclick: function () {
-          if (player.state === "speaking") pausePlayback();
-          else if (player.state === "paused") resumePlayback();
-          else playWhole();
-        } }),
-        h("button", { class: "btn", id: "pl-stop", onclick: function () { stopPlayback(); }, text: "■ Stop" }),
-        h("span", { class: "pl-status", id: "pl-status" })
-      ]);
-      box.insertBefore(bar, box.children[2]);
-    } else {
-      box.insertBefore(h("p", { class: "note", text: "Audio isn't available in this app view. Open the link in Chrome or Safari on your phone to hear it." }), box.children[2]);
-    }
     if (player.cur) setCur(player.cur); else updatePlayerUI();
+  }
+
+  // ---------- sounds (pronunciation) ----------
+  function soundItem(it) {
+    return h("div", { class: "snd" }, [
+      h("div", { class: "snd-top" }, [
+        h("span", { class: "snd-w", lang: L.code, text: it.w }),
+        h("span", { class: "snd-say", text: it.say }),
+        h("span", { class: "snd-en", text: it.en })
+      ]),
+      h("div", { class: "snd-btns" }, [
+        syn ? h("button", { class: "btn small", type: "button", onclick: function () { say(it.w, 1); }, text: "\u{1F50A} Listen" }) : null,
+        syn ? h("button", { class: "btn small", type: "button", onclick: function () { say(it.w, 0.6); }, text: "\u{1F422} Slow" }) : null
+      ]),
+      micCheck(it.w)
+    ]);
+  }
+  function renderSounds() {
+    var intro = $("snd-intro"), box = $("lessons");
+    intro.textContent = ""; box.textContent = "";
+    intro.appendChild(h("h2", { text: L.name + " sounds" }));
+    intro.appendChild(h("p", { text: "Work through these in order. For each word: tap Listen (or Slow), copy it out loud, then tap \u{1F3A4} Say it. Your phone listens and tells you how close you were." + (SR ? "" : " (The \u{1F3A4} check needs Chrome or Safari, so it isn't available in this browser.)") }));
+    if (syn && !pickVoice()) intro.appendChild(h("p", { class: "warn", text: "Your device has no " + L.name + " voice installed, so Listen may sound wrong. Add one in your phone's speech settings (see the bottom of the Sounds tab)." }));
+    lessons.forEach(function (ls, n) {
+      var kids = [
+        h("h3", { text: (n + 1) + ". " + ls.title }),
+        h("p", { class: "rule", text: ls.rule }),
+        ls.tip ? h("p", { class: "tip", text: "Tip: " + ls.tip }) : null
+      ];
+      if (ls.pairs && ls.pairs.length) {
+        kids.push(h("div", { class: "pairs" }, ls.pairs.map(function (pr) {
+          return h("div", { class: "pair" }, [soundItem(pr.a), h("span", { class: "vs", text: "vs" }), soundItem(pr.b)]);
+        })));
+      }
+      if (ls.items && ls.items.length) kids.push(h("div", { class: "snd-grid" }, ls.items.map(soundItem)));
+      var det = h("details", { class: "lesson" }, [
+        h("summary", null, [h("span", { text: (n + 1) + ". " + ls.title })]),
+        h("div", { class: "lesson-body" }, kids.slice(1))
+      ]);
+      if (n === 0) det.open = true;
+      box.appendChild(det);
+    });
+    box.appendChild(h("div", { class: "voice-help" }, [
+      h("h3", { text: "Make the voice sound native" }),
+      h("p", { text: "iPhone: Settings → Accessibility → Spoken Content → Voices → " + L.name + " → download an Enhanced or Premium voice" + (L.code === "pt" ? " (pick Brazil, not Portugal)." : L.code === "it" ? " (Italy)." : " (pick a Latin American one).") }),
+      h("p", { text: "Android: Settings → search “Text-to-speech” → Google speech engine → Install voice data → " + L.native + (L.code === "pt" ? " (Brasil)." : ".") })
+    ]));
   }
 
   // ---------- shell ----------
   function renderAll() {
     renderChips();
-    if (state.tab === "browse") renderBrowse(); else if (state.tab === "practise") renderPractise(); else renderDialogues();
+    if (state.tab === "browse") renderBrowse();
+    else if (state.tab === "practise") renderPractise();
+    else if (state.tab === "dialogues") renderDialogues();
+    else renderSounds();
     var nL = phrases.filter(function (p) { return learned.has(p.id); }).length;
-    $("subtitle").textContent = phrases.length + " phrases · " + nL + " learned" + (db ? "" : " · saved on this device");
+    $("subtitle").textContent = phrases.length + " phrases · " + nL + " learned · saved on this device";
   }
   function setTab(t) {
+    if (t === "sounds" && !lessons.length) t = "browse";
     state.tab = t;
-    $("tab-browse").setAttribute("aria-selected", String(t === "browse"));
-    $("tab-practise").setAttribute("aria-selected", String(t === "practise"));
-    $("view-browse").hidden = t !== "browse";
-    $("tab-dialogues").setAttribute("aria-selected", String(t === "dialogues"));
-    $("view-practise").hidden = t !== "practise";
-    $("view-dialogues").hidden = t !== "dialogues";
-    $("controls").hidden = t === "dialogues";
+    ["browse", "practise", "dialogues", "sounds"].forEach(function (k) {
+      $("tab-" + k).setAttribute("aria-selected", String(t === k));
+      $("view-" + k).hidden = t !== k;
+    });
+    $("controls").hidden = t === "dialogues" || t === "sounds";
     renderAll();
   }
   function setDir(d) {
@@ -655,10 +764,57 @@ main { padding-block: 16px 48px; }
     $("dir-en").setAttribute("aria-pressed", String(d === "en"));
     prac.revealed = false; renderPractise();
   }
+  function getJson(url) {
+    return fetch(url, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
+  function renderLangs() {
+    var box = $("langs"); box.textContent = "";
+    Object.keys(LANGS).forEach(function (k) {
+      var lg = LANGS[k];
+      box.appendChild(h("button", { type: "button", "aria-pressed": String(L.code === k), title: lg.native, onclick: function () { if (L.code !== k) setLang(k, true); } },
+        [h("span", { class: "lf", text: lg.flag }), " " + lg.label]));
+    });
+  }
+  function setLang(code, fromClick) {
+    L = LANGS[code] || LANGS.es;
+    try { localStorage.setItem("phrasebank.lang", L.code); } catch (e) {}
+    if (fromClick) { try { history.replaceState(null, "", "#" + L.code); } catch (e) { location.hash = L.code; } }
+    document.documentElement.lang = L.code;
+    document.title = L.name + " Phrase Bank";
+    $("title").textContent = L.title;
+    $("q").placeholder = "Search " + L.name + " or English…";
+    stopPlayback(true);
+    state.q = ""; $("q").value = ""; state.cat = "All"; state.country = "All"; state.show = "All"; state.shown = PAGE;
+    prac.key = ""; dlg.sel = 0; dlg.shown = {};
+    phrases = []; dlgs = []; lessons = [];
+    loadLearned();
+    renderLangs();
+    $("subtitle").textContent = "Loading phrases…";
+    var mine = L.code;
+    Promise.all([
+      getJson(L.base + "phrases.json").catch(function () { return null; }),
+      getJson(L.base + "dialogues.json").catch(function () { return []; }),
+      getJson(L.base + "sounds.json").catch(function () { return []; })
+    ]).then(function (r) {
+      if (L.code !== mine) return;
+      if (r[0] === null) {
+        $("subtitle").textContent = "Couldn’t load phrases";
+        $("list").textContent = "";
+        $("list").appendChild(h("div", { class: "empty", text: "The phrase file didn’t load. Check your connection and refresh." }));
+        return;
+      }
+      phrases = r[0]; dlgs = r[1] || []; lessons = r[2] || [];
+      $("tab-dialogues").hidden = !dlgs.length;
+      $("tab-sounds").hidden = !lessons.length;
+      if ((state.tab === "sounds" && !lessons.length) || (state.tab === "dialogues" && !dlgs.length)) state.tab = "browse";
+      setTab(state.tab);
+    });
+  }
 
   $("tab-browse").addEventListener("click", function () { setTab("browse"); });
   $("tab-practise").addEventListener("click", function () { setTab("practise"); });
   $("tab-dialogues").addEventListener("click", function () { setTab("dialogues"); });
+  $("tab-sounds").addEventListener("click", function () { setTab("sounds"); });
   $("dir-es").addEventListener("click", function () { setDir("es"); });
   $("dir-en").addEventListener("click", function () { setDir("en"); });
   $("incl-learned").addEventListener("change", buildQueue);
@@ -670,20 +826,25 @@ main { padding-block: 16px 48px; }
     if (state.tab !== "practise" || e.target.tagName === "INPUT") return;
     if (e.key === " " || e.key === "Enter") { var r = $("reveal"); if (r) { e.preventDefault(); r.click(); } }
   });
+  window.addEventListener("hashchange", function () {
+    var k = location.hash.replace("#", "");
+    if (LANGS[k] && k !== L.code) setLang(k, false);
+  });
 
   // ---------- light / dark mode: Auto (follows the phone) -> Light -> Dark ----------
   var THEME_KEY = "phrasebank.theme";
-  function getTheme() { try { var t = localStorage.getItem(THEME_KEY); return t === "light" || t === "dark" ? t : "auto"; } catch (e) { return "auto"; } }
-  function applyTheme(t) {
+  function getTheme() { try { var x = localStorage.getItem(THEME_KEY); return x === "light" || x === "dark" ? x : "auto"; } catch (e) { return "auto"; } }
+  function applyTheme(x) {
     var root = document.documentElement;
-    if (t === "auto") root.removeAttribute("data-theme"); else root.setAttribute("data-theme", t);
-    try { if (t === "auto") localStorage.removeItem(THEME_KEY); else localStorage.setItem(THEME_KEY, t); } catch (e) {}
-    var dark = t === "dark" || (t === "auto" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    if (x === "auto") root.removeAttribute("data-theme"); else root.setAttribute("data-theme", x);
+    try { if (x === "auto") localStorage.removeItem(THEME_KEY); else localStorage.setItem(THEME_KEY, x); } catch (e) {}
+    var dark = x === "dark" || (x === "auto" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
     var metas = document.querySelectorAll('meta[name="theme-color"]');
     for (var i = 0; i < metas.length; i++) { metas[i].removeAttribute("media"); metas[i].setAttribute("content", dark ? "#0E1613" : "#EEF3F0"); }
     var b = $("theme-btn");
-    b.textContent = t === "light" ? "☀️ Light" : t === "dark" ? "\u{1F319} Dark" : "◐ Auto";
-    b.setAttribute("aria-label", "Theme: " + t + ". Tap to change.");
+    b.textContent = x === "light" ? "☀️" : x === "dark" ? "\u{1F319}" : "◐";
+    b.setAttribute("aria-label", "Theme: " + x + ". Tap to change.");
+    b.title = "Theme: " + x;
   }
   $("theme-btn").addEventListener("click", function () {
     var order = ["auto", "light", "dark"];
@@ -696,20 +857,9 @@ main { padding-block: 16px 48px; }
   }
   applyTheme(getTheme());
 
-  loadLocal();
-  connectTts();
-  fetch("dialogues.json", { cache: "no-store" })
-    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(function (data) { dlgs = data; if (state.tab === "dialogues") renderDialogues(); })
-    .catch(function () { $("tab-dialogues").hidden = true; });
-  fetch("phrases.json", { cache: "no-store" })
-    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(function (data) { phrases = data; renderAll(); connectDb(); })
-    .catch(function () {
-      $("subtitle").textContent = "Couldn’t load phrases.json";
-      $("list").textContent = "";
-      $("list").appendChild(h("div", { class: "empty", text: "The phrase file didn’t load. Ask Claude to republish the phrase bank site." }));
-    });
+  var start = location.hash.replace("#", "");
+  if (!LANGS[start]) { try { start = localStorage.getItem("phrasebank.lang") || "es"; } catch (e) { start = "es"; } }
+  setLang(LANGS[start] ? start : "es", false);
 })();
 </script>
 </body>
