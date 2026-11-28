@@ -438,7 +438,7 @@ main { padding-block: 16px 48px; }
   function sorted(list) {
     return list.slice().sort(function (a, b) {
       if (a.added !== b.added) return a.added < b.added ? 1 : -1;
-      return a.id < b.id ? 1 : -1;
+      return a.id < b.id ? -1 : 1;  // same day: in the order they were added (starter lessons read top to bottom)
     });
   }
 
@@ -502,7 +502,7 @@ main { padding-block: 16px 48px; }
     var res = sorted(phrases.filter(function (p) { return matches(p); }));
     var newest = newestDate();
     $("status").textContent = res.length === phrases.length
-      ? res.length + " phrases, newest first"
+      ? res.length + " phrases, newest day first"
       : res.length + " of " + phrases.length + " phrases";
     if (!phrases.length) {
       list.appendChild(h("div", { class: "empty", text: "No phrases yet. After a " + L.name + " conversation, the nightly update adds them here." }));
@@ -711,7 +711,7 @@ main { padding-block: 16px 48px; }
     intro.textContent = ""; box.textContent = "";
     intro.appendChild(h("h2", { text: L.name + " sounds" }));
     intro.appendChild(h("p", { text: "Work through these in order. For each word: tap Listen (or Slow), copy it out loud, then tap \u{1F3A4} Say it. Your phone listens and tells you how close you were." + (SR ? "" : " (The \u{1F3A4} check needs Chrome or Safari, so it isn't available in this browser.)") }));
-    if (syn && !pickVoice()) intro.appendChild(h("p", { class: "warn", text: "Your device has no " + L.name + " voice installed, so Listen may sound wrong. Add one in your phone's speech settings (see the bottom of the Sounds tab)." }));
+    if (syn && syn.getVoices().length && !pickVoice()) intro.appendChild(h("p", { class: "warn", text: "Your device has no " + L.name + " voice installed, so Listen may sound wrong. Add one in your phone's speech settings (see the bottom of the Sounds tab)." }));
     lessons.forEach(function (ls, n) {
       var kids = [
         h("h3", { text: (n + 1) + ". " + ls.title }),
