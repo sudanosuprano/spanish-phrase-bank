@@ -161,7 +161,31 @@ main { padding-block: 16px 48px; }
 .voice-help { color: var(--muted); font-size: 0.88rem; padding: 6px 4px; }
 .voice-help h3 { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin: 8px 0 4px; }
 .voice-help p { margin: 0 0 6px; }
+.tabs { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs button { flex: none; }
+@media (max-width: 480px) { .tabs button { padding: 6px 10px; font-size: 0.85rem; } }
 @media (max-width: 520px) { .pair { grid-template-columns: 1fr; } .pair .vs { justify-self: center; } }
+
+/* Hide-the-language toggle (Browse) */
+#status { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; justify-content: space-between; }
+.hide-toggle { display: inline-flex; gap: 6px; align-items: center; color: var(--fg); font-weight: 600; }
+.en.big { font-family: var(--display); font-weight: 600; font-size: 1.15rem; }
+.cover { margin-top: 8px; width: 100%; text-align: left; border: 1px dashed var(--accent); background: var(--accent-soft); color: var(--accent); border-radius: 10px; padding: 10px 12px; font-weight: 600; font-size: 0.9rem; }
+
+/* Flip cards */
+.fc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 12px; }
+.fc { perspective: 900px; cursor: pointer; min-height: 170px; border-radius: 14px; }
+.fc-inner { position: relative; width: 100%; height: 100%; min-height: 170px; transform-style: preserve-3d; transition: transform 0.45s ease; }
+.fc.flipped .fc-inner { transform: rotateY(180deg); }
+.fc-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; justify-content: center; gap: 6px; text-align: center; overflow: auto; }
+.fc-front { background: var(--surface); border: 1px solid var(--line); }
+.fc-back { background: var(--accent-soft); border: 1px solid var(--accent); transform: rotateY(180deg); }
+.fc-label { font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.fc-main { margin: 0; font-family: var(--display); font-weight: 600; font-size: 1.15rem; line-height: 1.25; overflow-wrap: anywhere; text-wrap: balance; }
+.fc .say, .fc .ex { margin: 0; font-size: 0.82rem; }
+.fc.learned .fc-front { opacity: 0.6; }
+@media (prefers-reduced-motion: reduce) { .fc-inner { transition: none; } }
 
 /* Dialogues */
 #dlg-chips { margin-bottom: 14px; }
@@ -219,6 +243,7 @@ main { padding-block: 16px 48px; }
       </div>
       <div class="tabs" role="tablist">
         <button id="tab-browse" role="tab" aria-selected="true">Browse</button>
+        <button id="tab-cards" role="tab" aria-selected="false">Cards</button>
         <button id="tab-practise" role="tab" aria-selected="false">Practise</button>
         <button id="tab-dialogues" role="tab" aria-selected="false">Dialogues</button>
         <button id="tab-sounds" role="tab" aria-selected="false" hidden>Sounds</button>
@@ -251,6 +276,20 @@ main { padding-block: 16px 48px; }
     <div class="flash" id="flash"></div>
     <div class="btns" id="flash-btns"></div>
     <p class="score" id="score"></p>
+  </section>
+
+  <section id="view-cards" hidden>
+    <div class="prac-opts">
+      <div class="seg" role="group" aria-label="Which side faces up">
+        <button id="fc-en" aria-pressed="true">English first</button>
+        <button id="fc-t" aria-pressed="false">Spanish first</button>
+      </div>
+      <button class="btn small" id="fc-shuffle" type="button">Shuffle</button>
+      <button class="btn small" id="fc-reset" type="button">Flip all back</button>
+    </div>
+    <p class="status" id="fc-status"></p>
+    <div class="fc-grid" id="cards"></div>
+    <button class="more" id="fc-more" hidden>Show more</button>
   </section>
 
   <section id="view-dialogues" hidden>
@@ -287,6 +326,8 @@ main { padding-block: 16px 48px; }
   var state = { q: "", cat: "All", country: "All", show: "All", shown: PAGE, tab: "browse" };
   var prac = { dir: "es", queue: [], current: null, revealed: false, right: 0, again: 0, key: "" };
   var dlg = { sel: 0, hideEn: false, practise: false, shown: {} };
+  var revealed = {};
+  try { state.hide = localStorage.getItem("phrasebank.hide") === "1"; } catch (e) { state.hide = false; }
 
   function $(id) { return document.getElementById(id); }
   function h(tag, attrs, kids) {
@@ -476,7 +517,12 @@ main { padding-block: 16px 48px; }
   // ---------- browse ----------
   function card(p, newest) {
     var isL = learned.has(p.id);
-    var body = h("div", { class: "body" }, [
+    var covered = state.hide && !revealed[p.id];
+    var body = covered ? h("div", { class: "body" }, [
+      h("p", { class: "en big", text: p.en }),
+      h("button", { class: "cover", type: "button", onclick: function () { revealed[p.id] = true; renderBrowse(); } },
+        ["Say it in " + L.name + ", then tap to check"])
+    ]) : h("div", { class: "body" }, [
       h("p", { class: "es", lang: L.code }, [p.es + " ", speakBtn(p.es, "inline")]),
       p.say ? h("p", { class: "say", text: "\u{1F5E3} " + p.say }) : null,
       h("p", { class: "en", text: p.en }),
@@ -501,9 +547,17 @@ main { padding-block: 16px 48px; }
     var list = $("list"); list.textContent = "";
     var res = sorted(phrases.filter(function (p) { return matches(p); }));
     var newest = newestDate();
-    $("status").textContent = res.length === phrases.length
+    var st = $("status"); st.textContent = "";
+    st.appendChild(h("span", { text: res.length === phrases.length
       ? res.length + " phrases, newest day first"
-      : res.length + " of " + phrases.length + " phrases";
+      : res.length + " of " + phrases.length + " phrases" }));
+    var hide = h("input", { type: "checkbox", id: "hide-target" }); hide.checked = state.hide;
+    hide.addEventListener("change", function () {
+      state.hide = hide.checked; revealed = {};
+      try { localStorage.setItem("phrasebank.hide", state.hide ? "1" : "0"); } catch (e) {}
+      renderBrowse();
+    });
+    st.appendChild(h("label", { class: "hide-toggle" }, [hide, "Hide " + L.name + " (test yourself)"]));
     if (!phrases.length) {
       list.appendChild(h("div", { class: "empty", text: "No phrases yet. After a " + L.name + " conversation, the nightly update adds them here." }));
     } else if (!res.length) {
@@ -512,6 +566,55 @@ main { padding-block: 16px 48px; }
     res.slice(0, state.shown).forEach(function (p) { list.appendChild(card(p, newest)); });
     $("more").hidden = res.length <= state.shown;
     $("more").textContent = "Show more (" + (res.length - state.shown) + " left)";
+  }
+
+  // ---------- cards (tap to flip) ----------
+  var cards = { front: "en", flipped: {}, order: null, shown: PAGE };
+  function cardFaces(p, side) {
+    if (side === "en") return [
+      h("span", { class: "fc-label", text: "English" }),
+      h("p", { class: "fc-main", text: p.en })
+    ];
+    return [
+      h("span", { class: "fc-label", text: L.name }),
+      h("p", { class: "fc-main", lang: L.code }, [p.es + " ", speakBtn(p.es, "inline")]),
+      p.say ? h("p", { class: "say", text: "\u{1F5E3} " + p.say }) : null,
+      h("p", { class: "ex", lang: L.code, text: p.example })
+    ];
+  }
+  function renderCards() {
+    var box = $("cards"); box.textContent = "";
+    $("fc-en").setAttribute("aria-pressed", String(cards.front === "en"));
+    $("fc-t").setAttribute("aria-pressed", String(cards.front === "t"));
+    $("fc-t").textContent = L.name + " first";
+    var res = sorted(phrases.filter(function (p) { return matches(p); }));
+    if (cards.order) {
+      var pos = {}; cards.order.forEach(function (id, i) { pos[id] = i; });
+      res.sort(function (a, b) { return (pos[a.id] === undefined ? 1e9 : pos[a.id]) - (pos[b.id] === undefined ? 1e9 : pos[b.id]); });
+    }
+    $("fc-status").textContent = res.length + " cards · tap a card to flip it";
+    if (!res.length) { box.appendChild(h("div", { class: "empty", text: "No cards match. Clear a filter or the search." })); }
+    res.slice(0, cards.shown).forEach(function (p) {
+      var isF = !!cards.flipped[p.id];
+      var frontSide = cards.front === "en" ? "en" : "t", backSide = frontSide === "en" ? "t" : "en";
+      var el = h("div", { class: "fc" + (isF ? " flipped" : "") + (learned.has(p.id) ? " learned" : ""), role: "button", tabindex: "0",
+        "aria-pressed": String(isF), "aria-label": isF ? "Card showing the answer. Tap to flip back." : "Card. Tap to flip." }, [
+        h("div", { class: "fc-inner" }, [
+          h("div", { class: "fc-face fc-front" }, cardFaces(p, frontSide)),
+          h("div", { class: "fc-face fc-back" }, cardFaces(p, backSide))
+        ])
+      ]);
+      var flip = function () {
+        cards.flipped[p.id] = !cards.flipped[p.id];
+        el.classList.toggle("flipped", !!cards.flipped[p.id]);
+        el.setAttribute("aria-pressed", String(!!cards.flipped[p.id]));
+      };
+      el.addEventListener("click", function (e) { if (e.target.closest(".speak")) return; flip(); });
+      el.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } });
+      box.appendChild(el);
+    });
+    $("fc-more").hidden = res.length <= cards.shown;
+    $("fc-more").textContent = "Show more (" + (res.length - cards.shown) + " left)";
   }
 
   // ---------- practise ----------
@@ -743,6 +846,7 @@ main { padding-block: 16px 48px; }
     renderChips();
     if (state.tab === "browse") renderBrowse();
     else if (state.tab === "practise") renderPractise();
+    else if (state.tab === "cards") renderCards();
     else if (state.tab === "dialogues") renderDialogues();
     else renderSounds();
     var nL = phrases.filter(function (p) { return learned.has(p.id); }).length;
@@ -751,7 +855,7 @@ main { padding-block: 16px 48px; }
   function setTab(t) {
     if (t === "sounds" && !lessons.length) t = "browse";
     state.tab = t;
-    ["browse", "practise", "dialogues", "sounds"].forEach(function (k) {
+    ["browse", "cards", "practise", "dialogues", "sounds"].forEach(function (k) {
       $("tab-" + k).setAttribute("aria-selected", String(t === k));
       $("view-" + k).hidden = t !== k;
     });
@@ -786,6 +890,7 @@ main { padding-block: 16px 48px; }
     stopPlayback(true);
     state.q = ""; $("q").value = ""; state.cat = "All"; state.country = "All"; state.show = "All"; state.shown = PAGE;
     prac.key = ""; dlg.sel = 0; dlg.shown = {};
+    revealed = {}; cards.flipped = {}; cards.order = null; cards.shown = PAGE;
     phrases = []; dlgs = []; lessons = [];
     loadLearned();
     renderLangs();
@@ -813,6 +918,12 @@ main { padding-block: 16px 48px; }
 
   $("tab-browse").addEventListener("click", function () { setTab("browse"); });
   $("tab-practise").addEventListener("click", function () { setTab("practise"); });
+  $("tab-cards").addEventListener("click", function () { setTab("cards"); });
+  $("fc-en").addEventListener("click", function () { cards.front = "en"; cards.flipped = {}; renderCards(); });
+  $("fc-t").addEventListener("click", function () { cards.front = "t"; cards.flipped = {}; renderCards(); });
+  $("fc-reset").addEventListener("click", function () { cards.flipped = {}; renderCards(); });
+  $("fc-shuffle").addEventListener("click", function () { cards.order = shuffle(phrases.map(function (p) { return p.id; })); cards.flipped = {}; renderCards(); });
+  $("fc-more").addEventListener("click", function () { cards.shown += PAGE; renderCards(); });
   $("tab-dialogues").addEventListener("click", function () { setTab("dialogues"); });
   $("tab-sounds").addEventListener("click", function () { setTab("sounds"); });
   $("dir-es").addEventListener("click", function () { setDir("es"); });
