@@ -1,10 +1,38 @@
 # Brazilian Portuguese Phrase Bank
 
-Backup copy. 43 phrases (0 from my own mistakes). Last updated 2026-11-28.
+Backup copy. 62 phrases (8 from my own mistakes). Last updated 2026-12-01.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
-## Basics (16)
+## Basics (22)
 
+- **Quase perfeito!** — Almost perfect! 🇧🇷
+  - Say it: KWA-zee per-FAY-too
+  - _Quase lá, tenta de novo!_
+  - Added 2026-11-30
+- **Muito bem, perfeito!** — Very good, perfect! 🇧🇷
+  - Say it: MWEEN-too bayn, per-FAY-too
+  - _Muito bem, você aprende rápido!_
+  - Muito has a nasal sound: MWEEN-too.
+  - Added 2026-11-30
+- **Eu também estou bem.** — I'm good too. 🇧🇷
+  - Say it: EH-oo tan-BAYN ees-TOH bayn
+  - _Eu também quero um café._
+  - Added 2026-11-30
+- **Eu estou bem, e você?** — I'm good, and you? 🇧🇷
+  - Say it: EH-oo ees-TOH bayn, ee vo-SEH
+  - _Tô bem, e você?_
+  - E (and) on its own sounds like 'ee'. In casual speech estou becomes tô.
+  - Added 2026-11-30
+- **Eu estou bem, obrigado.** — I'm good, thanks. 🇧🇷
+  - Say it: EH-oo ees-TOH bayn, o-bree-GAH-doo
+  - _Estou bem, obrigado. E você?_
+  - Men say obrigado, women say obrigada.
+  - Added 2026-11-30
+- **Como você está?** — How are you? 🇧🇷
+  - Say it: KO-moo vo-SEH ees-TAH
+  - _Oi, Pedro! Como você está?_
+  - Brazilians more often say 'Tudo bem?' but this is fine.
+  - Added 2026-11-30
 - **Beleza!** — Cool! / OK! / Sounds good! 🇧🇷
   - Say it: be-LEH-za
   - _Te vejo às oito? — Beleza!_
@@ -116,8 +144,16 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Com licença, onde fica a estação?_
   - Added 2026-11-28
 
-## Everyday sayings (7)
+## Everyday sayings (9)
 
+- **Boa pergunta!** — Good question! 🇧🇷
+  - Say it: BO-a per-GOON-ta
+  - _Boa pergunta, não sei._
+  - Added 2026-11-30
+- **Agora é sua vez.** — Now it's your turn. 🇧🇷
+  - Say it: a-GO-ra eh SOO-a vays
+  - _Agora é minha vez de pagar._
+  - Added 2026-11-30
 - **Tá calor hoje, né?** — It's hot today, isn't it? 🇧🇷
   - Say it: TA ka-LOR OH-zhee, NEH?
   - _Você é australiano, né?_
@@ -150,8 +186,57 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Valeu pela ajuda, cara!_
   - Added 2026-11-28
 
-## Meeting someone new (8)
+## Gym (1)
 
+- **Eu faço jiu-jitsu três vezes por semana.** — I do jiu-jitsu three times a week. 🇧🇷 [bonus]
+  - Say it: EH-oo FA-soo joo-JEE-tsoo trays VAY-zees poor seh-MA-na
+  - _Eu vou à academia todo dia._
+  - Jiu-jitsu is huge in Brazil, so this comes up a lot.
+  - Added 2026-11-30
+
+## Meeting someone new (16)
+
+- **Eu estou aprendendo português porque quero morar na América do Sul.** — I'm learning Portuguese because I want to live in South America. 🇧🇷 [bonus]
+  - Say it: EH-oo ees-TOH a-pren-DEN-doo por-too-GAYS POR-kee KEH-roo mo-RAR na a-MEH-ree-ka doo sool
+  - _Estou aprendendo espanhol também._
+  - Brazilian: estou aprendendo, never 'estou a aprender' (Portugal).
+  - Added 2026-11-30
+- **Prazer em te conhecer!** — Nice to meet you! 🇧🇷 [bonus]
+  - Say it: pra-ZEHR ayn tchee ko-nyeh-SEHR
+  - _Prazer em te conhecer, Lucas!_
+  - te sounds like tchee in Brazil.
+  - Added 2026-11-30
+- **Eu tenho uma irmã que mora em Suffolk Park.** — I have a sister who lives in Suffolk Park. 🇧🇷 [bonus]
+  - Say it: EH-oo TEN-yoo OO-ma eer-MAN kee MO-ra ayn SUF-folk park
+  - _Eu tenho um irmão que mora em São Paulo._
+  - You already say this in Italian; now in Portuguese.
+  - Added 2026-11-30
+- **Eu moro com meus pais perto de Ballina.** — I live with my parents near Ballina. 🇧🇷 [bonus]
+  - Say it: EH-oo MO-roo kon MEH-oos pais PEHR-too djee ba-LEE-na
+  - _Ela mora com a irmã._
+  - Next step after 'Eu moro perto de...'.
+  - Added 2026-11-30
+- **Eu moro perto de Byron Bay.** — I live near Byron Bay. 🇧🇷 [my mistake]
+  - Say it: EH-oo MO-roo PEHR-too djee BY-ron bay
+  - _Eu moro perto da praia._
+  - I said: ~~Eu moro Porto de Portugal~~
+  - Perto (PEHR-too) = near. It came out as Porto, a city in Portugal. Final o sounds like oo.
+  - Added 2026-11-30
+- **Onde você mora?** — Where do you live? 🇧🇷
+  - Say it: ON-djee vo-SEH MO-ra
+  - _Onde você mora no Rio?_
+  - de at the end of onde sounds like djee.
+  - Added 2026-11-30
+- **Eu sou da Austrália.** — I'm from Australia. 🇧🇷 [my mistake]
+  - Say it: EH-oo soh da ow-STRAH-lya
+  - _Ela é da Colômbia._
+  - I said: ~~o Saul Australia~~
+  - Say the Eu clearly at the start (EH-oo), and da (from the) before Austrália.
+  - Added 2026-11-30
+- **Olá, meu nome é Joshua.** — Hi, my name is Joshua. 🇧🇷
+  - Say it: o-LAH, MEH-oo NO-mee eh JO-shoo-a
+  - _Olá, meu nome é Ana. E o seu?_
+  - Added 2026-11-30
 - **Eu amo o Brasil.** — I love Brazil. 🇧🇷
   - Say it: EH-oo AH-moo oo bra-ZEEW
   - _Eu amo a comida brasileira._
@@ -210,4 +295,17 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Say it: OO-ma MEH-za PA-ra DOYS
   - _Boa noite, uma mesa para quatro?_
   - Added 2026-11-28
+
+## Work (2)
+
+- **Eu trabalho com segurança em bares e eventos.** — I work in security at bars and events. 🇧🇷 [bonus]
+  - Say it: EH-oo tra-BAH-lyoo kon seh-goo-RAN-sa ayn BA-reez ee ee-VEN-toos
+  - _Eu trabalho com vendas._
+  - Trabalhar com = work in (a field).
+  - Added 2026-11-30
+- **Eu trabalho como segurança.** — I work as a security guard. 🇧🇷
+  - Say it: EH-oo tra-BAH-lyoo KO-moo seh-goo-RAN-sa
+  - _Meu irmão trabalha como garçom._
+  - lh sounds like lli in million.
+  - Added 2026-11-30
 

@@ -1,10 +1,124 @@
 # Spanish Phrase Bank
 
-Backup copy. 153 phrases (95 from my own mistakes). Last updated 2026-11-28.
+Backup copy. 248 phrases (158 from my own mistakes). Last updated 2026-12-01.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
-## Café (14)
+## Beach (18)
 
+- **Hoy hay mucha corriente, mejor no nos metemos.** — There's a strong current today, better not go in. 🌎 [bonus]
+  - _Ojo, que en esa playa hay mucha corriente._
+  - Common beach warning.
+  - Added 2026-11-30
+- **Me estoy quemando, voy a buscar sombra.** — I'm getting burnt, I'm going to find some shade. 🌎 [bonus]
+  - _Pongamos la toalla en la sombra._
+  - Useful on a hot beach day.
+  - Added 2026-11-30
+- **Se me olvidó el bloqueador.** — I forgot the sunscreen. 🌎 [bonus]
+  - _Échate bloqueador, que el sol está fuerte._
+  - Bloqueador = sunscreen in most of South America.
+  - Added 2026-11-30
+- **¿Me cuidas las cosas mientras me meto al agua?** — Can you watch my stuff while I go in the water? 🌎 [bonus]
+  - _¿Me cuidas el celular un momento?_
+  - Very common at the beach.
+  - Added 2026-11-30
+- **Nadé unos cinco minutos.** — I swam for about five minutes. 🌎
+  - _Esperé como veinte minutos._
+  - Instead of aproximadamente: unos, como, más o menos. Como is very common in Colombia.
+  - Added 2026-11-30
+- **Ayer estaba fría, pero desde entonces se ha calentado.** — Yesterday it was cold, but it's warmed up since then. 🌎 [my mistake]
+  - _Empecé en marzo y desde entonces he mejorado mucho._
+  - I said: ~~since then ... el agua has warmed up~~
+  - Since then = desde entonces.
+  - Added 2026-11-30
+- **Quiero tomar el sol porque la temperatura es perfecta.** — I want to sunbathe because the temperature is perfect. 🌎 [my mistake]
+  - _Me voy a echar al sol en mi toalla un rato._
+  - I said: ~~tomar en el sol / sentirme en el sol~~
+  - To sunbathe / lie in the sun = tomar el sol (no en).
+  - Added 2026-11-30
+- **No soy surfista, no surfeo.** — I'm not a surfer, I don't surf. 🌎 [my mistake]
+  - _Mi hermana sí surfea todos los días._
+  - I said: ~~no surfar~~
+  - Added 2026-11-30
+- **Hoy el agua se ve buenísima.** — The water looks amazing today. 🌎 [my mistake]
+  - _Esa pizza se ve buenísima._
+  - I said: ~~se ve muy buenísimo~~
+  - Buenísima already means very good, so no muy.
+  - Added 2026-11-30
+- **Es donde van los locales y está protegida del viento.** — It's where the locals go and it's sheltered from the wind. 🌎 [my mistake]
+  - _Este bar es donde van los locales._
+  - I said: ~~es donde los locals a ir ... se protectado de la el viento~~
+  - Protegida del viento = sheltered from the wind.
+  - Added 2026-11-30
+- **Mi playa favorita es Shelly Beach, porque es donde estoy ahora mismo.** — My favourite beach is Shelly Beach, because it's where I am right now. 🌎
+  - _Mi restaurante favorito es donde comimos ayer._
+  - Added 2026-11-30
+- **Visito las playas cercanas a Ballina, no las de Byron.** — I go to the beaches near Ballina, not the Byron ones. 🌎 [my mistake]
+  - _Vivo en un pueblo cercano a Medellín._
+  - I said: ~~visito las playas muy cercanas que Baleina~~
+  - Near X = cercano a X.
+  - Added 2026-11-30
+- **Voy a nadar de todas formas.** — I'm going to swim anyway. 🌎 [my mistake]
+  - _Está lloviendo, pero voy a entrenar de todas formas._
+  - I said: ~~Voy a nadar todas formas~~
+  - Anyway = de todas formas (don't drop the de).
+  - Added 2026-11-30
+- **El agua está un poco fría porque ha estado lloviendo toda la semana.** — The water's a bit cold because it's been raining all week. 🌎
+  - _Ha estado haciendo mucho calor estos días._
+  - Added 2026-11-30
+- **Voy a nadar en un rato.** — I'm going to swim in a bit. 🌎 [my mistake]
+  - _Te llamo en un rato._
+  - I said: ~~en un poco de tiempo~~
+  - In a bit = en un rato / dentro de un rato.
+  - Added 2026-11-30
+- **¿Te vas a meter al mar o te vas a quedar en la arena?** — Are you going in the water or staying on the sand? 🌎 [bonus]
+  - _Me voy a meter al mar un ratico._
+  - You needed this one repeated (¿cómo?).
+  - Added 2026-11-30
+- **Está soleado y no hay nubes en el cielo.** — It's sunny and there isn't a cloud in the sky. 🌎 [my mistake]
+  - _Hoy está nublado, va a llover._
+  - I said: ~~no hay los nublados en el suelo~~
+  - Nubes = clouds (nublado describes the day). Suelo = ground, cielo = sky.
+  - Added 2026-11-30
+- **Estoy en la playa relajándome y hablando contigo.** — I'm at the beach relaxing and talking to you. 🌎
+  - _Estoy en la casa descansando un rato._
+  - Added 2026-11-30
+
+## Café (22)
+
+- **Los croissants están recién horneados.** — The croissants are freshly baked. 🌎 [my mistake]
+  - _El pan está recién salido del horno._
+  - I said: ~~las corazones se ven muy buenos~~
+  - Corazones = hearts! Croissants is just croissants.
+  - Added 2026-11-28
+- **Hola, bienvenido, ¿qué te sirvo?** — Hi, welcome, what can I get you? 🌎
+  - _Buenas, ¿qué les sirvo?_
+  - Added 2026-11-28
+- **No sé, ¿qué me recomiendas?** — I don't know, what do you recommend? 🌎
+  - _¿Qué me recomiendas para el almuerzo?_
+  - Added 2026-11-28
+- **Voy a pedir un café.** — I'm going to order a coffee. 🌎 [instead of Spain/Mexico slang]
+  - _¿Ya pediste la comida?_
+  - I said: ~~ordenar~~
+  - Ordenar for ordering food sounds Mexican. In South America say pedir.
+  - Added 2026-11-28
+- **El café con leche de almendras nos queda muy rico.** — Our almond milk latte is really good. 🌎
+  - _¿Me regala uno con leche de almendras?_
+  - Almond milk = leche de almendras.
+  - Added 2026-11-28
+- **Pedí para los dos.** — I ordered for both of us. 🌎 [my mistake]
+  - _Tranqui, yo pido para los dos._
+  - I said: ~~pedí por both of us~~
+  - For both of us = para los dos.
+  - Added 2026-11-28
+- **El café estaba bacano esta mañana.** — The coffee was great this morning. 🇨🇴
+  - _Ese plan está bacano, parce._
+  - Bacano = great, cool. Very common in Colombia.
+  - Added 2026-11-28
+- **Mi papá me mostró una cafetería nueva, pero él no sabía que yo ya había ido.** — My dad showed me a new café, but he didn't know I'd already been. 🌎 [my mistake]
+  - _Cuando llegué, ella ya había salido._
+  - I said: ~~mi padre showed me ... no le sabía que he ido antes~~
+  - Showed me = me mostró. Use había ido for something that happened before another past moment.
+  - Added 2026-11-28
 - **¡Que lo disfrute!** — Enjoy! 🌎 [bonus]
   - _¡Gracias, igualmente!_
   - What staff say as you leave. Reply "¡Gracias, igualmente!"
@@ -63,8 +177,20 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - "¿Te provoca…?" = do you feel like…? Very Colombian and Venezuelan. In Argentina you'd say "¿Tenés ganas de…?"
   - Added 2026-11-27
 
-## Directions (8)
+## Directions (11)
 
+- **¿Dónde queda el baño más cercano?** — Where's the nearest bathroom? 🌎
+  - _Disculpe, ¿dónde queda el cajero más cercano?_
+  - Added 2026-11-29
+- **Trabajo aquí no más, bajando la calle.** — I work just down the road. 🌎
+  - _El supermercado está aquí no más, bajando la calle._
+  - In Colombia you also hear 'aquí cerquita'.
+  - Added 2026-11-28
+- **Se me olvidó el nombre, pero sé exactamente dónde queda.** — I forgot the name, but I know exactly where it is. 🌎 [my mistake]
+  - _Se me olvidó la contraseña otra vez._
+  - I said: ~~me olvidé el nombre, pero yo sé exactamente que dónde~~
+  - Se me olvidó is how South Americans say 'I forgot'. Dónde queda = where it's located.
+  - Added 2026-11-28
 - **Sigue derecho y ahí está.** — Go straight ahead and it's right there. 🌎
   - _¿El cajero? Sigue derecho y ahí está, al lado de la farmacia._
   - Added 2026-11-27
@@ -100,8 +226,146 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Stress is a-CA-bo. "Acabó" means "he finished". And it's "llegar a", not "llegar en".
   - Added 2026-11-22 — made this mistake 3 times (last 2026-11-27)
 
-## Everyday sayings (33)
+## Everyday sayings (65)
 
+- **¿Cuánto tiempo hablamos?** — How long did we talk for? 🌎 [my mistake]
+  - _¿Cuánto tiempo te demoraste?_
+  - I said: ~~How long did we talk for?~~
+  - Added 2026-11-30
+- **Eso es todo por hoy.** — That's all for today. 🌎 [my mistake]
+  - _Eso es todo, gracias._
+  - I said: ~~Eso todo~~
+  - Added 2026-11-30
+- **Tranqui, sin afán.** — Relax, no rush. 🇨🇴
+  - _Tómate tu tiempo, sin afán._
+  - Added 2026-11-30
+- **Si yo fuera un oso, dormiría y comería mucho pescado.** — If I were a bear, I'd sleep and eat lots of fish. 🌎 [my mistake]
+  - _Si yo fuera rico, viajaría todo el año._
+  - I said: ~~Si sería un oso~~
+  - If I were = si yo fuera (never si sería). Then the -ía form: dormiría, comería.
+  - Added 2026-11-30
+- **Si pudieras ser un animal por un día, ¿cuál serías?** — If you could be an animal for a day, which would you be? 🌎 [bonus]
+  - _Si pudieras vivir en cualquier país, ¿cuál escogerías?_
+  - You needed this repeated twice.
+  - Added 2026-11-30
+- **A ver, déjame pensar.** — Hmm, let me think. 🌎 [my mistake]
+  - _¿Dónde lo dejé? A ver, déjame pensar._
+  - I said: ~~déjame de pensar~~
+  - Déjame pensar, no de. (Dejar de = to stop doing something.)
+  - Added 2026-11-30
+- **Dame un tema raro y te digo lo primero que se me ocurra.** — Give me a random topic and I'll say whatever comes to mind. 🌎 [my mistake]
+  - _No sé, lo primero que se me ocurra._
+  - I said: ~~from the top of my head / dame una tema~~
+  - Off the top of my head = lo primero que se me ocurra. Tema is masculine: un tema.
+  - Added 2026-11-30
+- **Me gusta hablar contigo porque desde que empecé a hablar contigo, he mejorado mucho.** — I like talking with you because since I started talking with you, I've improved a lot. 🌎 [my mistake]
+  - _Desde que empecé a entrenar, duermo mejor._
+  - I said: ~~desde empecé hablando contigo, he estado mejorar~~
+  - Ever since = desde que. I've improved = he mejorado (not hemos).
+  - Added 2026-11-30
+- **Ya volví.** — I'm back. 🌎
+  - _¡Ya volví! ¿En qué íbamos?_
+  - Added 2026-11-30
+- **Me gusta cómo ve el mundo y sus ideas.** — I like how he sees the world, and his ideas. 🌎 [my mistake]
+  - _Me gusta cómo piensa._
+  - I said: ~~how he sees the world and his ideas~~
+  - Added 2026-11-30
+- **Escuché un episodio con Bugsy Malone, que es un rapero.** — I listened to an episode with Bugsy Malone, who's a rapper. 🌎
+  - _Ese rapero es de Medellín._
+  - Added 2026-11-30
+- **Los invitados son muy interesantes y me identifico con ellos.** — The guests are really interesting and I relate to them. 🌎 [my mistake]
+  - _Me identifico mucho con esa historia._
+  - I said: ~~the guests ... me les me relacionado~~
+  - Guests = invitados. I relate = me identifico.
+  - Added 2026-11-30
+- **El podcast que más me gusta escuchar es Modern Wisdom.** — The podcast I like listening to most is Modern Wisdom. 🌎 [my mistake]
+  - _La canción que más me gusta es esta._
+  - I said: ~~el podcast lo más me gusta escuchar~~
+  - The X I like most = el X que más me gusta.
+  - Added 2026-11-30
+- **Lo estoy disfrutando mucho aquí.** — I'm really enjoying it here. 🌎 [my mistake]
+  - _La estoy pasando muy bien en el viaje._
+  - I said: ~~me estoy disfrutar, me disfruto~~
+  - Lo estoy disfrutando, or la estoy pasando bien.
+  - Added 2026-11-30
+- **Lo intento otra vez desde el principio.** — I'll try again from the start. 🌎 [my mistake]
+  - _Empecemos desde el principio._
+  - I said: ~~de la comienza~~
+  - From the start = desde el principio / desde el comienzo.
+  - Added 2026-11-30
+- **¡Qué pregunta tan tonta!** — What a dumb question! 🌎 [my mistake]
+  - _Perdón, es una pregunta tonta, pero ¿dónde queda el baño?_
+  - I said: ~~eso es stupid pregunta~~
+  - Stupid = tonta / boba, and it goes after the noun: una pregunta tonta.
+  - Added 2026-11-30
+- **En unos días tal vez no me sentiré bien.** — In a few days maybe I won't feel good. 🌎 [my mistake]
+  - _Mañana me sentiré mejor._
+  - I said: ~~no me sentaré bien~~
+  - Sentiré is from sentir (feel). Sentaré is from sentarse (sit down).
+  - Added 2026-11-30
+- **Seguimos hablando en español.** — Let's keep talking in Spanish. 🌎 [my mistake]
+  - _Sigue intentando, ya casi lo tienes._
+  - I said: ~~seguimos hablar en español~~
+  - Seguir + -ando/-iendo (seguir hablando), not seguir + infinitive.
+  - Added 2026-11-30
+- **Quiero practicar lo que dije ayer.** — I want to practise what I said yesterday. 🌎 [my mistake]
+  - _No entendí lo que dijiste._
+  - I said: ~~practicar que dije ayer~~
+  - 'What' meaning 'the thing that' = lo que.
+  - Added 2026-11-29
+- **Dame un segundo, ya vuelvo.** — Give me a second, I'll be right back. 🌎 [my mistake]
+  - _Ahorita vuelvo, voy al baño._
+  - I said: ~~I will be back / ¿lo vuelvo?~~
+  - You asked how to say 'I'll be back' in two different chats. Ya vuelvo / ahorita vuelvo.
+  - Added 2026-11-29
+- **¡Dale que sí se puede!** — Come on, it can be done! 🌎
+  - _Faltan dos kilómetros, ¡dale que sí se puede!_
+  - Added 2026-11-29
+- **¡Tú puedes!** — You can do it! 🌎 [bonus]
+  - _Una serie más, ¡tú puedes!_
+  - You didn't catch this the first time (¿Me puedes qué?).
+  - Added 2026-11-29
+- **¡Uy, qué embarrada!** — Oh no, what a pain! / What a mess! 🇨🇴
+  - _Se me quedaron las llaves adentro, ¡qué embarrada!_
+  - Added 2026-11-29
+- **¡No aguanto más!** — I can't hold on any longer! 🌎
+  - _Tengo mucha hambre, ¡no aguanto más!_
+  - Added 2026-11-29
+- **No sé si voy a llegar.** — I don't know if I'm going to make it. 🌎 [my mistake]
+  - _Hay mucho tráfico, no sé si voy a llegar a tiempo._
+  - I said: ~~I don't know if I'm gonna make it~~
+  - Added 2026-11-29
+- **Ahora parece grande, pero visto de lejos es un problema pequeño.** — It seems big now, but from a distance it's a small problem. 🌎 [my mistake]
+  - _Tranqui, visto de lejos es un problemita._
+  - I said: ~~en la gran idea es un problema pequeño~~
+  - 'In the big picture' = visto de lejos / en el fondo.
+  - Added 2026-11-29
+- **Camarón que se duerme se lo lleva la corriente.** — You snooze, you lose. 🌎
+  - _Háblale hoy, que camarón que se duerme se lo lleva la corriente._
+  - A saying: literally 'the shrimp that falls asleep gets swept away'.
+  - Added 2026-11-28
+- **Ya te lo he dicho.** — I've already told you. 🌎
+  - _Ya te lo he dicho mil veces, parce._
+  - Added 2026-11-28
+- **¿Qué significa esta pregunta?** — What does this question mean? 🌎 [my mistake]
+  - _¿Qué significa esta palabra?_
+  - I said: ~~¿Qué significa de esta pregunta?~~
+  - No de after significa.
+  - Added 2026-11-28
+- **Esa frase te quedó impecable.** — That sentence came out perfect. 🌎 [bonus]
+  - _La presentación te quedó impecable._
+  - You asked Claude to repeat this. Impecable = flawless.
+  - Added 2026-11-28
+- **No voy a tomar una siesta porque me deja más cansado.** — I'm not going to nap because it makes me more tired. 🌎 [my mistake]
+  - _El café de la tarde me deja sin sueño._
+  - I said: ~~eso will make me talk~~
+  - 'It makes me ...' = me deja ... (más cansado, atontado).
+  - Added 2026-11-28
+- **Me acosté a las 4 y dormí hasta las 10:30.** — I went to bed at 4 and slept until 10:30. 🌎 [my mistake]
+  - _Anoche me acosté tarde y hoy estoy muerto._
+  - I said: ~~Dormí me cuesta a las 4~~
+  - Acostarse = to go to bed. Dormir = to sleep.
+  - Added 2026-11-28
 - **Se te entiende perfecto.** — You can be understood perfectly / I understand you fine. 🌎
   - _Tranquilo con el acento, se te entiende perfecto._
   - Added 2026-11-27
@@ -239,8 +503,40 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _¿Me escuchas? Se me cortó la llamada._
   - Added 2026-11-22
 
-## Food & cooking (9)
+## Food & cooking (16)
 
+- **Estoy a dieta, así que voy a comer algo liviano.** — I'm on a diet, so I'll eat something light. 🌎 [bonus]
+  - _Para la cena quiero algo liviano._
+  - Useful while you're dieting.
+  - Added 2026-11-30
+- **Disfruto cocinar porque sé que la comida tiene mucha proteína y es muy saludable.** — I enjoy cooking because I know the food has lots of protein and is really healthy. 🌎 [my mistake]
+  - _Disfruto entrenar por la mañana._
+  - I said: ~~lo disfruto cocinar ... la comida es muy salud~~
+  - No lo before disfruto cocinar. Salud is the noun; the adjective is saludable.
+  - Added 2026-11-30
+- **Es la primera vez que cocino esto.** — It's the first time I've cooked this. 🌎 [my mistake]
+  - _Es la primera vez que pruebo arepas._
+  - I said: ~~Es mi primera vez, cocinar esto~~
+  - Es la primera vez que + present tense.
+  - Added 2026-11-30
+- **Voy a hacer un bowl de carne con lentejas.** — I'm going to make a beef and lentil bowl. 🌎
+  - _Las lentejas tienen mucha proteína._
+  - Added 2026-11-30
+- **Voy a preparar un kilo de carne molida.** — I'm going to cook a kilo of mince. 🌎 [my mistake]
+  - _Compré medio kilo de carne molida._
+  - I said: ~~mince carne~~
+  - Mince = carne molida.
+  - Added 2026-11-30
+- **Hasta ahora he comido un poco de yogur y frutos rojos.** — So far I've eaten a bit of yoghurt and berries. 🌎 [my mistake]
+  - _Hasta ahora todo va bien._
+  - I said: ~~so far ... algo de berries~~
+  - So far = hasta ahora. Berries = frutos rojos.
+  - Added 2026-11-30
+- **Empecé una dieta, así que estoy intentando bajar de peso.** — I started a diet, so I'm trying to lose weight. 🌎 [my mistake]
+  - _Estoy intentando bajar de peso antes del viaje._
+  - I said: ~~hoy empecé un diet~~
+  - Diet = una dieta.
+  - Added 2026-11-30
 - **Te va a quedar una cena brutal.** — Your dinner is going to turn out amazing. 🌎
   - _Con esa salsa, el pollo te va a quedar brutal._
   - "Quedar" = to turn out. "Brutal" = amazing.
@@ -277,10 +573,63 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Added 2026-11-22
 - **Esta noche voy a cocinar la cena para toda la familia.** — Tonight I'm cooking dinner for the whole family. 🌎
   - _El domingo voy a cocinar para toda la familia._
-  - Added 2026-11-22
+  - I said: ~~voy a tomar para la cenar para toda de la familia~~
+  - Added 2026-11-22 — made this mistake 2 times (last 2026-12-01)
 
-## Going out / friends (14)
+## Going out / friends (26)
 
+- **¿Te puedo pedir tu Instagram?** — Can I get your Instagram? 🌎 [bonus]
+  - _Me pidió el Instagram después del café._
+  - Common, low-pressure way to keep in touch.
+  - Added 2026-11-28
+- **Ay, qué bien que me lo dices. Todo bien, fue un gusto conocerte.** — Oh, good that you told me. All good, it was nice meeting you. 🌎 [bonus]
+  - _Todo bien, fue un gusto conocerte. ¡Que te vaya bien!_
+  - A chill answer if she says she has a boyfriend (Claude's last challenge).
+  - Added 2026-11-28
+- **Quiero prepararme bien para hablarle.** — I want to prepare properly to talk to her. 🌎 [my mistake]
+  - _Me tengo que preparar bien para la entrevista._
+  - I said: ~~quiero preparar eh, muy bien hablar, de hablar~~
+  - Prepararse (para) + infinitive.
+  - Added 2026-11-28
+- **Si se lo dices así, seguro le sacas una sonrisa.** — If you say it like that, you'll definitely make her smile. 🌎
+  - _Ese chiste siempre me saca una sonrisa._
+  - Added 2026-11-28
+- **Me pareces muy bonita y me preguntaba si te gustaría ir a cenar conmigo algún día.** — I think you're really pretty, and I was wondering if you'd like to go to dinner with me some time. 🌎 [my mistake]
+  - _Me preguntaba si te gustaría ir a la playa el sábado._
+  - I said: ~~me preguntaba si te quieres gustaría a ir~~
+  - Just 'si te gustaría ir': no quieres, and no a before ir.
+  - Added 2026-11-28
+- **Podría acercarme a ella y decirle hola.** — I could go up to her and say hi. 🌎 [my mistake]
+  - _Me acerqué a él y le pregunté la hora._
+  - I said: ~~I could go up to her~~
+  - To go up to someone = acercarse a alguien.
+  - Added 2026-11-28
+- **¿Qué le dirías para romper el hielo?** — What would you say to her to break the ice? 🌎 [my mistake]
+  - _Para romper el hielo le pregunté por el café._
+  - I said: ~~¿Qué le darías para romper el vuelo?~~
+  - Dirías comes from decir (darías is from dar). Hielo = ice, vuelo = flight.
+  - Added 2026-11-28
+- **Apenas la he visto un par de veces.** — I've only seen her a couple of times. 🌎
+  - _Apenas he dormido esta semana._
+  - Added 2026-11-28
+- **Casi no la he visto.** — I've barely seen her. 🌎 [my mistake]
+  - _Casi no lo he visto esta semana._
+  - I said: ~~Casi no le he visto~~
+  - For a woman use la, like 'la chica'. You said le twice before getting it.
+  - Added 2026-11-28
+- **¿Ya le has hablado o solo la miras desde lejos?** — Have you talked to her yet, or do you just look at her from a distance? 🌎 [bonus]
+  - _Solo lo he visto desde lejos._
+  - You asked Claude to repeat this.
+  - Added 2026-11-28
+- **Hay una chica muy linda en esa cafetería.** — There's a really pretty girl at that café. 🌎 [my mistake]
+  - _Tu hermana es muy linda._
+  - I said: ~~Hay un chiquita caliente~~
+  - Caliente about a person means horny, not hot-looking. Say linda or bonita (in Colombia also 'una pelada linda').
+  - Added 2026-11-28
+- **Voy a darme una vuelta por Byron y tomarme un tinto.** — I'm going to take a wander around Byron and grab a coffee. 🌎
+  - _¿Nos damos una vuelta por el centro?_
+  - Darse una vuelta = go for a wander. Tinto = black coffee in Colombia.
+  - Added 2026-11-28
 - **¿Te recojo a las ocho?** — Shall I pick you up at eight? 🌎 [bonus]
   - _Salimos el sábado. ¿Te recojo en tu casa a las siete?_
   - Natural next line once she says yes to dinner.
@@ -377,8 +726,38 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Esta semana no he comido mucho azúcar._
   - Added 2026-11-22
 
-## Meeting someone new (3)
+## Meeting someone new (11)
 
+- **¡No me digas! Entonces de pronto te veo un día de estos.** — No way! Then maybe I'll see you one of these days. 🇨🇴
+  - _De pronto llueve más tarde._
+  - De pronto = maybe, in Colombia.
+  - Added 2026-11-28
+- **Mi hermana vive en Suffolk Park, que queda muy cerca.** — My sister lives in Suffolk Park, which is really close. 🌎
+  - _El gimnasio queda muy cerca de mi casa._
+  - Added 2026-11-28
+- **¿Qué te trajo a Byron?** — What brought you to Byron? 🌎 [bonus]
+  - _¿Y qué te trajo a Medellín?_
+  - You misheard this as '¿A qué te trajo?'.
+  - Added 2026-11-28
+- **Ahora vivo por aquí con mis papás, pero soy de Sydney. Crecí allá.** — I live around here with my parents now, but I'm from Sydney. I grew up there. 🌎
+  - _Soy de Bogotá, pero crecí en Cali._
+  - Added 2026-11-28
+- **¿Eres de por aquí?** — Are you from around here? 🌎 [my mistake]
+  - _Sí, soy de por aquí, crecí en este barrio._
+  - I said: ~~estás de alrededor de aquí~~
+  - Are you from around here = ¿Eres de por aquí?
+  - Added 2026-11-28
+- **Sí, es la primera vez que vengo.** — Yes, it's my first time coming here. 🌎 [my mistake]
+  - _Es la primera vez que vengo a Colombia._
+  - I said: ~~es mi primera vez que ves aquí~~
+  - Es la primera vez que + present tense.
+  - Added 2026-11-28
+- **¿Hace cuánto trabajas aquí?** — How long have you worked here? 🌎
+  - _¿Hace cuánto vives en Medellín?_
+  - Added 2026-11-28
+- **Hola, ¿cómo vas?** — Hi, how's it going? 🇨🇴
+  - _¿Qué más, parce? ¿Cómo vas?_
+  - Added 2026-11-28
 - **Crecí rodeado de playas en Sídney.** — I grew up surrounded by beaches in Sydney. 🌎 [my mistake]
   - _Crecí rodeado de montañas, por eso me encanta caminar._
   - I said: ~~crecí alrededor muchas playas~~
@@ -524,8 +903,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Antes de ir a la casa, tengo que comprar algunas cosas en la tienda._
   - Added 2026-11-22
 
-## Trading (6)
+## Trading (7)
 
+- **Anoche hice trading y perdí tres operaciones.** — Last night I traded and lost three trades. 🌎 [my mistake]
+  - _Hoy perdí dos operaciones, pero respeté el stop._
+  - I said: ~~I traded anoche y fallé 3 trades~~
+  - Fallar is for missing a shot or failing an exam. For trades, use perder or 'me salieron mal'.
+  - Added 2026-11-28
 - **Perdí el trade, pero respeté mi stop.** — I lost the trade, but I respected my stop. 🌎 [bonus]
   - _Fue un día rojo, pero respeté mi stop._
   - Talking honestly about a losing trade.
@@ -553,8 +937,12 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - "Lock in" = "enfocarme full" (casual, Colombian).
   - Added 2026-11-27
 
-## Travel (16)
+## Travel (17)
 
+- **Busca una bomba para parar.** — Look for a petrol station to stop at. 🇨🇴 🇻🇪
+  - _Paremos en la próxima bomba a echar gasolina._
+  - Bomba = petrol station in Colombia and Venezuela.
+  - Added 2026-11-29
 - **Quiero viajar sin prisa.** — I want to travel without rushing. 🌎
   - _Los domingos me gusta desayunar sin prisa._
   - You said this one perfectly yourself.
@@ -632,8 +1020,26 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Right after = justo después de. "Nochevieja" is Spain; in South America say "fin de año".
   - Added 2026-11-24
 
-## Work (13)
+## Work (18)
 
+- **Ay, qué lástima. ¡Que te vaya bien en el turno!** — Oh, what a shame. Have a good shift! 🌎
+  - _¡Que te vaya bien en el viaje!_
+  - Added 2026-11-28
+- **Trabajo en seguridad, en bares, eventos y discotecas.** — I work in security, at bars, events and clubs. 🌎
+  - _Trabajo en seguridad los fines de semana._
+  - Added 2026-11-28
+- **¡Qué mamera trabajar hasta las 3!** — What a drag, working until 3! 🇨🇴
+  - _¡Qué mamera madrugar un domingo!_
+  - Mamera = something boring or tiring. Very Colombian.
+  - Added 2026-11-28
+- **Después del turno voy a quedar molido.** — After the shift I'm going to be wrecked. 🌎
+  - _Entrené dos horas y quedé molido._
+  - Added 2026-11-28
+- **Me toca trabajar de 9:30 a 3 de la mañana.** — I have to work from 9:30 to 3 in the morning. 🌎 [my mistake]
+  - _Mañana trabajo de 8 a 5._
+  - I said: ~~trabajar de 9:30 de 3 de la mañana~~
+  - Times go 'de ... a ...' (from ... to ...).
+  - Added 2026-11-28
 - **¿Me permites revisar tu bolso?** — May I check your bag? 🌎 [bonus]
   - _Antes de entrar, ¿me permites revisar la mochila?_
   - Polite bag check line for security work.

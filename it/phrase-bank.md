@@ -1,10 +1,82 @@
 # Italian Phrase Bank
 
-Backup copy. 42 phrases (0 from my own mistakes). Last updated 2026-11-28.
+Backup copy. 153 phrases (47 from my own mistakes). Last updated 2026-12-01.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
-## Basics (12)
+## Basics (26)
 
+- **Parlo solo un po' di italiano, sto ancora imparando.** — I only speak a little Italian, I'm still learning. 🇮🇹
+  - Say it: PAR-lo SO-lo oon po dee ee-ta-LYAH-no, sto an-KO-ra eem-pa-RAN-do
+  - _Sto ancora imparando a cucinare._
+  - Added 2026-12-01
+- **Mi può aiutare?** — Can you help me? 🇮🇹
+  - Say it: mee pwo a-yoo-TA-reh
+  - _Scusi, mi può aiutare con la valigia?_
+  - Added 2026-12-01
+- **Può parlare più piano?** — Can you speak more slowly? 🇮🇹
+  - Say it: pwo par-LA-reh pyoo PYAH-no
+  - _Può parlare più forte?_
+  - Added 2026-12-01
+- **Non ho capito, può ripetere?** — I didn't understand, can you repeat? 🇮🇹 [my mistake]
+  - Say it: non o ka-PEE-to, pwo ree-PEH-teh-reh
+  - _Scusi, non ho capito._
+  - I said: ~~più ripeteri~~
+  - Può is one syllable: pwo. Ripetere: stress on PE.
+  - Added 2026-12-01
+- **Sono le dieci.** — It's ten o'clock. 🇮🇹
+  - Say it: SO-no leh DYEH-chee
+  - _Sono le tre e mezza._
+  - For one o'clock it's singular: È l'una.
+  - Added 2026-12-01
+- **Che ore sono?** — What time is it? 🇮🇹
+  - Say it: keh O-reh SO-no
+  - _Scusi, che ore sono?_
+  - Added 2026-12-01
+- **Ho dimenticato.** — I forgot. 🇮🇹 [my mistake]
+  - Say it: o dee-men-tee-KA-to
+  - _Ho dimenticato le chiavi._
+  - I said: ~~me olvidé~~
+  - Me olvidé is Spanish.
+  - Added 2026-12-01
+- **Continuiamo.** — Let's keep going. 🇮🇹 [my mistake]
+  - Say it: kon-tee-noo-YAH-mo
+  - _Va bene, continuiamo domani._
+  - I said: ~~continuamos / continuamo / con tinta nui~~
+  - You got this wrong about six times. It has 5 syllables: con-ti-nu-IA-mo. Don't drop the i.
+  - Added 2026-12-01
+- **Torno subito.** — I'll be right back. 🇮🇹 [my mistake]
+  - Say it: TOR-no SOO-bee-to
+  - _Vado al bagno, torno subito._
+  - I said: ~~ya vuelvo~~
+  - Ya vuelvo is Spanish; in Italian it's torno subito.
+  - Added 2026-12-01
+- **Dammi un secondo.** — Give me a second. 🇮🇹 [my mistake]
+  - Say it: DAM-mee oon seh-KON-do
+  - _Dammi un minuto e sono pronto._
+  - I said: ~~Dame un secondo / dimmi un secondo / dammi una seconda~~
+  - Dammi (double m) = give me. Dimmi = tell me. Dame is Spanish. Secondo is masculine: un secondo.
+  - Added 2026-12-01
+- **Un attimo.** — Just a moment. 🇮🇹
+  - Say it: oon AT-tee-mo
+  - _Un attimo, arrivo!_
+  - Added 2026-12-01
+- **Cosa vuol dire?** — What does it mean? 🇮🇹 [my mistake]
+  - Say it: KO-za vwol DEE-reh
+  - _Cosa vuol dire «ecco»?_
+  - I said: ~~Che voglio dire?~~
+  - Che voglio dire means 'what do I mean?'. Vuol is one syllable: vwol.
+  - Added 2026-12-01
+- **Cosa significa?** — What does it mean? 🇮🇹
+  - Say it: KO-za see-NYEE-fee-ka
+  - _Cosa significa «stanco»?_
+  - gn sounds like ny in canyon (or Spanish ñ).
+  - Added 2026-12-01
+- **Benissimo!** — Very good! / Great! 🇮🇹 [my mistake]
+  - Say it: beh-NEES-see-mo
+  - _Come stai? Benissimo, grazie!_
+  - I said: ~~Buonissimo~~
+  - Buonissimo is only for food tasting great. For 'very good' in general say benissimo or perfetto.
+  - Added 2026-12-01
 - **Va bene.** — OK / That's fine. 🇮🇹
   - Say it: va BEH-neh
   - _Ci vediamo alle otto? — Va bene!_
@@ -58,8 +130,57 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Only with friends and people your age. With strangers, use Buongiorno / Buonasera.
   - Added 2026-11-28
 
-## Café (4)
+## Café (14)
 
+- **Grazie mille, a presto!** — Thanks a lot, see you soon! 🇮🇹
+  - Say it: GRAHT-tsee-eh MEEL-leh, a PRES-to
+  - _Ciao, a presto!_
+  - Added 2026-12-01
+- **Ecco a lei, buon appetito!** — Here you go, enjoy your meal! 🇮🇹
+  - Say it: EK-ko a lay, bwon ap-peh-TEE-to
+  - _Buon appetito a tutti!_
+  - Added 2026-12-01
+- **Vorrei mangiare fuori.** — I'd like to eat outside. 🇮🇹 [my mistake]
+  - Say it: vor-RAY man-JA-reh FWO-ree
+  - _C'è il sole, mangiamo fuori!_
+  - I said: ~~Vorrei mangiare fiori~~
+  - Fiori = flowers! Outside = fuori (FWO-ree).
+  - Added 2026-12-01
+- **Vorrei mangiare dentro.** — I'd like to eat inside. 🇮🇹 [my mistake]
+  - Say it: vor-RAY man-JA-reh DEN-tro
+  - _Fa freddo, mangiamo dentro._
+  - I said: ~~voglio mangiare dentro~~
+  - Vorrei sounds more polite than voglio.
+  - Added 2026-12-01
+- **Si accomodi, glielo porto subito.** — Have a seat, I'll bring it right away. 🇮🇹
+  - Say it: see ak-KO-mo-dee, LYEH-lo POR-to SOO-bee-to
+  - _Si accomodi pure._
+  - Added 2026-12-01
+- **Al tavolo, per favore.** — At a table, please. 🇮🇹
+  - Say it: al TA-vo-lo, per fa-VO-reh
+  - _Al banco, grazie._
+  - Added 2026-12-01
+- **Al banco o al tavolo?** — At the counter or at a table? 🇮🇹
+  - Say it: al BAN-ko o al TA-vo-lo
+  - _Prendo il caffè al banco._
+  - At the counter is often cheaper in Italy.
+  - Added 2026-12-01
+- **Mi piacerebbe un cappuccino, per favore.** — I'd love a cappuccino, please. 🇮🇹 [my mistake]
+  - Say it: mee pya-cheh-REB-beh oon kap-poo-CHEE-no, per fa-VO-reh
+  - _Mi piacerebbe andare in Sicilia._
+  - I said: ~~mi picciarebbe~~
+  - pya-cheh-REB-beh: pia = pya, ce = che, hold the double b. Vorrei is still more natural for ordering.
+  - Added 2026-12-01
+- **Vorrei un cappuccino e un cornetto, per favore.** — I'd like a cappuccino and a croissant, please. 🇮🇹 [my mistake]
+  - Say it: vor-RAY oon kap-poo-CHEE-no eh oon kor-NET-to, per fa-VO-reh
+  - _Vorrei un caffè e un'acqua, per favore._
+  - I said: ~~voglio un cappuccino e un cornetto, por favore~~
+  - Vorrei = I'd like (Spanish quisiera), politer than voglio. Per, not por. In Italy a croissant is a cornetto.
+  - Added 2026-12-01
+- **Buongiorno! Cosa prende?** — Good morning! What will you have? 🇮🇹
+  - Say it: bwon-JOR-no! KO-za PREN-deh
+  - _Cosa prendi da bere?_
+  - Added 2026-12-01
 - **Quanto le devo?** — How much do I owe you? 🇮🇹
   - Say it: KWAN-to leh DEH-vo
   - _Scusi, quanto le devo per i due caffè?_
@@ -79,8 +200,29 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - In Italy "un caffè" IS an espresso. No need to say espresso.
   - Added 2026-11-28
 
-## Directions (4)
+## Directions (8)
 
+- **Dove posso prendere un taxi?** — Where can I get a taxi? 🇮🇹 [bonus]
+  - Say it: DO-veh POS-so PREN-deh-reh oon TAK-see
+  - _Dove posso comprare un biglietto?_
+  - The chat stopped before you finished this one.
+  - Added 2026-12-01
+- **Scusi, dov'è la stazione?** — Excuse me, where's the station? 🇮🇹
+  - Say it: SKOO-zee, do-VEH la stat-TSYO-neh
+  - _Scusi, dov'è la farmacia?_
+  - Added 2026-12-01
+- **Dov'è il bagno?** — Where's the bathroom? 🇮🇹 [my mistake]
+  - Say it: do-VEH eel BAN-yo
+  - _Dov'è la fermata dell'autobus?_
+  - I said: ~~Di dove è il bagno?~~
+  - Di dove = from where (Di dove sei? = where are you from?). Just Dov'è.
+  - Added 2026-12-01
+- **È molto vicino a Byron Bay.** — It's very close to Byron Bay. 🇮🇹 [my mistake]
+  - Say it: eh MOL-to vee-CHEE-no a BY-ron bay
+  - _Il bar è molto vicino._
+  - I said: ~~Es muy cercana a Byron Bay~~
+  - That was Spanish. Very close = molto vicino.
+  - Added 2026-12-01
 - **Giri a sinistra al semaforo.** — Turn left at the traffic lights. 🇮🇹
   - Say it: JEE-ree a see-NEES-tra al seh-MAH-fo-ro
   - _Al primo incrocio giri a destra._
@@ -99,8 +241,42 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Scusi = polite (strangers). Scusa = friends.
   - Added 2026-11-28
 
-## Everyday sayings (7)
+## Everyday sayings (14)
 
+- **Vorrei ripassare quello che ho imparato.** — I'd like to review what I've learned. 🇮🇹
+  - Say it: vor-RAY ree-pas-SA-reh KWEL-lo keh o eem-pa-RA-to
+  - _Stasera ripasso le parole nuove._
+  - Added 2026-12-01
+- **Voglio provare una situazione nuova, al bar.** — I want to try a new situation, at the café. 🇮🇹 [my mistake]
+  - Say it: VOL-lyo pro-VA-reh OO-na see-too-at-TSYO-neh NWO-va, al bar
+  - _Voglio provare un ristorante nuovo._
+  - I said: ~~voglio praticare un situazione nuova en el cafetería~~
+  - In Italy a café is called a bar.
+  - Added 2026-12-01
+- **Ricominciamo dall'inizio.** — Let's start again from the beginning. 🇮🇹 [my mistake]
+  - Say it: ree-ko-meen-CHAH-mo dal-lee-NEET-tsyo
+  - _Non ho capito, ricominciamo dall'inizio._
+  - I said: ~~Vamos a practicar de el comienzo~~
+  - That was Spanish. Start over = ricominciare da capo / dall'inizio.
+  - Added 2026-12-01
+- **Ogni giorno studio le lingue per mezz'ora.** — Every day I study languages for half an hour. 🇮🇹
+  - Say it: ON-nyee JOR-no STOO-dyo leh LEEN-gweh per med-DZO-ra
+  - _Ogni giorno cammino per un'ora._
+  - Added 2026-12-01
+- **Com'è Suffolk Park?** — What's Suffolk Park like? 🇮🇹 [bonus]
+  - Say it: ko-MEH SUF-folk park
+  - _Com'è il tempo oggi?_
+  - You heard Com'è as 'Come Sofia'.
+  - Added 2026-12-01
+- **Adesso dimmi qualcosa su tua sorella.** — Now tell me something about your sister. 🇮🇹 [bonus]
+  - Say it: a-DES-so DEEM-mee kwal-KO-za soo TOO-a so-REL-la
+  - _Dimmi qualcosa su di te._
+  - You didn't understand this one and had to ask.
+  - Added 2026-12-01
+- **Hai detto tantissimo!** — You said a lot! 🇮🇹
+  - Say it: ai DET-to tan-TEES-see-mo
+  - _Oggi ho imparato tantissimo._
+  - Added 2026-12-01
 - **Boh, non lo so.** — Dunno, no idea. 🇮🇹
   - Say it: BOH, non lo SO
   - _Dov'è Marco? — Boh!_
@@ -132,8 +308,188 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Dai, andiamo, è tardi!_
   - Added 2026-11-28
 
-## Meeting someone new (10)
+## Food & cooking (1)
 
+- **Mi piace cucinare piatti sani con tante proteine.** — I like cooking healthy dishes with lots of protein. 🇮🇹
+  - Say it: mee PYAH-cheh koo-chee-NA-reh PYAT-tee SA-nee kon TAN-teh pro-teh-EE-neh
+  - _Mi piace mangiare sano._
+  - Added 2026-12-01
+
+## Going out / friends (4)
+
+- **Che facciamo stasera?** — What are we doing tonight? 🇮🇹
+  - Say it: keh fach-CHAH-mo sta-SEH-ra
+  - _Che facciamo domani?_
+  - Facciamo: double c = a long CH. Stress on CIA and SE.
+  - Added 2026-12-01
+- **Mi piace uscire con gli amici il fine settimana.** — I like going out with friends on the weekend. 🇮🇹
+  - Say it: mee PYAH-cheh oo-SHEE-reh kon lyee a-MEE-chee eel FEE-neh set-tee-MA-na
+  - _Il fine settimana vado al mare._
+  - Added 2026-12-01
+- **Ti stai divertendo?** — Are you having a good time? 🇮🇹
+  - Say it: tee stai dee-ver-TEN-do
+  - _Ci stiamo divertendo tantissimo!_
+  - Added 2026-11-30
+- **Ciao, compà!** — Hey / bye, mate! 🇮🇹
+  - Say it: CHOW, kom-PA
+  - _Ciao compà, come va?_
+  - Southern Italian slang (Sicily, Calabria), short for compare. Use only with mates.
+  - Added 2026-11-29
+
+## Gym (20)
+
+- **Che cintura sei?** — What belt are you? 🇮🇹 [bonus]
+  - Say it: keh cheen-TOO-ra SEH-ee
+  - _Sono cintura blu._
+  - Common question at jiu-jitsu.
+  - Added 2026-12-01
+- **Dove ti alleni?** — Where do you train? 🇮🇹 [bonus]
+  - Say it: DO-veh tee al-LEH-nee
+  - _Mi alleno in una palestra vicino a casa._
+  - Natural follow-up when you meet another grappler.
+  - Added 2026-12-01
+- **Ehi, levati di dosso!** — Hey, get off me! 🇮🇹
+  - Say it: AY, LEH-va-tee dee DOS-so
+  - _Levati di dosso, sei pesante!_
+  - Added 2026-12-01
+- **Va bene, a giovedì! Ciao, fratello!** — Alright, see you Thursday! Bye, bro! 🇮🇹 [my mistake]
+  - Say it: va BEH-neh, a jo-veh-DEE! CHOW, fra-TEL-lo
+  - _A domani, fratello!_
+  - I said: ~~Va bene, i giovedì~~
+  - See you + day = a + day: a giovedì, a domani.
+  - Added 2026-12-01
+- **No, domani lavoro. Ci vediamo giovedì.** — No, I'm working tomorrow. See you Thursday. 🇮🇹
+  - Say it: no, do-MA-nee la-VO-ro. chee veh-DYAH-mo jo-veh-DEE
+  - _Ci vediamo lunedì!_
+  - Stress the final ì in giovedì.
+  - Added 2026-12-01
+- **Vieni anche domani?** — Are you coming tomorrow too? 🇮🇹
+  - Say it: VYEH-nee AN-keh do-MA-nee
+  - _Vieni anche tu stasera?_
+  - Added 2026-12-01
+- **Grazie, mi alleno tanto.** — Thanks, I train a lot. 🇮🇹
+  - Say it: GRAHT-tsee-eh, mee al-LEH-no TAN-to
+  - _Mi alleno tutti i giorni._
+  - Added 2026-12-01
+- **Bel lavoro! Hai migliorato molto la guardia.** — Nice work! You've really improved your guard. 🇮🇹 [bonus]
+  - Say it: bel la-VO-ro! ai meel-lyo-RA-to MOL-to la GWAR-dya
+  - _Hai migliorato molto, bravo!_
+  - You couldn't repeat this and asked for the meaning.
+  - Added 2026-12-01
+- **Certo, andiamo! Ma vai piano, sono stanco.** — Sure, let's go! But go easy, I'm tired. 🇮🇹 [my mistake]
+  - Say it: CHER-to, an-DYAH-mo! ma vai PYAH-no, SO-no STAN-ko
+  - _Vai piano, per favore!_
+  - I said: ~~Ma via piano~~
+  - Vai = go. Via means away/street.
+  - Added 2026-12-01
+- **Facciamo uno sparring?** — Shall we spar? 🇮🇹
+  - Say it: fach-CHAH-mo OO-no SPAR-ring
+  - _Facciamo un giro?_
+  - Added 2026-12-01
+- **Sto bene, grazie! Sì, sono pronto.** — I'm good, thanks! Yes, I'm ready. 🇮🇹
+  - Say it: sto BEH-neh, GRAHT-tsee-eh! see, SO-no PRON-to
+  - _Sono pronto, andiamo!_
+  - Added 2026-12-01
+- **Ciao Josh, come stai? Pronto per l'allenamento?** — Hi Josh, how are you? Ready for training? 🇮🇹
+  - Say it: CHOW josh, KO-meh STAI? PRON-to per lal-leh-na-MEN-to?
+  - _Sei pronto per la partita?_
+  - Added 2026-12-01
+- **Nel tempo libero faccio jiu-jitsu, vado in palestra e studio le lingue.** — In my free time I do jiu-jitsu, go to the gym and study languages. 🇮🇹 [my mistake]
+  - Say it: nel TEM-po LEE-beh-ro FAH-cho joo-JIT-soo, VA-do een pa-LES-tra eh STOO-dyo leh LEEN-gweh
+  - _Nel tempo libero vado al mare._
+  - I said: ~~Mi piace tempo libero e faccio l'imnasio~~
+  - Gym = palestra (gimnasio is Spanish).
+  - Added 2026-12-01
+- **Nel tempo libero vado in palestra e faccio trading.** — In my free time I go to the gym and trade. 🇮🇹 [my mistake]
+  - Say it: nel TEM-po LEE-beh-ro VA-do een pa-LES-tra eh FAH-cho TRAY-ding
+  - _Nel tempo libero leggo e cucino._
+  - I said: ~~Nel tiempo libero vado al palestra~~
+  - Tempo, not the Spanish tiempo. Go to the gym = vado in palestra (not al/alla).
+  - Added 2026-12-01
+- **Faccio jiu-jitsu con un amico italiano.** — I do jiu-jitsu with an Italian friend. 🇮🇹
+  - Say it: FAH-cho joo-JIT-soo kon oon a-MEE-ko ee-ta-LYAH-no
+  - _Gioco a calcio con un amico._
+  - Added 2026-12-01
+- **Faccio jiu-jitsu tre volte alla settimana.** — I do jiu-jitsu three times a week. 🇮🇹
+  - Say it: FAH-cho joo-JIT-soo treh VOL-teh AL-la set-tee-MA-na
+  - _Vado in palestra cinque volte alla settimana._
+  - Added 2026-12-01
+- **Faccio jiu-jitsu da tre anni.** — I've been doing jiu-jitsu for three years. 🇮🇹
+  - Say it: FAH-cho joo-JIT-soo da treh AN-nee
+  - _Studio l'italiano da un mese._
+  - Added 2026-12-01
+- **Da quanto tempo fai jiu-jitsu?** — How long have you been doing jiu-jitsu? 🇮🇹
+  - Say it: da KWAN-to TEM-po fai joo-JIT-soo
+  - _Da quanto tempo vivi qui?_
+  - Added 2026-12-01
+- **Faccio jiu-jitsu.** — I do jiu-jitsu. 🇮🇹 [my mistake]
+  - Say it: FAH-cho joo-JIT-soo
+  - _Faccio palestra ogni mattina._
+  - I said: ~~Faccio di jiu-jitsu~~
+  - No di: just faccio + the sport.
+  - Added 2026-11-30
+- **Mi piace molto il jiu-jitsu.** — I really like jiu-jitsu. 🇮🇹
+  - Say it: mee PYAH-cheh MOL-to eel joo-JIT-soo
+  - _Mi piace molto il calcio._
+  - Added 2026-11-30
+
+## Meeting someone new (21)
+
+- **Sono australiano, di Sydney.** — I'm Australian, from Sydney. 🇮🇹
+  - Say it: SO-no ow-stra-LYAH-no, dee SID-nee
+  - _Sono italiano, di Napoli._
+  - Added 2026-12-01
+- **Vivo con i miei genitori vicino a Ballina.** — I live with my parents near Ballina. 🇮🇹 [my mistake]
+  - Say it: VEE-vo kon ee MYAY jeh-nee-TO-ree vee-CHEE-no a bal-LEE-na
+  - _Vivo con mia sorella._
+  - I said: ~~vicino a Balena / vicino a in Panama~~
+  - Balena means whale – hold the double L: bal-LEE-na. Genitori has a soft g, like the j in jam.
+  - Added 2026-12-01
+- **Abito con i miei genitori vicino a Ballina.** — I live with my parents near Ballina. 🇮🇹
+  - Say it: A-bee-to kon ee MYAY jeh-nee-TO-ree vee-CHEE-no a bal-LEE-na
+  - _Abito in centro con due amici._
+  - Stress the first A in abito. Miei is almost one syllable: myay.
+  - Added 2026-12-01
+- **Parlo inglese e un po' di spagnolo, e sto imparando l'italiano.** — I speak English and a bit of Spanish, and I'm learning Italian. 🇮🇹
+  - Say it: PAR-lo een-GLEH-zeh eh oon po dee spa-NYO-lo, eh sto eem-pa-RAN-do lee-ta-LYAH-no
+  - _Parlo un po' di francese._
+  - Languages take the article: l'italiano. You dropped it several times.
+  - Added 2026-12-01
+- **Ho ventiquattro anni e sono australiano.** — I'm twenty-four and I'm Australian. 🇮🇹
+  - Say it: o ven-tee-KWAT-tro AN-nee eh SO-no ow-stra-LYAH-no
+  - _Ho trent'anni e sono di Roma._
+  - Added 2026-12-01
+- **Mia sorella vive a Suffolk Park, vicino a Byron Bay.** — My sister lives in Suffolk Park, near Byron Bay. 🇮🇹
+  - Say it: MEE-a so-REL-la VEE-veh a SUF-folk park, vee-CHEE-no a BY-ron bay
+  - _Mia madre vive a Sydney._
+  - Added 2026-12-01
+- **Sono di origine italiana.** — I'm of Italian descent. 🇮🇹
+  - Say it: SO-no dee o-REE-jee-neh ee-ta-LYAH-na
+  - _Mio padre è di origine siciliana._
+  - Added 2026-12-01
+- **Ho una sorella che vive a Suffolk Park.** — I have a sister who lives in Suffolk Park. 🇮🇹 [my mistake]
+  - Say it: o OO-na so-REL-la keh VEE-veh a SUF-folk park
+  - _Ho un fratello che vive a Milano._
+  - I said: ~~Ho un sorella che vive in Suffolk Park~~
+  - una sorella (feminine), che = who, and a with towns.
+  - Added 2026-11-30
+- **Vivo vicino a Ballina.** — I live near Ballina. 🇮🇹 [my mistake]
+  - Say it: VEE-vo vee-CHEE-no a bal-LEE-na
+  - _Vivo vicino a Roma._
+  - I said: ~~Vivo vicino in Ballina~~
+  - Towns and cities take a, never in. Also hold the double L in Ballina: balena means whale!
+  - Added 2026-11-30
+- **Sono australiano, ma mio nonno era siciliano.** — I'm Australian, but my grandfather was Sicilian. 🇮🇹 [my mistake]
+  - Say it: SO-no ow-stra-LYAH-no, ma MEE-o NON-no EH-ra see-chee-LYAH-no
+  - _Sono australiano, ma mia nonna era calabrese._
+  - I said: ~~Sono italiano / mio nonno è siciliano~~
+  - You keep saying 'sono italiano' – you're australiano. Use era (past) for your nonno, and no il before mio nonno.
+  - Added 2026-11-30
+- **Ciao, mi chiamo Joshua.** — Hi, my name is Joshua. 🇮🇹
+  - Say it: CHOW, mee KYAH-mo JO-shoo-a
+  - _Ciao, mi chiamo Marco, piacere._
+  - In chiamo the ch sounds like K.
+  - Added 2026-11-30
 - **Mi piace molto l'Italia.** — I really like Italy. 🇮🇹
   - Say it: mee PYAH-cheh MOL-to lee-TAH-lya
   - _Mi piace molto la cucina italiana._
@@ -177,8 +533,83 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - "chi" is a hard K sound: KYAH-mee, never "chee".
   - Added 2026-11-28
 
-## Restaurant (5)
+## Restaurant (21)
 
+- **Ecco a lei, buona serata!** — Here you go, have a good evening! 🇮🇹 [my mistake]
+  - Say it: EK-ko a lay, BWO-na seh-RA-ta
+  - _Ecco il tuo caffè._
+  - I said: ~~ecco lei buona serata~~
+  - Don't drop the little a: ecco A lei. Ecco = here it is; a lei = to you (polite).
+  - Added 2026-12-01
+- **Buonissima, grazie! Il conto, per favore.** — Delicious, thanks! The bill, please. 🇮🇹
+  - Say it: bwo-NEES-see-ma, GRAHT-tsee-eh! eel KON-to, per fa-VO-reh
+  - _La pizza era buonissima._
+  - Added 2026-12-01
+- **Com'era la pasta?** — How was the pasta? 🇮🇹
+  - Say it: ko-MEH-ra la PAS-ta
+  - _Com'era il film?_
+  - Added 2026-12-01
+- **E da bere?** — And to drink? 🇮🇹
+  - Say it: eh da BEH-reh
+  - _E da mangiare?_
+  - Added 2026-12-01
+- **Perfetto, prendo quella.** — Perfect, I'll have that one. 🇮🇹
+  - Say it: per-FET-to, PREN-do KWEL-la
+  - _Prendo quello, grazie._
+  - Added 2026-12-01
+- **Vi consiglio la pasta alla Norma, è un piatto siciliano.** — I recommend the pasta alla Norma, it's a Sicilian dish. 🇮🇹
+  - Say it: vee kon-SEEL-lyo la PAS-ta AL-la NOR-ma, eh oon PYAT-to see-chee-LYAH-no
+  - _Ti consiglio questo ristorante._
+  - Added 2026-12-01
+- **Buonasera! Siete pronti per ordinare?** — Good evening! Are you ready to order? 🇮🇹
+  - Say it: bwo-na-SEH-ra! SYEH-teh PRON-tee per or-dee-NA-reh
+  - _Siete pronti? Andiamo!_
+  - Added 2026-12-01
+- **Possiamo avere il menù, per favore?** — Can we have the menu, please? 🇮🇹
+  - Say it: pos-SYAH-mo a-VEH-reh eel meh-NOO, per fa-VO-reh
+  - _Possiamo avere un altro bicchiere?_
+  - Added 2026-12-01
+- **È buonissimo, grazie!** — It's delicious, thanks! 🇮🇹 [my mistake]
+  - Say it: eh bwo-NEES-see-mo, GRAHT-tsee-eh
+  - _Questo gelato è buonissimo!_
+  - I said: ~~buonissimo, grazie, bellissimo~~
+  - Bellissimo = beautiful (a view, a place), not tasty. For food: buonissimo or delizioso.
+  - Added 2026-12-01
+- **Sì, cosa mi consiglia?** — Yes, what do you recommend? 🇮🇹 [my mistake]
+  - Say it: see, KO-za mee kon-SEEL-lya
+  - _Cosa mi consiglia da bere?_
+  - I said: ~~Sì, così mi consiglia~~
+  - Cosa = what. Così = like this. gli sounds like the lli in million.
+  - Added 2026-12-01
+- **Vorrei ordinare, per favore.** — I'd like to order, please. 🇮🇹
+  - Say it: vor-RAY or-dee-NA-reh, per fa-VO-reh
+  - _Vorrei pagare, per favore._
+  - Added 2026-12-01
+- **Un bicchiere d'acqua, per favore.** — A glass of water, please. 🇮🇹 [my mistake]
+  - Say it: oon beek-KYEH-reh DAK-kwa, per fa-VO-reh
+  - _Un bicchiere di vino rosso, per favore._
+  - I said: ~~un vaso d'acqua / un bicchiere di acqua~~
+  - Vaso means a flower vase! Glass = bicchiere (cch = hard K). Say d'acqua, not di acqua.
+  - Added 2026-12-01
+- **Il mio piatto preferito sono gli spaghetti.** — My favourite dish is spaghetti. 🇮🇹
+  - Say it: eel MEE-o PYAT-to preh-feh-REE-to SO-no lyee spa-GET-tee
+  - _I miei preferiti sono gli arancini._
+  - Spaghetti is plural, so sono instead of è.
+  - Added 2026-12-01
+- **Il mio piatto preferito è la pizza.** — My favourite dish is pizza. 🇮🇹 [my mistake]
+  - Say it: eel MEE-o PYAT-to preh-feh-REE-to eh la PEET-tsa
+  - _Il mio colore preferito è il blu._
+  - I said: ~~Mi platio prefiero es la pizza~~
+  - Piatto (not platio), preferito (not the Spanish prefiero), è (not es). Mio = my, tuo = your.
+  - Added 2026-12-01
+- **Qual è il tuo piatto preferito?** — What's your favourite dish? 🇮🇹
+  - Say it: kwa-LEH eel TOO-o PYAT-to preh-feh-REE-to
+  - _Qual è il tuo film preferito?_
+  - Added 2026-12-01
+- **Mi piace molto il cibo siciliano.** — I really like Sicilian food. 🇮🇹
+  - Say it: mee PYAH-cheh MOL-to eel CHEE-bo see-chee-LYAH-no
+  - _Ti piace il cibo siciliano?_
+  - Added 2026-12-01
 - **Era tutto buonissimo!** — Everything was delicious! 🇮🇹
   - Say it: EH-ra TOOT-to bwo-NEES-see-mo
   - _Complimenti allo chef, era tutto buonissimo!_
@@ -201,4 +632,137 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Say it: oon TAH-vo-lo pehr DOO-eh
   - _Buonasera, un tavolo per quattro?_
   - Added 2026-11-28
+
+## Shopping (1)
+
+- **Quanto costa?** — How much does it cost? 🇮🇹
+  - Say it: KWAN-to KOS-ta
+  - _Quanto costa questa maglietta?_
+  - Added 2026-12-01
+
+## Trading (1)
+
+- **Faccio trading sui mercati americani e mi piace molto.** — I trade the American markets and I really like it. 🇮🇹 [my mistake]
+  - Say it: FAH-cho TRAY-ding SOO-ee mer-KA-tee a-meh-ree-KA-nee eh mee PYAH-cheh MOL-to
+  - _Faccio trading la sera._
+  - I said: ~~faccio trading su mercati americani~~
+  - On the = sui (su + i).
+  - Added 2026-12-01
+
+## Travel (14)
+
+- **È la prima volta che vengo in Italia.** — It's my first time coming to Italy. 🇮🇹
+  - Say it: eh la PREE-ma VOL-ta keh VEN-go een ee-TAH-lya
+  - _È la prima volta che mangio gli arancini._
+  - Added 2026-12-01
+- **Sono qui in vacanza per due settimane.** — I'm here on holiday for two weeks. 🇮🇹
+  - Say it: SO-no kwee een va-KAN-tsa per DOO-eh set-tee-MA-neh
+  - _Sono qui per lavoro._
+  - Added 2026-12-01
+- **Mi piacerebbe vivere in Sud America per qualche anno.** — I'd like to live in South America for a few years. 🇮🇹 [my mistake]
+  - Say it: mee pya-cheh-REB-beh VEE-veh-reh een sood a-MEH-ree-ka per KWAL-keh AN-no
+  - _Mi piacerebbe imparare il portoghese._
+  - I said: ~~vivere a Sud America~~
+  - Continents and countries take in.
+  - Added 2026-12-01
+- **Voglio visitare il paese di mio nonno.** — I want to visit my grandfather's town. 🇮🇹 [my mistake]
+  - Say it: VOL-lyo vee-zee-TA-reh eel pa-EH-zeh dee MEE-o NON-no
+  - _Il paese di mia nonna è piccolissimo._
+  - I said: ~~il paese de mio nonno~~
+  - Of = di in Italian (de is Spanish). Paese here means home town/village.
+  - Added 2026-12-01
+- **L'anno prossimo voglio andare in Sicilia.** — Next year I want to go to Sicily. 🇮🇹 [my mistake]
+  - Say it: LAN-no PROS-see-mo VOL-lyo an-DA-reh een see-CHEE-lya
+  - _L'anno prossimo voglio andare in Brasile._
+  - I said: ~~voglio andare a Sicilia~~
+  - Countries and regions take in; cities take a (a Palermo).
+  - Added 2026-12-01
+- **Mi piace andare in spiaggia la mattina.** — I like going to the beach in the morning. 🇮🇹 [my mistake]
+  - Say it: mee PYAH-cheh an-DA-reh een SPYAD-ja la mat-TEE-na
+  - _La domenica andiamo in spiaggia._
+  - I said: ~~spiaggiare la mattina~~
+  - Spiaggia: the i after gg is silent, gg = a long J. Hold the double t in mattina.
+  - Added 2026-12-01
+- **Ballina è una piccola città sul mare.** — Ballina is a small town by the sea. 🇮🇹
+  - Say it: bal-LEE-na eh OO-na PEEK-ko-la cheet-TA sool MA-reh
+  - _Cefalù è una piccola città sul mare._
+  - Added 2026-12-01
+- **Suffolk Park è bellissimo, tranquillo e rilassante.** — Suffolk Park is beautiful, quiet and relaxing. 🇮🇹 [my mistake]
+  - Say it: SUF-folk park eh bel-LEES-see-mo, tran-KWEEL-lo eh ree-las-SAN-teh
+  - _La spiaggia è tranquilla e rilassante._
+  - I said: ~~tranquillo e relaxing~~
+  - Relaxing = rilassante.
+  - Added 2026-12-01
+- **L'anno scorso ho visitato l'Italia, la Spagna, la Croazia e la Grecia.** — Last year I visited Italy, Spain, Croatia and Greece. 🇮🇹 [my mistake]
+  - Say it: LAN-no SKOR-so o vee-zee-TA-to lee-TAH-lya, la SPAN-ya, la kro-AT-tsya eh la GREH-cha
+  - _L'anno scorso ho visitato la Colombia._
+  - I said: ~~ho visitato a Italia, Spagnola, y Croatia, y Greca~~
+  - And = e (not the Spanish y). Countries take la/l': l'Italia, la Grecia.
+  - Added 2026-12-01
+- **Quali paesi hai visitato?** — Which countries have you visited? 🇮🇹
+  - Say it: KWA-lee pa-EH-zee ai vee-zee-TA-to
+  - _Quali città hai visitato in Italia?_
+  - Added 2026-12-01
+- **Dove vuoi vivere? In Sicilia?** — Where do you want to live? In Sicily? 🇮🇹
+  - Say it: DO-veh vwoy VEE-veh-reh? een see-CHEE-lya?
+  - _Dove vuoi andare stasera?_
+  - Added 2026-12-01
+- **Vorrei vivere in Sicilia, perché mio nonno era siciliano.** — I'd like to live in Sicily, because my grandfather was Sicilian. 🇮🇹 [my mistake]
+  - Say it: vor-RAY VEE-veh-reh een see-CHEE-lya, per-KEH MEE-o NON-no EH-ra see-chee-LYAH-no
+  - _Vorrei vivere vicino al mare._
+  - I said: ~~perché ma mio nonno era siciliano~~
+  - Don't put ma (but) after perché.
+  - Added 2026-12-01
+- **Un giorno voglio vivere in Italia.** — One day I want to live in Italy. 🇮🇹 [my mistake]
+  - Say it: oon JOR-no VOL-lyo VEE-veh-reh een ee-TAH-lya
+  - _Un giorno voglio vivere al mare._
+  - I said: ~~voglio avere in Italia / vivere a Italia~~
+  - Vivere = to live, avere = to have. Countries take in.
+  - Added 2026-11-30
+- **Mi piace molto viaggiare.** — I love travelling. 🇮🇹 [my mistake]
+  - Say it: mee PYAH-cheh MOL-to vee-ad-JAH-reh
+  - _Mi piace molto cucinare._
+  - I said: ~~mi piace il viaggio / mi piace di viaggiare~~
+  - Mi piace + verb, no il and no di.
+  - Added 2026-11-30
+
+## Work (8)
+
+- **Mi dispiace, stasera non puoi entrare.** — Sorry, you can't come in tonight. 🇮🇹 [bonus]
+  - Say it: mee dee-SPYAH-cheh, sta-SEH-ra non pwoy en-TRA-reh
+  - _Mi dispiace, siamo pieni._
+  - Claude offered door phrases for refusing entry; this is the key one.
+  - Added 2026-12-01
+- **Lavoro nella sicurezza, ma prima facevo il meccanico.** — I work in security, but before I was a mechanic. 🇮🇹
+  - Say it: la-VO-ro NEL-la see-koo-RET-tsa, ma PREE-ma fa-CHEH-vo eel mek-KA-nee-ko
+  - _Prima facevo il cameriere._
+  - Added 2026-12-01
+- **Lavoro nella sicurezza il venerdì e il sabato.** — I work in security on Fridays and Saturdays. 🇮🇹
+  - Say it: la-VO-ro NEL-la see-koo-RET-tsa eel veh-ner-DEE eh eel SA-ba-to
+  - _Mi alleno il lunedì e il mercoledì._
+  - Added 2026-12-01
+- **Grazie, buona serata.** — Thanks, have a good night. 🇮🇹
+  - Say it: GRAHT-tsee-eh, BWO-na seh-RA-ta
+  - _Buona serata a tutti!_
+  - Added 2026-11-30
+- **Posso vedere un documento?** — Can I see some ID? 🇮🇹
+  - Say it: POS-so veh-DEH-reh oon do-koo-MEN-to
+  - _Posso vedere il biglietto?_
+  - Vedere = to see; vendere = to sell.
+  - Added 2026-11-30
+- **Benvenuti, entrate pure.** — Welcome, come on in (to a group). 🇮🇹
+  - Say it: ben-veh-NOO-tee, en-TRA-teh POO-reh
+  - _Ragazzi, entrate pure!_
+  - Added 2026-11-30
+- **Benvenuto, entra pure.** — Welcome, come on in (to one person). 🇮🇹
+  - Say it: ben-veh-NOO-to, EN-tra POO-reh
+  - _Entra pure, ti aspettano dentro._
+  - For your job on the door.
+  - Added 2026-11-30
+- **Lavoro nella sicurezza.** — I work in security. 🇮🇹 [my mistake]
+  - Say it: la-VO-ro NEL-la see-koo-RET-tsa
+  - _Mio fratello lavora nella ristorazione._
+  - I said: ~~lavoro in sicurezza / nella scorrezza~~
+  - It's nella sicurezza. Careful: scorrezza sounds like scorreggia, which means fart!
+  - Added 2026-11-30
 
