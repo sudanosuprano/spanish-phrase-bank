@@ -1,7 +1,6 @@
 # Private / local-only: never published to the public website
 transcripts/
 inbox/
-quizzes/
 processed-chats.txt
 site-url.txt
 *.tmp
