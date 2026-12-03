@@ -1,10 +1,19 @@
 # Italian Phrase Bank
 
-Backup copy. 153 phrases (47 from my own mistakes). Last updated 2026-12-01.
+Backup copy. 165 phrases (52 from my own mistakes). Last updated 2026-12-03.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
-## Basics (26)
+## Basics (28)
 
+- **Tutto bene, grazie. E tu?** — All good, thanks. And you? 🇮🇹 [bonus]
+  - Say it: TOOT-to BEH-neh, GRAHT-tsee-eh. eh TOO
+  - _Come stai? Tutto bene, grazie. E tu?_
+  - The standard reply to "come stai?". More practice on the double T in tutto.
+  - Added 2026-12-03
+- **Prova tu.** — You try. / Your turn. 🇮🇹
+  - Say it: PRO-va TOO
+  - _Io l'ho detto, adesso prova tu._
+  - Added 2026-12-03
 - **Parlo solo un po' di italiano, sto ancora imparando.** — I only speak a little Italian, I'm still learning. 🇮🇹
   - Say it: PAR-lo SO-lo oon po dee ee-ta-LYAH-no, sto an-KO-ra eem-pa-RAN-do
   - _Sto ancora imparando a cucinare._
@@ -241,8 +250,21 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Scusi = polite (strangers). Scusa = friends.
   - Added 2026-11-28
 
-## Everyday sayings (14)
+## Everyday sayings (17)
 
+- **Perfetto, adesso è giusto!** — Perfect, now it's right! 🇮🇹
+  - Say it: per-FET-to, a-DES-so EH JOOS-to
+  - _Ripeti la frase. Perfetto, adesso è giusto!_
+  - Added 2026-12-03
+- **C'è solo un piccolo dettaglio.** — There's just one small detail. 🇮🇹
+  - Say it: CHEH SO-lo oon PEEK-ko-lo det-TAL-lyo
+  - _Va benissimo, c'è solo un piccolo dettaglio._
+  - Added 2026-12-03
+- **Perfetto, l'hai detto bene!** — Perfect, you said it well! 🇮🇹
+  - Say it: per-FET-to, LY DET-to BEH-neh
+  - _Perfetto, l'hai detto bene! Adesso prova l'altra frase._
+  - Claude said this to you. Good to know when someone praises your Italian.
+  - Added 2026-12-03
 - **Vorrei ripassare quello che ho imparato.** — I'd like to review what I've learned. 🇮🇹
   - Say it: vor-RAY ree-pas-SA-reh KWEL-lo keh o eem-pa-RA-to
   - _Stasera ripasso le parole nuove._
@@ -315,8 +337,44 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Mi piace mangiare sano._
   - Added 2026-12-01
 
-## Going out / friends (4)
+## Going out / friends (11)
 
+- **Che fai stasera, compà?** — What are you doing tonight, mate? 🇮🇹 [bonus]
+  - Say it: keh FY sta-SEH-ra, kom-PA
+  - _Che fai stasera, compà? Usciamo?_
+  - Natural next question after catching up with a mate.
+  - Added 2026-12-03
+- **Niente di nuovo, sempre la solita vita.** — Nothing new, same old life. 🇮🇹 [bonus]
+  - Say it: NYEN-teh dee NWO-vo, SEM-preh la SO-lee-ta VEE-ta
+  - _Che si dice? Niente di nuovo, sempre la solita vita._
+  - Another answer to "che si dice?", using the same niente di pattern you just fixed.
+  - Added 2026-12-03
+- **E tu, come stai, compà?** — And you, how are you, mate? 🇮🇹
+  - Say it: eh TOO, KO-meh STY, kom-PA
+  - _Io sto bene, e tu, come stai, compà?_
+  - Added 2026-12-03
+- **Niente di speciale, tutto tranquillo.** — Nothing special, all chill. 🇮🇹 [my mistake]
+  - Say it: NYEN-teh dee speh-CHA-leh, TOOT-to tran-KWEEL-lo
+  - _Com'è andata la giornata? Niente di speciale, tutto tranquillo._
+  - I said: ~~Niente speciale~~
+  - You need "di" after niente: niente di speciale, niente di nuovo, niente di male.
+  - Added 2026-12-03
+- **Compà, che si dice?** — Mate, what's new? / What's up? 🇮🇹
+  - Say it: kom-PA, keh see DEE-cheh
+  - _Ehi compà, che si dice? Tutto bene?_
+  - Very casual southern greeting. "Che" sounds like KEH, never CHEH.
+  - Added 2026-12-03
+- **Ehi compare, tutto a posto!** — Hey mate, all good! 🇮🇹
+  - Say it: AY kom-PA-reh, TOOT-to a POS-to
+  - _Ehi compare, tutto a posto? Andiamo in palestra?_
+  - Compare = mate/buddy, used a lot in the south. Compà is the short form.
+  - Added 2026-12-03
+- **Tutto a posto, fratello?** — All good, brother? 🇮🇹 [my mistake]
+  - Say it: TOOT-to a POS-to, fra-TEL-lo
+  - _Ciao Marco, tutto a posto?_
+  - I said: ~~Tu, tu, tu tuo posto fratello~~
+  - "Tutto" came out as "tu tu tuo". Say it as one word with a held double T: TOOT-to, a short pause on the TT.
+  - Added 2026-12-03
 - **Che facciamo stasera?** — What are we doing tonight? 🇮🇹
   - Say it: keh fach-CHAH-mo sta-SEH-ra
   - _Che facciamo domani?_
