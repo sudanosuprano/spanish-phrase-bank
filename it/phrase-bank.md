@@ -1,10 +1,26 @@
 # Italian Phrase Bank
 
-Backup copy. 165 phrases (52 from my own mistakes). Last updated 2026-12-03.
+Backup copy. 193 phrases (57 from my own mistakes). Last updated 2026-12-05.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
-## Basics (28)
+## Basics (32)
 
+- **Come si dice in italiano?** — How do you say it in Italian? 🇮🇹
+  - Say it: KOH-meh see DEE-cheh een ee-ta-LYAH-no
+  - _Come si dice "tired" in italiano?_
+  - Added 2026-12-05
+- **Ciao, alla prossima!** — Bye, see you next time! 🇮🇹
+  - Say it: CHOW, AL-la PROS-see-ma
+  - _Grazie della chiacchierata, alla prossima!_
+  - Added 2026-12-04
+- **Bravissimo, perfetto!** — Really well done, perfect! 🇮🇹
+  - Say it: bra-VEES-see-mo, pehr-FET-to
+  - _Hai fatto tutto da solo? Bravissimo!_
+  - Added 2026-12-04
+- **Ora parliamo in italiano.** — Now let's speak Italian. 🇮🇹
+  - Say it: OH-ra par-LYAH-mo een ee-ta-LYAH-no
+  - _Ora parliamo in inglese, va bene?_
+  - Added 2026-12-04
 - **Tutto bene, grazie. E tu?** — All good, thanks. And you? 🇮🇹 [bonus]
   - Say it: TOOT-to BEH-neh, GRAHT-tsee-eh. eh TOO
   - _Come stai? Tutto bene, grazie. E tu?_
@@ -250,8 +266,25 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Scusi = polite (strangers). Scusa = friends.
   - Added 2026-11-28
 
-## Everyday sayings (17)
+## Everyday sayings (21)
 
+- **Riposati bene.** — Get some good rest. 🇮🇹
+  - Say it: ree-POH-za-tee BEH-neh
+  - _Hai lavorato tanto, riposati bene._
+  - Added 2026-12-04
+- **Ti è venuta benissimo!** — You nailed it! (it came out really well) 🇮🇹
+  - Say it: tee EH veh-NOO-ta beh-NEES-see-mo
+  - _La pizza ti è venuta benissimo!_
+  - Added 2026-12-04
+- **Sei un duro.** — You're a tough guy. 🇮🇹
+  - Say it: SEH-ee oon DOO-ro
+  - _Ti alleni anche col dolore? Sei un duro!_
+  - Added 2026-12-04
+- **Domani dormirò come un sasso.** — Tomorrow I'll sleep like a log (lit. like a stone). 🇮🇹
+  - Say it: do-MAH-nee dor-mee-ROH KOH-meh oon SAS-so
+  - _Ieri sera ho dormito come un sasso._
+  - Italians sleep like a stone (sasso), not a log. You said "Ciao" instead of repeating it, so practise this one.
+  - Added 2026-12-04
 - **Perfetto, adesso è giusto!** — Perfect, now it's right! 🇮🇹
   - Say it: per-FET-to, a-DES-so EH JOOS-to
   - _Ripeti la frase. Perfetto, adesso è giusto!_
@@ -337,8 +370,36 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Mi piace mangiare sano._
   - Added 2026-12-01
 
-## Going out / friends (11)
+## Going out / friends (17)
 
+- **Niente di speciale, e tu?** — Nothing special, and you? 🇮🇹 [bonus]
+  - Say it: NYEN-teh dee speh-CHA-leh, eh TOO
+  - _Che fai adesso? — Niente di speciale, e tu?_
+  - Easy answer to "Che fai?"
+  - Added 2026-12-05
+- **Che stai facendo?** — What are you doing? 🇮🇹
+  - Say it: keh STAI fa-CHEN-do
+  - _Che stai facendo? Hai un minuto?_
+  - Added 2026-12-05
+- **Che fai adesso?** — What are you up to now? (casual) 🇮🇹
+  - Say it: keh FAI a-DES-so
+  - _Che fai adesso? Vieni a prendere un caffè?_
+  - Added 2026-12-05
+- **Cosa stai facendo adesso?** — What are you doing now? 🇮🇹
+  - Say it: KOH-za STAI fa-CHEN-do a-DES-so
+  - _Ciao! Cosa stai facendo adesso?_
+  - Added 2026-12-05
+- **Che facciamo?** — What are we doing? / What should we do? (casual) 🇮🇹 [my mistake]
+  - Say it: keh fat-CHA-mo
+  - _È sabato, che facciamo?_
+  - I said: ~~ti facciamo~~
+  - "Che" is said with a hard K: "keh", not "ti" or "chee". And cc before i = CH: fat-CHA-mo.
+  - Added 2026-12-05
+- **Cosa dovremmo fare?** — What should we do? 🇮🇹
+  - Say it: KOH-za do-VREM-mo FAH-reh
+  - _Piove. Cosa dovremmo fare oggi?_
+  - Hold the double M in dovremmo.
+  - Added 2026-12-05
 - **Che fai stasera, compà?** — What are you doing tonight, mate? 🇮🇹 [bonus]
   - Say it: keh FY sta-SEH-ra, kom-PA
   - _Che fai stasera, compà? Usciamo?_
@@ -491,8 +552,12 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Mi piace molto il calcio._
   - Added 2026-11-30
 
-## Meeting someone new (21)
+## Meeting someone new (22)
 
+- **Sto studiando l'italiano.** — I'm studying Italian. 🇮🇹
+  - Say it: sto stoo-DYAN-do lee-ta-LYAH-no
+  - _Sto studiando lo spagnolo e l'italiano._
+  - Added 2026-12-05
 - **Sono australiano, di Sydney.** — I'm Australian, from Sydney. 🇮🇹
   - Say it: SO-no ow-stra-LYAH-no, dee SID-nee
   - _Sono italiano, di Napoli._
@@ -707,8 +772,21 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - On the = sui (su + i).
   - Added 2026-12-01
 
-## Travel (14)
+## Travel (17)
 
+- **Guida con prudenza.** — Drive carefully. 🇮🇹
+  - Say it: GWEE-da kon proo-DEN-tsa
+  - _Piove molto, guida con prudenza!_
+  - Added 2026-12-04
+- **Se ti senti stanco, fermati venti minuti per un pisolino.** — If you feel tired, stop for twenty minutes for a nap. 🇮🇹
+  - Say it: seh tee SEN-tee STAN-ko, FEHR-ma-tee VEN-tee mee-NOO-tee pehr oon pee-zo-LEE-no
+  - _Dopo pranzo faccio un pisolino._
+  - Added 2026-12-04
+- **Occhio al ritorno a casa!** — Be careful on the way home! 🇮🇹
+  - Say it: OK-kyo al ree-TOR-no a KAH-za
+  - _Occhio, la strada è bagnata!_
+  - "Occhio!" (eye!) = watch out!
+  - Added 2026-12-04
 - **È la prima volta che vengo in Italia.** — It's my first time coming to Italy. 🇮🇹
   - Say it: eh la PREE-ma VOL-ta keh VEN-go een ee-TAH-lya
   - _È la prima volta che mangio gli arancini._
@@ -784,8 +862,51 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Mi piace + verb, no il and no di.
   - Added 2026-11-30
 
-## Work (8)
+## Work (18)
 
+- **A che ora finisci?** — What time do you finish? 🇮🇹 [bonus]
+  - Say it: a keh OH-ra fee-NEE-shee
+  - _A che ora finisci stasera?_
+  - sc before i = SH.
+  - Added 2026-12-04
+- **Stanotte non ho dormito.** — I didn't sleep last night. 🇮🇹 [bonus]
+  - Say it: sta-NOT-teh non OH dor-MEE-to
+  - _Stanotte non ho dormito per il lavoro._
+  - Fits your night shifts.
+  - Added 2026-12-04
+- **Sono stanco morto.** — I'm dead tired. 🇮🇹 [bonus]
+  - Say it: SOH-no STAN-ko MOR-to
+  - _Ho lavorato tutta la notte, sono stanco morto._
+  - Very common after a long shift.
+  - Added 2026-12-04
+- **Buon lavoro stasera!** — Have a good shift tonight! 🇮🇹
+  - Say it: bwon la-VOH-ro sta-SEH-ra
+  - _Buon lavoro, ci vediamo domani!_
+  - Added 2026-12-04
+- **La mancanza di sonno si accumula.** — Lack of sleep adds up. 🇮🇹
+  - Say it: la man-KAN-tsa dee SON-no see ak-KOO-moo-la
+  - _Dormo poco e la stanchezza si accumula._
+  - Added 2026-12-04
+- **Turno lungo stasera!** — Long shift tonight! 🇮🇹
+  - Say it: TOOR-no LOON-go sta-SEH-ra
+  - _Ho un turno lungo domani._
+  - Added 2026-12-04
+- **Dopo il lavoro sarò molto stanco.** — After work I'll be very tired. 🇮🇹
+  - Say it: DOH-po eel la-VOH-ro sa-ROH MOL-to STAN-ko
+  - _Dopo la palestra sono molto stanco._
+  - Added 2026-12-04
+- **Stasera lavoro fino alle tre.** — Tonight I work until three. 🇮🇹
+  - Say it: sta-SEH-ra la-VOH-ro FEE-no AL-leh TREH
+  - _Oggi studio fino alle otto._
+  - Added 2026-12-04
+- **Stasera lavoro dalle sei alle tre.** — Tonight I work from six to three. 🇮🇹
+  - Say it: sta-SEH-ra la-VOH-ro DAL-leh SEH-ee AL-leh TREH
+  - _Domani lavoro dalle nove alle cinque._
+  - Added 2026-12-04
+- **Sto andando al lavoro.** — I'm on my way to work. 🇮🇹
+  - Say it: sto an-DAN-do al la-VOH-ro
+  - _Sto andando in palestra._
+  - Added 2026-12-04
 - **Mi dispiace, stasera non puoi entrare.** — Sorry, you can't come in tonight. 🇮🇹 [bonus]
   - Say it: mee dee-SPYAH-cheh, sta-SEH-ra non pwoy en-TRA-reh
   - _Mi dispiace, siamo pieni._

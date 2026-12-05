@@ -1,6 +1,6 @@
 # Spanish Phrase Bank
 
-Backup copy. 248 phrases (158 from my own mistakes). Last updated 2026-12-01.
+Backup copy. 275 phrases (174 from my own mistakes). Last updated 2026-12-05.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Beach (18)
@@ -83,8 +83,43 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Estoy en la casa descansando un rato._
   - Added 2026-11-30
 
-## Café (22)
+## Café (31)
 
+- **¿El de chocolate o el de arequipe?** — The chocolate one or the caramel one? 🇨🇴 🇻🇪 [bonus]
+  - _Quiero el de arequipe, por favor._
+  - Arequipe = Colombian dulce de leche.
+  - Added 2026-12-04
+- **El pandebono es un pancito de queso y el buñuelo es una bolita de queso frita.** — Pandebono is a little cheese bread and buñuelo is a fried cheese ball. 🇨🇴 [bonus]
+  - _Me pido un pandebono calientico con el tinto._
+  - You didn't catch this explanation in the chat.
+  - Added 2026-12-04
+- **¿Pagas con tarjeta o en efectivo?** — Are you paying by card or cash? 🌎
+  - _Pago en efectivo, que no traje la tarjeta._
+  - Added 2026-12-04
+- **No quiero eso, pero me gustaría un croissant.** — I don't want that, but I'd like a croissant. 🌎 [my mistake]
+  - _No quiero postre, pero me gustaría otro café._
+  - I said: ~~No quisiera nada… me gustaría un croissant~~
+  - "No quisiera nada" = I wouldn't like anything, then you ordered two things.
+  - Added 2026-12-04
+- **¿Cuál te llama más?** — Which one appeals to you more? 🌎
+  - _Hay pollo o pescado, ¿cuál te llama más?_
+  - Added 2026-12-04
+- **¿Algo para acompañar?** — Anything to go with it? 🌎
+  - _Un tinto y algo para acompañar, ¿qué tienen?_
+  - Added 2026-12-04
+- **¿Lo quieres con leche normal o deslactosada?** — Do you want it with regular or lactose-free milk? 🌎
+  - _Con leche deslactosada, por favor, que la normal me cae mal._
+  - Added 2026-12-04
+- **Un capuchino mediano con leche de almendras, por favor.** — A medium cappuccino with almond milk, please. 🌎 [my mistake]
+  - _Para mí un latte mediano con leche de almendras._
+  - I said: ~~el cappuccino medio, por favore, con leche almendras~~
+  - Size is "mediano", it's "leche DE almendras", and "por favor" has no e (that's Italian).
+  - Added 2026-12-04
+- **Es como si estuviera pidiendo algo en una cafetería.** — It's like I'm ordering something in a café. 🌎 [my mistake]
+  - _Hablas como si estuvieras cansado._
+  - I said: ~~si estuviera pedir algo~~
+  - "Like / as if" = "como si" + past subjunctive, then the -ando/-iendo form: "estuviera pidiendo".
+  - Added 2026-12-04
 - **Los croissants están recién horneados.** — The croissants are freshly baked. 🌎 [my mistake]
   - _El pan está recién salido del horno._
   - I said: ~~las corazones se ven muy buenos~~
@@ -226,8 +261,30 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Stress is a-CA-bo. "Acabó" means "he finished". And it's "llegar a", not "llegar en".
   - Added 2026-11-22 — made this mistake 3 times (last 2026-11-27)
 
-## Everyday sayings (65)
+## Everyday sayings (70)
 
+- **Tranqui, te explico.** — No worries, I'll explain. 🌎 [bonus]
+  - _¿No entendiste? Tranqui, te explico otra vez._
+  - You asked Claude to repeat this ("¿Qué dijiste?").
+  - Added 2026-12-04
+- **No, todavía no.** — No, not yet. 🌎 [my mistake]
+  - _¿Ya comiste? — No, todavía no._
+  - I said: ~~No, todavía~~
+  - "Not yet" needs both words: "todavía no".
+  - Added 2026-12-04
+- **Lo dije bien, pero no me escuchaste.** — I said it right, but you didn't hear me. 🌎 [my mistake]
+  - _Te lo dije bien claro, pero no me escuchaste._
+  - I said: ~~lo dije properly~~
+  - "Properly" = "bien" or "correctamente".
+  - Added 2026-12-04
+- **Voy a echarme una buena dormida.** — I'm going to get a good long sleep. 🇨🇴 [my mistake]
+  - _El domingo me eché una buena dormida._
+  - I said: ~~voy a tener una dormir grande~~
+  - "Dormir" is a verb, so you can't say "una dormir". Use "una buena dormida" (a good sleep).
+  - Added 2026-12-04
+- **Voy a dormir como un tronco.** — I'm going to sleep like a log. 🌎
+  - _Después de ese turno dormí como un tronco._
+  - Added 2026-12-04
 - **¿Cuánto tiempo hablamos?** — How long did we talk for? 🌎 [my mistake]
   - _¿Cuánto tiempo te demoraste?_
   - I said: ~~How long did we talk for?~~
@@ -503,8 +560,12 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _¿Me escuchas? Se me cortó la llamada._
   - Added 2026-11-22
 
-## Food & cooking (16)
+## Food & cooking (17)
 
+- **¿Te atreverías a probar hormigas culonas?** — Would you dare to try big-bottomed ants? 🇨🇴
+  - _Yo no me atrevería a saltar en paracaídas._
+  - Roasted ants, a snack from Santander, Colombia. They say they taste like peanuts.
+  - Added 2026-12-04
 - **Estoy a dieta, así que voy a comer algo liviano.** — I'm on a diet, so I'll eat something light. 🌎 [bonus]
   - _Para la cena quiero algo liviano._
   - Useful while you're dieting.
@@ -726,8 +787,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Esta semana no he comido mucho azúcar._
   - Added 2026-11-22
 
-## Meeting someone new (11)
+## Meeting someone new (12)
 
+- **¿Cuánto tiempo llevas trabajando aquí?** — How long have you been working here? 🌎 [my mistake]
+  - _¿Cuánto tiempo llevas viviendo en Medellín?_
+  - I said: ~~¿hace cuando trabajas aquí?~~
+  - Use "¿Cuánto tiempo llevas + -ando/-iendo?" or "¿Hace cuánto…?" (with cuánto, not cuando).
+  - Added 2026-12-04
 - **¡No me digas! Entonces de pronto te veo un día de estos.** — No way! Then maybe I'll see you one of these days. 🇨🇴
   - _De pronto llueve más tarde._
   - De pronto = maybe, in Colombia.
@@ -887,8 +953,12 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - "Ser una nota" = to be great / awesome.
   - Added 2026-11-22
 
-## Shopping (3)
+## Shopping (4)
 
+- **Acerca la tarjeta al datáfono.** — Tap your card on the card machine. 🇨🇴
+  - _El datáfono no sirve, ¿tienes efectivo?_
+  - "Datáfono" is the Colombian word for the card machine.
+  - Added 2026-12-04
 - **Necesito comprar papas para la cena.** — I need to buy potatoes for dinner. 🌎 [instead of Spain/Mexico slang]
   - _¿Me regala un kilo de papas, por favor?_
   - I said: ~~patatas~~
@@ -937,8 +1007,15 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - "Lock in" = "enfocarme full" (casual, Colombian).
   - Added 2026-11-27
 
-## Travel (17)
+## Travel (19)
 
+- **Si te da sueño, para un ratico y descansa.** — If you get sleepy, stop for a bit and rest. 🇨🇴
+  - _Si te da hambre, para un ratico y come algo._
+  - Added 2026-12-04
+- **Ya casi llego, me faltan unos veinte minutos.** — I'm nearly there, I've got about twenty minutes to go. 🌎
+  - _Espérame, ya casi llego, me faltan cinco minutos._
+  - "Me faltan…" = I still have … to go.
+  - Added 2026-12-04
 - **Busca una bomba para parar.** — Look for a petrol station to stop at. 🇨🇴 🇻🇪
   - _Paremos en la próxima bomba a echar gasolina._
   - Bomba = petrol station in Colombia and Venezuela.
@@ -1020,8 +1097,42 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Right after = justo después de. "Nochevieja" is Spain; in South America say "fin de año".
   - Added 2026-11-24
 
-## Work (18)
+## Work (26)
 
+- **Me voy a tomar un tinto para aguantar el turno.** — I'm going to have a coffee to get through the shift. 🇨🇴 [bonus]
+  - _Necesito un tinto para aguantar la mañana._
+  - Common for night shifts.
+  - Added 2026-12-04
+- **Anoche me tocó trasnochar por el trabajo.** — Last night I had to stay up all night for work. 🌎 [bonus]
+  - _No me gusta trasnochar, pero me toca._
+  - "Trasnochar" = stay up late / pull an all-nighter. Perfect for night shifts.
+  - Added 2026-12-04
+- **Todo está tranquilo por aquí.** — Everything's quiet around here. 🌎 [bonus]
+  - _¿Cómo va el turno? — Todo está tranquilo por aquí._
+  - Useful for security work. Claude offered it.
+  - Added 2026-12-04
+- **El cansancio igual afecta los reflejos.** — Tiredness still affects your reflexes. 🌎
+  - _Por más duro que seas, el cansancio igual se nota._
+  - Added 2026-12-04
+- **Yo aguanto, eso no me afecta.** — I can handle it, it doesn't affect me. 🌎 [my mistake]
+  - _Trabajo de noche, pero yo aguanto._
+  - I said: ~~estoy duro, I can handle it, doesn't affect me~~
+  - "I can handle it" = "yo aguanto". "Eso no me afecta" = it doesn't affect me.
+  - Added 2026-12-04
+- **Últimamente no duermo muchas horas.** — Lately I don't sleep many hours. 🌎 [my mistake]
+  - _Últimamente no duermo bien por el trabajo._
+  - I said: ~~no he estado muchas horas~~
+  - Keep it simple: "no duermo muchas horas". "No he estado" means "I haven't been".
+  - Added 2026-12-04
+- **Mañana voy a estar muy cansado.** — Tomorrow I'm going to be really tired. 🌎 [my mistake]
+  - _Si salgo hoy, mañana voy a estar muy cansado._
+  - I said: ~~I will be very tired (in English)~~
+  - You said this right at the start of the chat, then switched to English later. "Voy a estar" = I'm going to be.
+  - Added 2026-12-04
+- **Estoy en turno hasta las tres.** — I'm on shift until three. 🌎
+  - _No puedo hablar ahora, estoy en turno._
+  - "En turno" = on shift. Careful it doesn't come out as "enfermo" (sick).
+  - Added 2026-12-04
 - **Ay, qué lástima. ¡Que te vaya bien en el turno!** — Oh, what a shame. Have a good shift! 🌎
   - _¡Que te vaya bien en el viaje!_
   - Added 2026-11-28
