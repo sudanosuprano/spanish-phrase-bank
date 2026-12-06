@@ -1,6 +1,6 @@
 # Spanish Phrase Bank
 
-Backup copy. 275 phrases (174 from my own mistakes). Last updated 2026-12-05.
+Backup copy. 285 phrases (179 from my own mistakes). Last updated 2026-12-06.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Beach (18)
@@ -261,8 +261,32 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Stress is a-CA-bo. "Acabó" means "he finished". And it's "llegar a", not "llegar en".
   - Added 2026-11-22 — made this mistake 3 times (last 2026-11-27)
 
-## Everyday sayings (70)
+## Everyday sayings (76)
 
+- **Me falta el contexto, cuéntame un poco más.** — I'm missing the context, tell me a bit more. 🌎 [bonus]
+  - _No entiendo bien la historia. Me falta el contexto, cuéntame un poco más._
+  - Claude said this. Handy when you join a conversation late.
+  - Added 2026-12-05
+- **¿Quién más se siente así?** — Who else feels this way? 🌎 [bonus]
+  - _Estoy cansadísimo de este frío. ¿Quién más se siente así?_
+  - Claude asked you this back.
+  - Added 2026-12-05
+- **No soy el único que piensa eso.** — I'm not the only one who thinks that. 🌎 [bonus]
+  - _No soy el único que piensa eso, todos en el trabajo dicen lo mismo._
+  - Same pattern as your sentence, but about yourself.
+  - Added 2026-12-05
+- **No es el único que se siente así.** — He's not the only one who feels this way. 🌎
+  - _Tranquila, no eres la única que se siente así._
+  - Your sentence was correct. For a woman: 'No es la única que…'. 'Comienza a sentirse' also works; 'empieza a sentirse' is more common in speech.
+  - Added 2026-12-05
+- **Que esté muy bien.** — Take care / all the best (polite goodbye). 🇨🇴
+  - _Listo, gracias por la ayuda. ¡Que esté muy bien!_
+  - Very common goodbye in Colombia, usted form.
+  - Added 2026-12-05
+- **Hasta luego, que le vaya bien.** — See you later, all the best (polite, to a stranger). 🌎
+  - _Gracias por todo, señor. Hasta luego, que le vaya bien._
+  - Polite usted form. Safe with shop staff, drivers, anyone you don't know. Don't use 'nos vemos' with a stranger: it suggests you'll actually see them again.
+  - Added 2026-12-05
 - **Tranqui, te explico.** — No worries, I'll explain. 🌎 [bonus]
   - _¿No entendiste? Tranqui, te explico otra vez._
   - You asked Claude to repeat this ("¿Qué dijiste?").
@@ -637,8 +661,16 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - I said: ~~voy a tomar para la cenar para toda de la familia~~
   - Added 2026-11-22 — made this mistake 2 times (last 2026-12-01)
 
-## Going out / friends (26)
+## Going out / friends (28)
 
+- **Bueno, te dejo. ¡Hablamos!** — Okay, I'll let you go. Talk soon! 🌎 [bonus]
+  - _Bueno, te dejo que tengo que entrenar. ¡Hablamos!_
+  - Common way to wrap up a chat or call with a friend.
+  - Added 2026-12-05
+- **Bueno, me voy. ¡Que tengas buena noche!** — Right, I'm off. Have a good night! (to a friend) 🌎
+  - _Ya es tarde, parce. ¡Que tengas buena noche!_
+  - tú form, for friends.
+  - Added 2026-12-05
 - **¿Te puedo pedir tu Instagram?** — Can I get your Instagram? 🌎 [bonus]
   - _Me pidió el Instagram después del café._
   - Common, low-pressure way to keep in touch.
@@ -787,8 +819,12 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Esta semana no he comido mucho azúcar._
   - Added 2026-11-22
 
-## Meeting someone new (12)
+## Meeting someone new (13)
 
+- **Bueno, fue un gusto. ¡Que le vaya muy bien!** — Well, it was a pleasure. All the best! (polite) 🌎 [bonus]
+  - _Bueno, fue un gusto conocerlo. ¡Que le vaya muy bien!_
+  - Natural way to end a chat with someone you just met.
+  - Added 2026-12-05
 - **¿Cuánto tiempo llevas trabajando aquí?** — How long have you been working here? 🌎 [my mistake]
   - _¿Cuánto tiempo llevas viviendo en Medellín?_
   - I said: ~~¿hace cuando trabajas aquí?~~
@@ -935,8 +971,12 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - "Razón" is feminine: "la única razón". Tax benefits = "beneficios fiscales".
   - Added 2026-11-27
 
-## Restaurant (4)
+## Restaurant (5)
 
+- **Que tenga buena noche.** — Have a good night (polite, to one stranger). 🌎
+  - _Gracias por la cena, estuvo deliciosa. Que tenga buena noche._
+  - usted form. To a friend: 'Que tengas buena noche'.
+  - Added 2026-12-05
 - **¿Qué vas a almorzar?** — What are you having for lunch? 🌎
   - _Hoy voy a almorzar en ese restaurante nuevo._
   - Almorzar = to have lunch.

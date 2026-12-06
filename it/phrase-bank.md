@@ -1,10 +1,30 @@
 # Italian Phrase Bank
 
-Backup copy. 193 phrases (57 from my own mistakes). Last updated 2026-12-05.
+Backup copy. 198 phrases (60 from my own mistakes). Last updated 2026-12-06.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
-## Basics (32)
+## Basics (36)
 
+- **Buona giornata!** — Have a good day! 🇮🇹 [bonus]
+  - Say it: BWO-na jor-NAH-ta
+  - _Grazie mille, buona giornata!_
+  - Daytime version of 'Buona serata'.
+  - Added 2026-12-05
+- **Ci vediamo domani!** — See you tomorrow! 🇮🇹 [bonus]
+  - Say it: chee veh-DYAH-mo do-MAH-nee
+  - _Ciao Marco, ci vediamo domani!_
+  - For friends you will really see again.
+  - Added 2026-12-05
+- **Buonanotte!** — Good night! (when someone is going to bed) 🇮🇹
+  - Say it: bwo-na-NOT-te
+  - _Vado a dormire, buonanotte!_
+  - Mostly for bedtime, not for leaving a bar or restaurant.
+  - Added 2026-12-05
+- **Buona serata!** — Have a good evening! (when leaving someone) 🇮🇹
+  - Say it: BWO-na seh-RAH-ta
+  - _Grazie di tutto, buona serata!_
+  - Use it when you say goodbye in the evening.
+  - Added 2026-12-05
 - **Come si dice in italiano?** — How do you say it in Italian? 🇮🇹
   - Say it: KOH-meh see DEE-cheh een ee-ta-LYAH-no
   - _Come si dice "tired" in italiano?_
@@ -656,8 +676,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - "chi" is a hard K sound: KYAH-mee, never "chee".
   - Added 2026-11-28
 
-## Restaurant (21)
+## Restaurant (22)
 
+- **Arrivederci, buona serata!** — Goodbye, have a good evening! (polite) 🇮🇹 [bonus]
+  - Say it: ar-ree-veh-DER-chee, BWO-na seh-RAH-ta
+  - _Grazie per la cena. Arrivederci, buona serata!_
+  - Polite goodbye to a stranger, e.g. leaving a restaurant.
+  - Added 2026-12-05
 - **Ecco a lei, buona serata!** — Here you go, have a good evening! 🇮🇹 [my mistake]
   - Say it: EK-ko a lay, BWO-na seh-RA-ta
   - _Ecco il tuo caffè._
