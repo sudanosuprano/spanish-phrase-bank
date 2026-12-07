@@ -131,6 +131,7 @@ main { padding-block: 16px 48px; }
 .flash .speak.inline { font-size: 1.2rem; }
 .mic-wrap { display: grid; gap: 4px; justify-items: center; }
 .mic { border: 1px solid var(--accent); background: transparent; color: var(--accent); border-radius: 999px; padding: 6px 14px; font-weight: 600; font-size: 0.85rem; }
+.warn-note { color: var(--mango) !important; }
 .big-mic { padding: 10px 20px; font-size: 1rem; }
 .mic.listening { background: var(--accent); color: var(--surface); }
 .mic-out { margin: 0; font-size: 0.85rem; min-height: 0; text-align: center; }
@@ -715,6 +716,8 @@ main { padding-block: 16px 48px; }
     return null;
   }
   // Listen for the spoken answer; once heard, reveal the answer automatically.
+  var IS_IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var IS_STANDALONE = navigator.standalone === true || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
   function autoListenOn() { try { return localStorage.getItem("phrasebank.autolisten") !== "0"; } catch (e) { return true; } }
   function stopListen() { if (srs.rec) { var r = srs.rec; srs.rec = null; try { r.abort(); } catch (e) {} } }
   function studyListen(p, ui) {
@@ -724,36 +727,60 @@ main { padding-block: 16px 48px; }
     var rec = new SR();
     srs.rec = rec; srs.listenedFor = p.id;
     rec.lang = L.speech[0];
-    rec.interimResults = false;
+    rec.interimResults = true;
+    rec.continuous = false;
     rec.maxAlternatives = 5;
-    ui.btn.classList.add("listening"); ui.btn.textContent = "\u{1F3A4} Listening… say it now";
+    ui.btn.classList.add("listening"); ui.btn.textContent = "\u{1F3A4} Starting mic…";
     ui.out.className = "mic-out"; ui.out.textContent = "";
-    var got = false;
+    var got = false, lastInterim = "", done = false;
+    function finish(cands) {
+      if (done || srs.rec !== rec || srs.cur !== p) return;
+      done = true; got = true;
+      var best = { s: 0, t: "" };
+      cands.forEach(function (t) { var sc = similarity(p.es, t); if (sc > best.s || !best.t) best = { s: sc, t: t }; });
+      srs.heard = best; srs.rec = null; srs.showing = true;
+      try { rec.abort(); } catch (e) {}
+      renderStudy();
+    }
+    rec.onaudiostart = function () { if (srs.rec === rec) { ui.btn.textContent = "\u{1F3A4} Listening… say it now"; ui.out.className = "mic-out"; ui.out.textContent = "Mic is on."; } };
+    rec.onspeechstart = function () { if (srs.rec === rec) { ui.out.className = "mic-out"; ui.out.textContent = "Hearing you…"; } };
     rec.onresult = function (ev) {
       if (srs.rec !== rec || srs.cur !== p) return;
-      got = true;
-      var best = { s: 0, t: "" }, alts = ev.results[0];
-      for (var i = 0; i < alts.length; i++) {
-        var sc = similarity(p.es, alts[i].transcript);
-        if (sc > best.s) best = { s: sc, t: alts[i].transcript };
+      for (var i = ev.resultIndex; i < ev.results.length; i++) {
+        var r = ev.results[i];
+        if (r.isFinal) {
+          var cands = []; for (var j = 0; j < r.length; j++) cands.push(r[j].transcript);
+          finish(cands); return;
+        }
+        lastInterim = r[0].transcript;
       }
-      srs.heard = best; srs.rec = null; srs.showing = true;
-      renderStudy();
+      if (lastInterim) { ui.out.className = "mic-out"; ui.out.textContent = "Hearing: “" + lastInterim + "”"; }
     };
+    rec.onnomatch = function () { if (lastInterim) finish([lastInterim]); };
     rec.onerror = function (ev) {
-      if (srs.rec !== rec) return;
+      if (srs.rec !== rec || done) return;
       got = true;
       ui.out.className = "mic-out miss";
-      ui.out.textContent = ev.error === "not-allowed" || ev.error === "service-not-allowed"
-        ? "Tap \u{1F3A4} Say it to start listening (allow the microphone if your phone asks), or press Show answer / Space."
-        : ev.error === "no-speech" ? "Didn't hear anything. Tap \u{1F3A4} and try again, or press Show answer / Space." : "Couldn't listen (" + ev.error + "). Tap \u{1F3A4} to try again.";
+      var e = ev.error;
+      ui.out.textContent =
+        e === "not-allowed" ? "The mic didn't start. Tap \u{1F3A4} Say it (your phone may need you to tap first), and allow the microphone if asked. Or press Show answer / Space." :
+        e === "service-not-allowed" ? "This browser won't do speech recognition here. On iPhone: use Safari (not the home-screen app) and turn on Settings → General → Keyboard → Enable Dictation. On Android: use Chrome." :
+        e === "audio-capture" ? "No microphone found. Check that your phone/computer mic is on and not used by another app." :
+        e === "network" ? "Speech recognition needs internet. Check your connection and tap \u{1F3A4} again." :
+        e === "no-speech" ? "Didn't hear anything. Tap \u{1F3A4} and speak straight away, a bit louder." :
+        e === "language-not-supported" ? "Your device can't recognise " + L.name + " yet. Add " + L.name + " under your phone's Dictation / Keyboard languages." :
+        "Couldn't listen (error: " + e + "). Tap \u{1F3A4} to try again, or press Show answer / Space.";
     };
     rec.onend = function () {
+      if (lastInterim && !done && srs.rec === rec) { finish([lastInterim]); return; }
       if (srs.rec === rec) srs.rec = null;
       ui.btn.classList.remove("listening"); ui.btn.textContent = "\u{1F3A4} Say it";
-      if (!got && srs.cur === p && !srs.showing) { ui.out.className = "mic-out miss"; ui.out.textContent = "Didn't catch that. Tap \u{1F3A4} to try again, or press Show answer / Space."; }
+      if (!got && !done && srs.cur === p && !srs.showing) { ui.out.className = "mic-out miss"; ui.out.textContent = "Didn't catch that. Tap \u{1F3A4} and speak straight away, or press Show answer / Space."; }
     };
-    try { rec.start(); } catch (x) { ui.btn.classList.remove("listening"); ui.btn.textContent = "\u{1F3A4} Say it"; }
+    try { rec.start(); } catch (x) {
+      ui.btn.classList.remove("listening"); ui.btn.textContent = "\u{1F3A4} Say it";
+      ui.out.className = "mic-out miss"; ui.out.textContent = "The mic couldn't start (" + (x && x.message || x) + "). Tap \u{1F3A4} to try again.";
+    }
   }
   function grade(g) {
     if (!srs.cur || !srs.showing) return;
@@ -808,14 +835,15 @@ main { padding-block: 16px 48px; }
       var listenUi = null;
       if (SR) {
         listenUi = { btn: h("button", { class: "mic big-mic", type: "button" }, ["\u{1F3A4} Say it"]), out: h("p", { class: "mic-out", "aria-live": "polite" }) };
-        listenUi.btn.addEventListener("click", function () { studyListen(p, listenUi); });
+        listenUi.btn.addEventListener("click", function () { srs.unlocked = true; studyListen(p, listenUi); });
+        if (IS_IOS && IS_STANDALONE) f.appendChild(h("p", { class: "note warn-note", text: "On iPhone the mic check often doesn’t work in the home-screen app. If it never hears you, open the site in Safari instead." }));
         f.appendChild(h("div", { class: "mic-wrap" }, [listenUi.btn, listenUi.out]));
       }
       f.appendChild(h("p", { class: "hint", text: SR
         ? (tFirst ? "Read it out loud. " : "Say it in " + L.name + ". ") + "It shows the answer as soon as it hears you, or press Show answer / Space."
         : "Say the answer out loud, then show it." }));
       b.appendChild(h("button", { class: "btn primary", id: "srs-show", type: "button", onclick: function () { stopListen(); srs.showing = true; renderStudy(); }, text: "Show answer" }));
-      if (listenUi && autoListenOn() && srs.listenedFor !== p.id) setTimeout(function () { if (srs.cur === p && !srs.showing && state.tab === "cards" && cards.mode === "study") studyListen(p, listenUi); }, 250);
+      if (listenUi && autoListenOn() && (!IS_IOS || srs.unlocked) && srs.listenedFor !== p.id) setTimeout(function () { if (srs.cur === p && !srs.showing && state.tab === "cards" && cards.mode === "study") studyListen(p, listenUi); }, 250);
     } else {
       if (srs.heard) {
         var pct = Math.round(srs.heard.s * 100);
