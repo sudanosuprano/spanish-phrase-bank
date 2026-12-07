@@ -1,10 +1,34 @@
 # Italian Phrase Bank
 
-Backup copy. 198 phrases (60 from my own mistakes). Last updated 2026-12-06.
+Backup copy. 210 phrases (67 from my own mistakes). Last updated 2026-12-07.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
-## Basics (36)
+## Basics (41)
 
+- **Buonasera a tutti!** — Good evening, everyone! 🇮🇹 [bonus]
+  - Say it: bwo-na-SEH-ra a TOOT-tee
+  - _Buonasera a tutti, benvenuti!_
+  - Same greeting for the evening (from about 4–5 pm).
+  - Added 2026-12-07
+- **Ciao a tutti!** — Hi, everyone! 🇮🇹 [bonus]
+  - Say it: CHOW a TOOT-tee
+  - _Ciao a tutti, scusate il ritardo!_
+  - Casual version of Buongiorno a tutti; also works as 'bye, everyone'.
+  - Added 2026-12-07
+- **Bongiornu a tutti!** — Good morning, everyone! (Sicilian) 🇮🇹
+  - Say it: bon-JOR-noo a TOOT-tee
+  - _Bongiornu a tutti, comu siti?_
+  - Sicilian dialect, not standard Italian. Nice one to use with family from Sicily.
+  - Added 2026-12-07
+- **Buongiorno amici!** — Good morning, friends! 🇮🇹
+  - Say it: bwon-JOR-no a-MEE-chee
+  - _Buongiorno amici, come state?_
+  - Added 2026-12-07
+- **Buongiorno a tutti!** — Good morning, everyone! 🇮🇹
+  - Say it: bwon-JOR-no a TOOT-tee
+  - _Buongiorno a tutti, oggi parliamo del mercato._
+  - The most common way to greet a group.
+  - Added 2026-12-07
 - **Buona giornata!** — Have a good day! 🇮🇹 [bonus]
   - Say it: BWO-na jor-NAH-ta
   - _Grazie mille, buona giornata!_
@@ -390,8 +414,34 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Mi piace mangiare sano._
   - Added 2026-12-01
 
-## Going out / friends (17)
+## Going out / friends (22)
 
+- **Ciao ragazzi, a domani!** — Bye guys, see you tomorrow! 🇮🇹 [bonus]
+  - Say it: CHOW ra-GAHT-tsee, a do-MAH-nee
+  - _Ciao ragazzi, a domani in palestra!_
+  - Useful way to say bye to a group.
+  - Added 2026-12-07
+- **Ciao ragazzi, come state?** — Hi guys, how are you all? 🇮🇹 [bonus]
+  - Say it: CHOW ra-GAHT-tsee, KO-meh STAH-teh
+  - _Ciao ragazzi, come state? Tutto bene?_
+  - 'Come state?' is 'how are you?' for more than one person.
+  - Added 2026-12-07
+- **Bongiornu cumpari!** — Morning, mate! (Sicilian) 🇮🇹
+  - Say it: bon-JOR-noo koom-PAH-ree
+  - _Bongiornu cumpari, chi si dici?_
+  - Sicilian dialect. Cumpari = godfather, also used like 'mate' or 'buddy'.
+  - Added 2026-12-07
+- **Buongiorno compari!** — Morning, mates! 🇮🇹 [my mistake]
+  - Say it: bwon-JOR-no KOM-pa-ree
+  - _Buongiorno compari, tutto a posto?_
+  - I said: ~~Buongiorni comparis~~
+  - Buongiorno never goes plural, and Italian plurals change the last vowel (compare → compari), they never add -s. Southern Italian feel.
+  - Added 2026-12-07
+- **Buongiorno ragazzi!** — Morning, guys! 🇮🇹
+  - Say it: bwon-JOR-no ra-GAHT-tsee
+  - _Buongiorno ragazzi, andiamo in palestra?_
+  - The most common casual way to greet a group of friends.
+  - Added 2026-12-07
 - **Niente di speciale, e tu?** — Nothing special, and you? 🇮🇹 [bonus]
   - Say it: NYEN-teh dee speh-CHA-leh, eh TOO
   - _Che fai adesso? — Niente di speciale, e tu?_
@@ -572,8 +622,14 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Mi piace molto il calcio._
   - Added 2026-11-30
 
-## Meeting someone new (22)
+## Meeting someone new (23)
 
+- **Ho due amici italiani.** — I have two Italian friends. 🇮🇹 [my mistake]
+  - Say it: oh DOO-eh a-MEE-chee ee-ta-LYAH-nee
+  - _Un amico è di Roma, l'altro è di Palermo._
+  - I said: ~~amicis~~
+  - One friend = amico, two friends = amici. No -s plural in Italian.
+  - Added 2026-12-07
 - **Sto studiando l'italiano.** — I'm studying Italian. 🇮🇹
   - Say it: sto stoo-DYAN-do lee-ta-LYAH-no
   - _Sto studiando lo spagnolo e l'italiano._
@@ -788,8 +844,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Quanto costa questa maglietta?_
   - Added 2026-12-01
 
-## Trading (1)
+## Trading (2)
 
+- **Buongiorno a tutti, benvenuti sul mio canale!** — Good morning everyone, welcome to my channel! 🇮🇹 [bonus]
+  - Say it: bwon-JOR-no a TOOT-tee, ben-veh-NOO-tee sool MEE-o ka-NAH-leh
+  - _Benvenuti! Oggi parliamo di trading._
+  - A greeting for a video intro.
+  - Added 2026-12-07
 - **Faccio trading sui mercati americani e mi piace molto.** — I trade the American markets and I really like it. 🇮🇹 [my mistake]
   - Say it: FAH-cho TRAY-ding SOO-ee mer-KA-tee a-meh-ree-KA-nee eh mee PYAH-cheh MOL-to
   - _Faccio trading la sera._
