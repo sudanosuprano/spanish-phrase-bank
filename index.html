@@ -192,6 +192,24 @@ main { padding-block: 16px 48px; }
 .ans-bar .hint { margin: 0; color: var(--muted); font-size: 0.85rem; }
 .answers { margin-top: 4px; background: var(--accent-soft); border-radius: 10px; padding: 4px 14px; }
 
+/* Study (spaced repetition) */
+.study { display: grid; gap: 12px; }
+.srs-counts { display: flex; align-items: baseline; justify-content: center; gap: 6px; font-weight: 700; font-size: 1.05rem; font-variant-numeric: tabular-nums; flex-wrap: wrap; }
+.srs-counts .c-new { color: #2F6FD6; }
+.srs-counts .c-learn { color: var(--fix); }
+.srs-counts .c-rev { color: var(--accent); }
+.srs-counts .c-key { width: 100%; text-align: center; font-size: 0.72rem; font-weight: 500; color: var(--muted); letter-spacing: 0.04em; }
+.study-card .sep { width: 60%; border: 0; border-top: 1px solid var(--line); margin: 6px 0; }
+.study-card .a.big { font-family: var(--display); font-weight: 600; font-size: clamp(1.3rem, 4.5vw, 1.8rem); }
+.study-card .note { max-width: 46ch; }
+.grade { flex: 1 1 0; min-width: 72px; max-width: 150px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); padding: 8px 6px; display: grid; gap: 2px; justify-items: center; font-weight: 700; }
+.grade .g-ivl { font-size: 0.75rem; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+.grade.again { border-color: var(--fix); color: var(--fix); }
+.grade.hard { border-color: var(--mango); color: var(--mango); }
+.grade.good { border-color: var(--accent); color: var(--accent); }
+.grade.easy { border-color: #2F6FD6; color: #2F6FD6; }
+.prac-opts select { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 3px 6px; }
+
 /* Flip cards */
 .fc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 12px; }
 .fc { perspective: 900px; cursor: pointer; min-height: 170px; border-radius: 14px; }
@@ -300,16 +318,28 @@ main { padding-block: 16px 48px; }
 
   <section id="view-cards" hidden>
     <div class="prac-opts">
+      <div class="seg" role="group" aria-label="Card mode">
+        <button id="fc-mode-study" aria-pressed="true">Study (one at a time)</button>
+        <button id="fc-mode-all" aria-pressed="false">All cards</button>
+      </div>
       <div class="seg" role="group" aria-label="Which side faces up">
         <button id="fc-en" aria-pressed="true">English first</button>
         <button id="fc-t" aria-pressed="false">Spanish first</button>
       </div>
-      <button class="btn small" id="fc-shuffle" type="button">Shuffle</button>
-      <button class="btn small" id="fc-reset" type="button">Flip all back</button>
+      <label class="grid-only"><button class="btn small" id="fc-shuffle" type="button">Shuffle</button></label>
+      <label class="grid-only"><button class="btn small" id="fc-reset" type="button">Flip all back</button></label>
+      <label class="study-only">New cards a day
+        <select id="srs-new">
+          <option value="10">10</option><option value="20">20</option><option value="30">30</option><option value="50">50</option><option value="9999">All</option>
+        </select>
+      </label>
     </div>
-    <p class="status" id="fc-status"></p>
-    <div class="fc-grid" id="cards"></div>
-    <button class="more" id="fc-more" hidden>Show more</button>
+    <div id="study" class="study"></div>
+    <div id="grid-wrap">
+      <p class="status" id="fc-status"></p>
+      <div class="fc-grid" id="cards"></div>
+      <button class="more" id="fc-more" hidden>Show more</button>
+    </div>
   </section>
 
   <section id="view-dialogues" hidden>
@@ -607,11 +637,169 @@ main { padding-block: 16px 48px; }
       h("p", { class: "ex", lang: L.code, text: p.example })
     ];
   }
+  // ---------- study mode: Anki-style spaced repetition (saved per language, in this browser) ----------
+  var MIN = 60000, DAY = 86400000;
+  try { cards.mode = localStorage.getItem("phrasebank.cardmode") || "study"; } catch (e) { cards.mode = "study"; }
+  var srs = { data: {}, cur: null, showing: false, timer: null };
+  function srsKey() { return "phrasebank.srs." + L.code; }
+  function todayStr() { var d = new Date(); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
+  function loadSrs() {
+    srs.data = {}; srs.cur = null; srs.showing = false;
+    try { var raw = localStorage.getItem(srsKey()); if (raw) srs.data = JSON.parse(raw) || {}; } catch (e) {}
+    if (!srs.data.cards) srs.data = { cards: {}, newDay: "", newDone: 0 };
+  }
+  function saveSrs() { try { localStorage.setItem(srsKey(), JSON.stringify(srs.data)); } catch (e) {} }
+  function newLimit() { var v = 20; try { v = +(localStorage.getItem("phrasebank.newperday") || 20); } catch (e) {} return v || 20; }
+  function newLeftToday() {
+    if (srs.data.newDay !== todayStr()) { srs.data.newDay = todayStr(); srs.data.newDone = 0; }
+    return Math.max(0, newLimit() - srs.data.newDone);
+  }
+  // Card state: { s: "learn" | "review", step, ivl (days), ease, due (ms), reps, lapses }
+  // Learning steps: 1 min -> 10 min -> graduate to 1 day. Relearning after a lapse: 10 min.
+  function schedule(c, grade, now) {
+    var n = c ? JSON.parse(JSON.stringify(c)) : { s: "learn", step: 0, ivl: 0, ease: 2.5, reps: 0, lapses: 0 };
+    n.reps = (n.reps || 0) + 1;
+    if (n.s === "learn") {
+      if (grade === 1) { n.step = 0; n.due = now + MIN; }
+      else if (grade === 2) { n.due = now + 7 * MIN; }
+      else if (grade === 3) {
+        if (n.step === 0 && !n.relearn) { n.step = 1; n.due = now + 10 * MIN; }
+        else { n.s = "review"; n.ivl = n.relearn ? Math.max(1, n.ivl) : 1; n.relearn = false; n.due = now + n.ivl * DAY; }
+      } else { n.s = "review"; n.ivl = n.relearn ? Math.max(2, n.ivl * 1.5) : 4; n.relearn = false; n.due = now + n.ivl * DAY; }
+    } else {
+      if (grade === 1) { n.lapses = (n.lapses || 0) + 1; n.ease = Math.max(1.3, n.ease - 0.2); n.ivl = Math.max(1, Math.round(n.ivl * 0.5)); n.s = "learn"; n.relearn = true; n.step = 0; n.due = now + 10 * MIN; }
+      else if (grade === 2) { n.ease = Math.max(1.3, n.ease - 0.15); n.ivl = Math.max(n.ivl + 1, Math.round(n.ivl * 1.2)); n.due = now + n.ivl * DAY; }
+      else if (grade === 3) { n.ivl = Math.max(n.ivl + 1, Math.round(n.ivl * n.ease)); n.due = now + n.ivl * DAY; }
+      else { n.ease = n.ease + 0.15; n.ivl = Math.max(n.ivl + 2, Math.round(n.ivl * n.ease * 1.3)); n.due = now + n.ivl * DAY; }
+    }
+    return n;
+  }
+  function fmtIvl(ms) {
+    var m = Math.round(ms / MIN);
+    if (m < 1) return "<1m";
+    if (m < 60) return m + "m";
+    var hrs = Math.round(m / 60); if (hrs < 24) return hrs + "h";
+    var d = Math.round(ms / DAY); if (d < 31) return d + "d";
+    var mo = Math.round(d / 30); return mo < 12 ? mo + "mo" : (Math.round(d / 36.5) / 10) + "y";
+  }
+  function deck() { return phrases.filter(function (p) { return matches(p); }); }
+  function counts(now) {
+    var c = { n: 0, l: 0, r: 0, laterLearn: null };
+    deck().forEach(function (p) {
+      var s = srs.data.cards[p.id];
+      if (!s) c.n++;
+      else if (s.s === "learn") { if (s.due <= now) c.l++; else if (c.laterLearn === null || s.due < c.laterLearn) c.laterLearn = s.due; }
+      else if (s.due <= now) c.r++;
+    });
+    c.nShow = Math.min(c.n, newLeftToday());
+    return c;
+  }
+  function pickNext(now) {
+    var learn = [], rev = [], fresh = [];
+    deck().forEach(function (p) {
+      var s = srs.data.cards[p.id];
+      if (!s) fresh.push(p);
+      else if (s.due <= now) (s.s === "learn" ? learn : rev).push(p);
+    });
+    learn.sort(function (a, b) { return srs.data.cards[a.id].due - srs.data.cards[b.id].due; });
+    rev.sort(function (a, b) { return srs.data.cards[a.id].due - srs.data.cards[b.id].due; });
+    if (learn.length) return learn[0];
+    // Mix new cards in with reviews so a session isn't all new at the end.
+    if (fresh.length && newLeftToday() > 0 && (!rev.length || Math.random() < 0.34)) {
+      fresh.sort(function (a, b) { return a.added === b.added ? (a.id < b.id ? -1 : 1) : (a.added < b.added ? -1 : 1); });
+      return fresh[0];
+    }
+    if (rev.length) return rev[0];
+    return null;
+  }
+  function grade(g) {
+    if (!srs.cur || !srs.showing) return;
+    var now = Date.now(), p = srs.cur, was = srs.data.cards[p.id];
+    if (!was) { newLeftToday(); srs.data.newDone++; }
+    srs.data.cards[p.id] = schedule(was, g, now);
+    saveSrs();
+    srs.cur = null; srs.showing = false;
+    renderStudy();
+  }
+  function renderStudy() {
+    var box = $("study"); box.textContent = "";
+    if (srs.timer) { clearTimeout(srs.timer); srs.timer = null; }
+    var now = Date.now();
+    if (!srs.cur) srs.cur = pickNext(now);
+    var c = counts(now);
+    box.appendChild(h("div", { class: "srs-counts", "aria-label": "Cards left today" }, [
+      h("span", { class: "c-new", title: "New", text: String(c.nShow) }), " + ",
+      h("span", { class: "c-learn", title: "Learning", text: String(c.l) }), " + ",
+      h("span", { class: "c-rev", title: "To review", text: String(c.r) }),
+      h("span", { class: "c-key", text: "new · learning · review" })
+    ]));
+    var p = srs.cur;
+    if (!p) {
+      var msg = h("div", { class: "flash" });
+      if (c.laterLearn !== null) {
+        msg.appendChild(h("p", { class: "q", text: "Nice. Next card in " + fmtIvl(c.laterLearn - now) }));
+        msg.appendChild(h("p", { class: "hint", text: "Cards you're still learning come back after a few minutes. Keep this open or come back soon." }));
+        srs.timer = setTimeout(function () { if (state.tab === "cards" && cards.mode === "study") renderStudy(); }, Math.min(Math.max(c.laterLearn - now + 500, 1000), 30000));
+      } else {
+        msg.appendChild(h("p", { class: "q", text: L.done + " All done for now." }));
+        msg.appendChild(h("p", { class: "hint", text: c.n > 0
+          ? "You've hit today's new-card limit (" + newLimit() + "). Come back tomorrow, or raise “New cards a day” above."
+          : "Every card in this deck is scheduled for later. Come back tomorrow for your reviews." }));
+      }
+      box.appendChild(msg);
+      return;
+    }
+    var s = srs.data.cards[p.id];
+    var tFirst = cards.front === "t";
+    var f = h("div", { class: "flash study-card" });
+    f.appendChild(h("span", { class: "dir", text: (s ? (s.s === "learn" ? "Learning" : "Review") : "New") + " · " + flags(p) + " " + p.category }));
+    if (tFirst) {
+      f.appendChild(h("p", { class: "q", lang: L.code }, [p.es + " ", speakBtn(p.es, "inline")]));
+      if (p.say) f.appendChild(h("p", { class: "say", text: "\u{1F5E3} " + p.say }));
+    } else {
+      f.appendChild(h("p", { class: "q", text: p.en }));
+      if (!srs.showing) f.appendChild(micCheck(p.es));
+    }
+    var b = h("div", { class: "btns" });
+    if (!srs.showing) {
+      f.appendChild(h("p", { class: "hint", text: "Say the answer out loud, then show it." }));
+      b.appendChild(h("button", { class: "btn primary", id: "srs-show", type: "button", onclick: function () { srs.showing = true; renderStudy(); }, text: "Show answer" }));
+    } else {
+      f.appendChild(h("hr", { class: "sep" }));
+      if (tFirst) f.appendChild(h("p", { class: "a", text: p.en }));
+      else {
+        f.appendChild(h("p", { class: "a big", lang: L.code }, [p.es + " ", speakBtn(p.es, "inline")]));
+        if (p.say) f.appendChild(h("p", { class: "say", text: "\u{1F5E3} " + p.say }));
+      }
+      f.appendChild(h("p", { class: "ex", lang: L.code, text: p.example }));
+      if (p.youSaid) f.appendChild(h("p", { class: "said" }, ["You once said: ", h("s", { text: p.youSaid })]));
+      if (p.note) f.appendChild(h("p", { class: "note", text: p.note }));
+      [[1, "Again", "again"], [2, "Hard", "hard"], [3, "Good", "good"], [4, "Easy", "easy"]].forEach(function (g) {
+        var nx = schedule(s, g[0], now);
+        b.appendChild(h("button", { class: "grade " + g[2], type: "button", onclick: function () { grade(g[0]); } }, [
+          h("span", { class: "g-ivl", text: fmtIvl(nx.due - now) }), h("span", { class: "g-name", text: g[1] })
+        ]));
+      });
+    }
+    box.appendChild(f);
+    box.appendChild(b);
+    if (srs.showing) box.appendChild(h("p", { class: "score", text: "Keys: 1 Again · 2 Hard · 3 Good · 4 Easy" }));
+  }
+
   function renderCards() {
-    var box = $("cards"); box.textContent = "";
+    var isStudy = cards.mode === "study";
+    $("fc-mode-study").setAttribute("aria-pressed", String(isStudy));
+    $("fc-mode-all").setAttribute("aria-pressed", String(!isStudy));
+    $("study").hidden = !isStudy; $("grid-wrap").hidden = isStudy;
+    var gs = document.querySelectorAll("#view-cards .grid-only"), ss = document.querySelectorAll("#view-cards .study-only");
+    for (var i = 0; i < gs.length; i++) gs[i].hidden = isStudy;
+    for (i = 0; i < ss.length; i++) ss[i].hidden = !isStudy;
+    $("srs-new").value = String(newLimit());
     $("fc-en").setAttribute("aria-pressed", String(cards.front === "en"));
     $("fc-t").setAttribute("aria-pressed", String(cards.front === "t"));
     $("fc-t").textContent = L.name + " first";
+    if (isStudy) { renderStudy(); return; }
+    var box = $("cards"); box.textContent = "";
     var res = sorted(phrases.filter(function (p) { return matches(p); }));
     if (cards.order) {
       var pos = {}; cards.order.forEach(function (id, i) { pos[id] = i; });
@@ -994,6 +1182,7 @@ main { padding-block: 16px 48px; }
     state.q = ""; $("q").value = ""; state.cat = "All"; state.country = "All"; state.show = "All"; state.shown = PAGE;
     prac.key = ""; dlg.sel = 0; dlg.shown = {};
     revealed = {}; cards.flipped = {}; cards.order = null; cards.shown = PAGE;
+    loadSrs();
     phrases = []; dlgs = []; lessons = [];
     loadLearned();
     renderLangs();
@@ -1027,6 +1216,15 @@ main { padding-block: 16px 48px; }
   $("fc-reset").addEventListener("click", function () { cards.flipped = {}; renderCards(); });
   $("fc-shuffle").addEventListener("click", function () { cards.order = shuffle(phrases.map(function (p) { return p.id; })); cards.flipped = {}; renderCards(); });
   $("fc-more").addEventListener("click", function () { cards.shown += PAGE; renderCards(); });
+  function setCardMode(m) { cards.mode = m; try { localStorage.setItem("phrasebank.cardmode", m); } catch (e) {} renderCards(); }
+  $("fc-mode-study").addEventListener("click", function () { setCardMode("study"); });
+  $("fc-mode-all").addEventListener("click", function () { setCardMode("all"); });
+  $("srs-new").addEventListener("change", function (e) { try { localStorage.setItem("phrasebank.newperday", e.target.value); } catch (x) {} srs.cur = null; srs.showing = false; renderCards(); });
+  document.addEventListener("keydown", function (e) {
+    if (state.tab !== "cards" || cards.mode !== "study" || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+    if (!srs.showing && (e.key === " " || e.key === "Enter")) { var sb = $("srs-show"); if (sb) { e.preventDefault(); sb.click(); } }
+    else if (srs.showing && /^[1-4]$/.test(e.key)) { e.preventDefault(); grade(+e.key); }
+  });
   $("tab-dialogues").addEventListener("click", function () { setTab("dialogues"); });
   $("tab-sounds").addEventListener("click", function () { setTab("sounds"); });
   $("tab-quizzes").addEventListener("click", function () { quizOpen = null; setTab("quizzes"); });
