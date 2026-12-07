@@ -131,6 +131,7 @@ main { padding-block: 16px 48px; }
 .flash .speak.inline { font-size: 1.2rem; }
 .mic-wrap { display: grid; gap: 4px; justify-items: center; }
 .mic { border: 1px solid var(--accent); background: transparent; color: var(--accent); border-radius: 999px; padding: 6px 14px; font-weight: 600; font-size: 0.85rem; }
+.big-mic { padding: 10px 20px; font-size: 1rem; }
 .mic.listening { background: var(--accent); color: var(--surface); }
 .mic-out { margin: 0; font-size: 0.85rem; min-height: 0; text-align: center; }
 .mic-out.good { color: var(--accent); }
@@ -328,6 +329,7 @@ main { padding-block: 16px 48px; }
       </div>
       <label class="grid-only"><button class="btn small" id="fc-shuffle" type="button">Shuffle</button></label>
       <label class="grid-only"><button class="btn small" id="fc-reset" type="button">Flip all back</button></label>
+      <label class="study-only"><input type="checkbox" id="srs-auto"> &#127908; Auto-listen</label>
       <label class="study-only">New cards a day
         <select id="srs-new">
           <option value="10">10</option><option value="20">20</option><option value="30">30</option><option value="50">50</option><option value="9999">All</option>
@@ -712,13 +714,55 @@ main { padding-block: 16px 48px; }
     if (rev.length) return rev[0];
     return null;
   }
+  // Listen for the spoken answer; once heard, reveal the answer automatically.
+  function autoListenOn() { try { return localStorage.getItem("phrasebank.autolisten") !== "0"; } catch (e) { return true; } }
+  function stopListen() { if (srs.rec) { var r = srs.rec; srs.rec = null; try { r.abort(); } catch (e) {} } }
+  function studyListen(p, ui) {
+    if (!SR) return;
+    stopListen();
+    if (syn) syn.cancel();
+    var rec = new SR();
+    srs.rec = rec; srs.listenedFor = p.id;
+    rec.lang = L.speech[0];
+    rec.interimResults = false;
+    rec.maxAlternatives = 5;
+    ui.btn.classList.add("listening"); ui.btn.textContent = "\u{1F3A4} Listening… say it now";
+    ui.out.className = "mic-out"; ui.out.textContent = "";
+    var got = false;
+    rec.onresult = function (ev) {
+      if (srs.rec !== rec || srs.cur !== p) return;
+      got = true;
+      var best = { s: 0, t: "" }, alts = ev.results[0];
+      for (var i = 0; i < alts.length; i++) {
+        var sc = similarity(p.es, alts[i].transcript);
+        if (sc > best.s) best = { s: sc, t: alts[i].transcript };
+      }
+      srs.heard = best; srs.rec = null; srs.showing = true;
+      renderStudy();
+    };
+    rec.onerror = function (ev) {
+      if (srs.rec !== rec) return;
+      got = true;
+      ui.out.className = "mic-out miss";
+      ui.out.textContent = ev.error === "not-allowed" || ev.error === "service-not-allowed"
+        ? "Tap \u{1F3A4} Say it to start listening (allow the microphone if your phone asks), or press Show answer / Space."
+        : ev.error === "no-speech" ? "Didn't hear anything. Tap \u{1F3A4} and try again, or press Show answer / Space." : "Couldn't listen (" + ev.error + "). Tap \u{1F3A4} to try again.";
+    };
+    rec.onend = function () {
+      if (srs.rec === rec) srs.rec = null;
+      ui.btn.classList.remove("listening"); ui.btn.textContent = "\u{1F3A4} Say it";
+      if (!got && srs.cur === p && !srs.showing) { ui.out.className = "mic-out miss"; ui.out.textContent = "Didn't catch that. Tap \u{1F3A4} to try again, or press Show answer / Space."; }
+    };
+    try { rec.start(); } catch (x) { ui.btn.classList.remove("listening"); ui.btn.textContent = "\u{1F3A4} Say it"; }
+  }
   function grade(g) {
     if (!srs.cur || !srs.showing) return;
     var now = Date.now(), p = srs.cur, was = srs.data.cards[p.id];
     if (!was) { newLeftToday(); srs.data.newDone++; }
     srs.data.cards[p.id] = schedule(was, g, now);
     saveSrs();
-    srs.cur = null; srs.showing = false;
+    stopListen();
+    srs.cur = null; srs.showing = false; srs.heard = null; srs.listenedFor = null;
     renderStudy();
   }
   function renderStudy() {
@@ -758,13 +802,27 @@ main { padding-block: 16px 48px; }
       if (p.say) f.appendChild(h("p", { class: "say", text: "\u{1F5E3} " + p.say }));
     } else {
       f.appendChild(h("p", { class: "q", text: p.en }));
-      if (!srs.showing) f.appendChild(micCheck(p.es));
     }
     var b = h("div", { class: "btns" });
     if (!srs.showing) {
-      f.appendChild(h("p", { class: "hint", text: "Say the answer out loud, then show it." }));
-      b.appendChild(h("button", { class: "btn primary", id: "srs-show", type: "button", onclick: function () { srs.showing = true; renderStudy(); }, text: "Show answer" }));
+      var listenUi = null;
+      if (SR) {
+        listenUi = { btn: h("button", { class: "mic big-mic", type: "button" }, ["\u{1F3A4} Say it"]), out: h("p", { class: "mic-out", "aria-live": "polite" }) };
+        listenUi.btn.addEventListener("click", function () { studyListen(p, listenUi); });
+        f.appendChild(h("div", { class: "mic-wrap" }, [listenUi.btn, listenUi.out]));
+      }
+      f.appendChild(h("p", { class: "hint", text: SR
+        ? (tFirst ? "Read it out loud. " : "Say it in " + L.name + ". ") + "It shows the answer as soon as it hears you, or press Show answer / Space."
+        : "Say the answer out loud, then show it." }));
+      b.appendChild(h("button", { class: "btn primary", id: "srs-show", type: "button", onclick: function () { stopListen(); srs.showing = true; renderStudy(); }, text: "Show answer" }));
+      if (listenUi && autoListenOn() && srs.listenedFor !== p.id) setTimeout(function () { if (srs.cur === p && !srs.showing && state.tab === "cards" && cards.mode === "study") studyListen(p, listenUi); }, 250);
     } else {
+      if (srs.heard) {
+        var pct = Math.round(srs.heard.s * 100);
+        var cls = srs.heard.s >= 0.85 ? "good" : srs.heard.s >= 0.6 ? "close" : "miss";
+        var verdict = srs.heard.s >= 0.85 ? "✅ Spot on" : srs.heard.s >= 0.6 ? "\u{1F7E1} Close" : "❌ Not quite";
+        f.appendChild(h("p", { class: "mic-out " + cls, text: verdict + " (" + pct + "%). Heard: “" + srs.heard.t + "”" }));
+      }
       f.appendChild(h("hr", { class: "sep" }));
       if (tFirst) f.appendChild(h("p", { class: "a", text: p.en }));
       else {
@@ -795,6 +853,8 @@ main { padding-block: 16px 48px; }
     for (var i = 0; i < gs.length; i++) gs[i].hidden = isStudy;
     for (i = 0; i < ss.length; i++) ss[i].hidden = !isStudy;
     $("srs-new").value = String(newLimit());
+    $("srs-auto").checked = autoListenOn(); $("srs-auto").parentNode.hidden = !isStudy || !SR;
+    if (!isStudy) stopListen();
     $("fc-en").setAttribute("aria-pressed", String(cards.front === "en"));
     $("fc-t").setAttribute("aria-pressed", String(cards.front === "t"));
     $("fc-t").textContent = L.name + " first";
@@ -1144,6 +1204,7 @@ main { padding-block: 16px 48px; }
     $("subtitle").textContent = phrases.length + " phrases · " + nL + " learned · saved on this device";
   }
   function setTab(t) {
+    if (t !== "cards") stopListen();
     if (t === "sounds" && !lessons.length) t = "browse";
     state.tab = t;
     ["browse", "cards", "practise", "dialogues", "sounds", "quizzes"].forEach(function (k) {
@@ -1220,6 +1281,7 @@ main { padding-block: 16px 48px; }
   $("fc-mode-study").addEventListener("click", function () { setCardMode("study"); });
   $("fc-mode-all").addEventListener("click", function () { setCardMode("all"); });
   $("srs-new").addEventListener("change", function (e) { try { localStorage.setItem("phrasebank.newperday", e.target.value); } catch (x) {} srs.cur = null; srs.showing = false; renderCards(); });
+  $("srs-auto").addEventListener("change", function (e) { try { localStorage.setItem("phrasebank.autolisten", e.target.checked ? "1" : "0"); } catch (x) {} if (!e.target.checked) stopListen(); else srs.listenedFor = null; renderCards(); });
   document.addEventListener("keydown", function (e) {
     if (state.tab !== "cards" || cards.mode !== "study" || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
     if (!srs.showing && (e.key === " " || e.key === "Enter")) { var sb = $("srs-show"); if (sb) { e.preventDefault(); sb.click(); } }
