@@ -1,6 +1,6 @@
 # Spanish Phrase Bank
 
-Backup copy. 285 phrases (179 from my own mistakes). Last updated 2026-12-06.
+Backup copy. 305 phrases (193 from my own mistakes). Last updated 2026-12-08.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Beach (18)
@@ -83,8 +83,23 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Estoy en la casa descansando un rato._
   - Added 2026-11-30
 
-## Café (31)
+## Café (35)
 
+- **¿Cuánto te debo?** — How much do I owe you? 🌎
+  - _Gracias por el tinto. ¿Cuánto te debo?_
+  - Added 2026-12-08
+- **¿Me cobras, por favor?** — Can I pay, please? / Can you ring me up? 🌎 [my mistake]
+  - _Ya terminamos. ¿Me cobras, por favor?_
+  - I said: ~~Quiero pagar ahora.~~
+  - 'Quiero pagar ahora' is understood but sounds blunt; asking them to charge you is the natural way.
+  - Added 2026-12-08
+- **¿Me lo pones para llevar?** — Can you make it to go? 🌎
+  - _Un pandebono, y ¿me lo pones para llevar?_
+  - Added 2026-12-08
+- **¿Me regalas un tinto para llevar, porfa?** — Can I get a black coffee to go, please? 🇨🇴
+  - _¿Me regalas dos tintos para llevar, porfa?_
+  - 'Me regalas' is the normal Colombian way to order; nobody thinks you want it free.
+  - Added 2026-12-08
 - **¿El de chocolate o el de arequipe?** — The chocolate one or the caramel one? 🇨🇴 🇻🇪 [bonus]
   - _Quiero el de arequipe, por favor._
   - Arequipe = Colombian dulce de leche.
@@ -261,8 +276,47 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Stress is a-CA-bo. "Acabó" means "he finished". And it's "llegar a", not "llegar en".
   - Added 2026-11-22 — made this mistake 3 times (last 2026-11-27)
 
-## Everyday sayings (76)
+## Everyday sayings (84)
 
+- **¿Cómo lo dirías?** — How would you say it? 🌎 [bonus]
+  - _Quieres pedir la cuenta. ¿Cómo lo dirías?_
+  - You asked what this meant. 'Dirías' = you would say (decir in the conditional).
+  - Added 2026-12-08
+- **Se me olvidan las frases muy rápido.** — I forget the phrases really fast. 🌎 [my mistake]
+  - _Se me olvidan los nombres muy rápido._
+  - I said: ~~I've just been forgetting them~~
+  - You switched to English. 'Se me olvidan' (they slip my mind) is the natural way to say you keep forgetting things.
+  - Added 2026-12-08
+- **Quiero practicarlas.** — I want to practise them. 🌎 [my mistake]
+  - _Tengo muchas frases nuevas y quiero practicarlas hoy._
+  - I said: ~~quiero practicar las, la, eh, las, los…~~
+  - Glue the 'them' word onto the end of the infinitive: practicarlas, verlos, comprarla.
+  - Added 2026-12-08
+- **¿Cuál es la mejor manera de practicar?** — What's the best way to practise? 🌎 [my mistake]
+  - _¿Cuál es la mejor manera de memorizar frases nuevas?_
+  - I said: ~~¿qué me recomiendas lo mejor manera para practicar…?~~
+  - It's 'la mejor manera' (feminine) and you ask with '¿cuál es…?'.
+  - Added 2026-12-08
+- **Quiero practicar las frases que tengo en mi banco.** — I want to practise the phrases I have in my bank. 🌎 [my mistake]
+  - _Hoy quiero practicar las frases que tengo en mi banco del café._
+  - I said: ~~that you have been putting into my Spanish bank~~
+  - You switched to English here; this is the full sentence you were reaching for.
+  - Added 2026-12-08
+- **No, así no.** — No, not like that. 🌎 [my mistake]
+  - _No, así no. Mejor hazlo con calma._
+  - I said: ~~no en esa manera~~
+  - 'En esa manera' is a calque of 'in that way'; say 'así no' or 'de esa manera no'.
+  - Added 2026-12-08
+- **Prefiero que me leas las tuyas.** — I'd rather you read me yours. 🌎 [my mistake]
+  - _Prefiero que me leas las preguntas tú._
+  - I said: ~~Prefiero leerme tú las tuyas.~~
+  - When you want SOMEONE ELSE to do it: 'prefiero que + subjunctive' (que me leas).
+  - Added 2026-12-08
+- **No entendí la pregunta. ¿Me la repites?** — I didn't get the question. Can you say it again? 🌎 [my mistake]
+  - _Perdón, no entendí la pregunta. ¿Me la repites más despacio?_
+  - I said: ~~No te entiendo esta pregunta.~~
+  - Use past tense 'no entendí' for something just said; 'no te entiendo' sounds like you never understand the person.
+  - Added 2026-12-08
 - **Me falta el contexto, cuéntame un poco más.** — I'm missing the context, tell me a bit more. 🌎 [bonus]
   - _No entiendo bien la historia. Me falta el contexto, cuéntame un poco más._
   - Claude said this. Handy when you join a conversation late.
@@ -971,8 +1025,40 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - "Razón" is feminine: "la única razón". Tax benefits = "beneficios fiscales".
   - Added 2026-11-27
 
-## Restaurant (5)
+## Restaurant (13)
 
+- **¿La propina está incluida?** — Is the tip included? 🌎 [bonus]
+  - _Antes de pagar: ¿la propina está incluida?_
+  - In Colombia the bill often asks if you accept a 10% 'servicio voluntario'.
+  - Added 2026-12-08
+- **Sin cebolla, porfa.** — No onion, please. 🌎 [bonus]
+  - _Una hamburguesa sin cebolla, porfa._
+  - Handy for changing an order.
+  - Added 2026-12-08
+- **¿Me empacas lo que sobró?** — Can you box up the leftovers? 🇨🇴 [bonus]
+  - _No me lo alcancé a comer todo. ¿Me empacas lo que sobró?_
+  - Very common in Colombia to take leftovers home.
+  - Added 2026-12-08
+- **¿Me trae la carta, por favor?** — Can you bring me the menu, please? 🌎 [bonus]
+  - _Buenas, ¿me trae la carta, por favor?_
+  - Common first line at any restaurant.
+  - Added 2026-12-08
+- **Estuvo deliciosa, felicitaciones al chef.** — It was delicious, my compliments to the chef. 🌎
+  - _La sopa estuvo deliciosa, felicitaciones al chef._
+  - Added 2026-12-08
+- **Para mí, la bandeja paisa, porfa.** — I'll have the bandeja paisa, please. 🇨🇴
+  - _Para mí, la bandeja paisa, y para ella una sopa, porfa._
+  - Bandeja paisa = big Antioquia plate: beans, rice, meat, egg, plantain, arepa.
+  - Added 2026-12-08
+- **Listo, para mí el corrientazo, porfa.** — Okay, I'll have the set lunch, please. 🇨🇴 [my mistake]
+  - _Listo, para mí el corrientazo, pero sin jugo, porfa._
+  - I said: ~~Que trae el, el carne y arroz.~~
+  - The waiter had already told you what it comes with; you just needed to order it with 'para mí…'.
+  - Added 2026-12-08
+- **¿Qué trae el corrientazo?** — What comes with the set lunch? 🇨🇴
+  - _Oiga, ¿qué trae el corrientazo hoy?_
+  - Corrientazo = Colombia's cheap, full lunch of the day. Strong rolled RR: co-rrien-TA-zo (you said 'corianzo').
+  - Added 2026-12-08
 - **Que tenga buena noche.** — Have a good night (polite, to one stranger). 🌎
   - _Gracias por la cena, estuvo deliciosa. Que tenga buena noche._
   - usted form. To a friend: 'Que tengas buena noche'.
