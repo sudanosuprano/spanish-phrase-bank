@@ -342,6 +342,9 @@ main { padding-block: 16px 48px; }
       <label class="grid-only"><button class="btn small" id="fc-shuffle" type="button">Shuffle</button></label>
       <label class="grid-only"><button class="btn small" id="fc-reset" type="button">Flip all back</button></label>
       <label class="study-only"><input type="checkbox" id="srs-auto"> &#127908; Auto-listen</label>
+      <label class="study-only">Pause allowed
+        <select id="srs-pause"><option value="2000">2 s</option><option value="3000">3 s</option><option value="5000">5 s</option><option value="8000">8 s</option></select>
+      </label>
       <label class="study-only">New cards a day
         <select id="srs-new">
           <option value="10">10</option><option value="20">20</option><option value="30">30</option><option value="50">50</option><option value="9999">All</option>
@@ -486,50 +489,94 @@ main { padding-block: 16px 48px; }
     if (!a || !b) return 0;
     return 1 - lev(a, b) / Math.max(a.length, b.length);
   }
+  // ---------- listening: keeps going through thinking pauses ----------
+  // Ends after you've been quiet for the "pause allowed" time (default 3 s), as soon as it
+  // hears the right answer, when you tap the mic again, or after 30 s.
+  function pauseMs() { var v = 3000; try { v = +(localStorage.getItem("phrasebank.pause") || 3000); } catch (e) {} return v || 3000; }
+  function micErrorText(e) {
+    return e === "not-allowed" ? "The mic didn't start. Tap \u{1F3A4} (your device may need a tap first) and allow the microphone if asked. Or press Show answer / Space." :
+      e === "service-not-allowed" ? "This browser won't do speech recognition here. On iPhone use Safari (not the home-screen app) with Dictation on; on a PC or Android use Chrome." :
+      e === "audio-capture" ? "No microphone found. Check your mic is plugged in, and that the browser is using the right one (site settings → Microphone)." :
+      e === "network" ? "Speech recognition needs internet. Check your connection and tap \u{1F3A4} again." :
+      e === "language-not-supported" ? "Your device can't recognise " + L.name + " yet. Add it under your dictation / keyboard languages." :
+      "Couldn't listen (error: " + e + "). Tap \u{1F3A4} to try again.";
+  }
+  function listenFor(target, ui, onDone, alive) {
+    var rec = new SR();
+    rec.lang = L.speech[0];
+    rec.continuous = true;
+    rec.interimResults = true;
+    rec.maxAlternatives = 1;
+    var finals = [], interim = "", timer = null, maxT = null, errored = false;
+    var handle = { active: true };
+    function text() { return (finals.join(" ") + " " + interim).replace(/\s+/g, " ").trim(); }
+    function resetBtn() { ui.btn.classList.remove("listening"); ui.btn.textContent = "\u{1F3A4} Say it"; }
+    function end() { handle.active = false; clearTimeout(timer); clearTimeout(maxT); }
+    handle.finish = function () {
+      if (!handle.active) return;
+      end();
+      try { rec.stop(); } catch (e) {}
+      resetBtn();
+      var t = text();
+      if (!t) { if (!errored) { ui.out.className = "mic-out miss"; ui.out.textContent = "Didn't hear anything. Tap \u{1F3A4} and try again, or press Show answer / Space."; } return; }
+      if (alive && !alive()) return;
+      onDone({ s: similarity(target, t), t: t });
+    };
+    handle.stop = function () { if (!handle.active) return; end(); try { rec.abort(); } catch (e) {} resetBtn(); };
+    function arm(ms) { clearTimeout(timer); timer = setTimeout(handle.finish, ms); }
+    ui.btn.classList.add("listening"); ui.btn.textContent = "\u{1F3A4} Starting mic…";
+    ui.out.className = "mic-out"; ui.out.textContent = "";
+    rec.onaudiostart = function () {
+      if (!handle.active) return;
+      ui.btn.textContent = "\u{1F3A4} Listening… tap when done";
+      ui.out.className = "mic-out"; ui.out.textContent = "Mic is on. Take your time; it waits " + (pauseMs() / 1000) + " s after you stop talking.";
+    };
+    rec.onresult = function (ev) {
+      if (!handle.active) return;
+      interim = "";
+      for (var i = ev.resultIndex; i < ev.results.length; i++) {
+        var r = ev.results[i];
+        if (r.isFinal) finals.push(r[0].transcript); else interim += r[0].transcript;
+      }
+      var t = text();
+      ui.out.className = "mic-out"; ui.out.textContent = "Hearing: “" + t + "”";
+      arm(similarity(target, t) >= 0.9 ? 700 : pauseMs());
+    };
+    rec.onerror = function (ev) {
+      if (!handle.active) return;
+      if (ev.error === "no-speech" && text()) return;
+      if (ev.error === "aborted") return;
+      errored = true;
+      ui.out.className = "mic-out miss";
+      ui.out.textContent = ev.error === "no-speech" ? "Didn't hear anything. Tap \u{1F3A4} and try again, or press Show answer / Space." : micErrorText(ev.error);
+    };
+    rec.onend = function () { if (handle.active) handle.finish(); };
+    maxT = setTimeout(handle.finish, 30000);
+    try { rec.start(); } catch (x) {
+      end(); resetBtn();
+      ui.out.className = "mic-out miss"; ui.out.textContent = "The mic couldn't start (" + (x && x.message || x) + "). Tap \u{1F3A4} to try again.";
+    }
+    return handle;
+  }
   // Renders a mic button + result line. target = what you should say.
   function micCheck(target) {
     if (!SR) return null;
-    var out = h("p", { class: "mic-out", "aria-live": "polite" });
-    var btn = h("button", { class: "mic", type: "button", "aria-label": "Say it and check my pronunciation", title: "Say it" }, ["\u{1F3A4} Say it"]);
-    btn.addEventListener("click", function (e) {
+    var ui = { btn: h("button", { class: "mic", type: "button", "aria-label": "Say it and check my pronunciation", title: "Say it" }, ["\u{1F3A4} Say it"]),
+               out: h("p", { class: "mic-out", "aria-live": "polite" }) };
+    ui.btn.addEventListener("click", function (e) {
       e.stopPropagation();
-      if (activeRec) { try { activeRec.abort(); } catch (x) {} activeRec = null; }
+      if (activeRec && activeRec.active && activeRec.ui === ui) { activeRec.finish(); return; }
+      if (activeRec) activeRec.stop();
       if (syn) syn.cancel();
-      var rec = new SR();
-      activeRec = rec;
-      rec.lang = L.speech[0].length > 2 ? L.speech[0] : (L.code === "it" ? "it-IT" : L.code);
-      rec.interimResults = false;
-      rec.maxAlternatives = 5;
-      btn.classList.add("listening"); btn.textContent = "\u{1F3A4} Listening…";
-      out.className = "mic-out"; out.textContent = "";
-      var got = false;
-      rec.onresult = function (ev) {
-        got = true;
-        var best = { s: 0, t: "" }, alts = ev.results[0];
-        for (var i = 0; i < alts.length; i++) {
-          var s = similarity(target, alts[i].transcript);
-          if (s > best.s) best = { s: s, t: alts[i].transcript };
-        }
+      activeRec = listenFor(target, ui, function (best) {
         var pct = Math.round(best.s * 100);
-        if (best.s >= 0.85) { out.className = "mic-out good"; out.textContent = "✅ Spot on (" + pct + "%). Heard: “" + best.t + "”"; }
-        else if (best.s >= 0.6) { out.className = "mic-out close"; out.textContent = "\u{1F7E1} Close (" + pct + "%). Heard: “" + best.t + "”. Listen again and copy the rhythm."; }
-        else { out.className = "mic-out miss"; out.textContent = "❌ Try again (" + pct + "%). Heard: “" + best.t + "”"; }
-      };
-      rec.onerror = function (ev) {
-        got = true;
-        out.className = "mic-out miss";
-        out.textContent = ev.error === "not-allowed" || ev.error === "service-not-allowed"
-          ? "Microphone blocked. Allow the mic for this site in your browser settings."
-          : ev.error === "no-speech" ? "Didn't hear anything. Tap and speak right away." : "Couldn't check that one (" + ev.error + "). Try again.";
-      };
-      rec.onend = function () {
-        btn.classList.remove("listening"); btn.textContent = "\u{1F3A4} Say it";
-        if (!got) { out.className = "mic-out miss"; out.textContent = "Didn't catch that. Tap and try again."; }
-        if (activeRec === rec) activeRec = null;
-      };
-      try { rec.start(); } catch (x) { btn.textContent = "\u{1F3A4} Say it"; }
+        if (best.s >= 0.85) { ui.out.className = "mic-out good"; ui.out.textContent = "✅ Spot on (" + pct + "%). Heard: “" + best.t + "”"; }
+        else if (best.s >= 0.6) { ui.out.className = "mic-out close"; ui.out.textContent = "\u{1F7E1} Close (" + pct + "%). Heard: “" + best.t + "”. Listen again and copy the rhythm."; }
+        else { ui.out.className = "mic-out miss"; ui.out.textContent = "❌ Try again (" + pct + "%). Heard: “" + best.t + "”"; }
+      });
+      activeRec.ui = ui;
     });
-    return h("div", { class: "mic-wrap" }, [btn, out]);
+    return h("div", { class: "mic-wrap" }, [ui.btn, ui.out]);
   }
 
   // ---------- filtering ----------
@@ -731,68 +778,16 @@ main { padding-block: 16px 48px; }
   var IS_IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   var IS_STANDALONE = navigator.standalone === true || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
   function autoListenOn() { try { return localStorage.getItem("phrasebank.autolisten") !== "0"; } catch (e) { return true; } }
-  function stopListen() { if (srs.rec) { var r = srs.rec; srs.rec = null; try { r.abort(); } catch (e) {} } }
+  function stopListen() { if (srs.rec) { var r = srs.rec; srs.rec = null; r.stop(); } }
   function studyListen(p, ui) {
     if (!SR) return;
     stopListen();
     if (syn) syn.cancel();
-    var rec = new SR();
-    srs.rec = rec; srs.listenedFor = p.id;
-    rec.lang = L.speech[0];
-    rec.interimResults = true;
-    rec.continuous = false;
-    rec.maxAlternatives = 5;
-    ui.btn.classList.add("listening"); ui.btn.textContent = "\u{1F3A4} Starting mic…";
-    ui.out.className = "mic-out"; ui.out.textContent = "";
-    var got = false, lastInterim = "", done = false;
-    function finish(cands) {
-      if (done || srs.rec !== rec || srs.cur !== p) return;
-      done = true; got = true;
-      var best = { s: 0, t: "" };
-      cands.forEach(function (t) { var sc = similarity(p.es, t); if (sc > best.s || !best.t) best = { s: sc, t: t }; });
+    srs.listenedFor = p.id;
+    srs.rec = listenFor(p.es, ui, function (best) {
       srs.heard = best; srs.rec = null; srs.showing = true;
-      try { rec.abort(); } catch (e) {}
       renderStudy();
-    }
-    rec.onaudiostart = function () { if (srs.rec === rec) { ui.btn.textContent = "\u{1F3A4} Listening… say it now"; ui.out.className = "mic-out"; ui.out.textContent = "Mic is on."; } };
-    rec.onspeechstart = function () { if (srs.rec === rec) { ui.out.className = "mic-out"; ui.out.textContent = "Hearing you…"; } };
-    rec.onresult = function (ev) {
-      if (srs.rec !== rec || srs.cur !== p) return;
-      for (var i = ev.resultIndex; i < ev.results.length; i++) {
-        var r = ev.results[i];
-        if (r.isFinal) {
-          var cands = []; for (var j = 0; j < r.length; j++) cands.push(r[j].transcript);
-          finish(cands); return;
-        }
-        lastInterim = r[0].transcript;
-      }
-      if (lastInterim) { ui.out.className = "mic-out"; ui.out.textContent = "Hearing: “" + lastInterim + "”"; }
-    };
-    rec.onnomatch = function () { if (lastInterim) finish([lastInterim]); };
-    rec.onerror = function (ev) {
-      if (srs.rec !== rec || done) return;
-      got = true;
-      ui.out.className = "mic-out miss";
-      var e = ev.error;
-      ui.out.textContent =
-        e === "not-allowed" ? "The mic didn't start. Tap \u{1F3A4} Say it (your phone may need you to tap first), and allow the microphone if asked. Or press Show answer / Space." :
-        e === "service-not-allowed" ? "This browser won't do speech recognition here. On iPhone: use Safari (not the home-screen app) and turn on Settings → General → Keyboard → Enable Dictation. On Android: use Chrome." :
-        e === "audio-capture" ? "No microphone found. Check that your phone/computer mic is on and not used by another app." :
-        e === "network" ? "Speech recognition needs internet. Check your connection and tap \u{1F3A4} again." :
-        e === "no-speech" ? "Didn't hear anything. Tap \u{1F3A4} and speak straight away, a bit louder." :
-        e === "language-not-supported" ? "Your device can't recognise " + L.name + " yet. Add " + L.name + " under your phone's Dictation / Keyboard languages." :
-        "Couldn't listen (error: " + e + "). Tap \u{1F3A4} to try again, or press Show answer / Space.";
-    };
-    rec.onend = function () {
-      if (lastInterim && !done && srs.rec === rec) { finish([lastInterim]); return; }
-      if (srs.rec === rec) srs.rec = null;
-      ui.btn.classList.remove("listening"); ui.btn.textContent = "\u{1F3A4} Say it";
-      if (!got && !done && srs.cur === p && !srs.showing) { ui.out.className = "mic-out miss"; ui.out.textContent = "Didn't catch that. Tap \u{1F3A4} and speak straight away, or press Show answer / Space."; }
-    };
-    try { rec.start(); } catch (x) {
-      ui.btn.classList.remove("listening"); ui.btn.textContent = "\u{1F3A4} Say it";
-      ui.out.className = "mic-out miss"; ui.out.textContent = "The mic couldn't start (" + (x && x.message || x) + "). Tap \u{1F3A4} to try again.";
-    }
+    }, function () { return srs.cur === p && !srs.showing; });
   }
   function grade(g) {
     if (!srs.cur || !srs.showing) return;
@@ -847,7 +842,7 @@ main { padding-block: 16px 48px; }
       var listenUi = null;
       if (SR) {
         listenUi = { btn: h("button", { class: "mic big-mic", type: "button" }, ["\u{1F3A4} Say it"]), out: h("p", { class: "mic-out", "aria-live": "polite" }) };
-        listenUi.btn.addEventListener("click", function () { srs.unlocked = true; studyListen(p, listenUi); });
+        listenUi.btn.addEventListener("click", function () { srs.unlocked = true; if (srs.rec && srs.rec.active) srs.rec.finish(); else studyListen(p, listenUi); });
         if (IS_IOS && IS_STANDALONE) f.appendChild(h("p", { class: "note warn-note", text: "On iPhone the mic check often doesn’t work in the home-screen app. If it never hears you, open the site in Safari instead." }));
         f.appendChild(h("div", { class: "mic-wrap" }, [listenUi.btn, listenUi.out]));
       }
@@ -894,6 +889,7 @@ main { padding-block: 16px 48px; }
     for (i = 0; i < ss.length; i++) ss[i].hidden = !isStudy;
     $("srs-new").value = String(newLimit());
     $("srs-auto").checked = autoListenOn(); $("srs-auto").parentNode.hidden = !isStudy || !SR;
+    $("srs-pause").value = String(pauseMs()); $("srs-pause").parentNode.hidden = !isStudy || !SR;
     if (!isStudy) stopListen();
     $("fc-en").setAttribute("aria-pressed", String(cards.front === "en"));
     $("fc-t").setAttribute("aria-pressed", String(cards.front === "t"));
@@ -1364,6 +1360,7 @@ main { padding-block: 16px 48px; }
   $("fc-mode-all").addEventListener("click", function () { setCardMode("all"); });
   $("srs-new").addEventListener("change", function (e) { try { localStorage.setItem("phrasebank.newperday", e.target.value); } catch (x) {} srs.cur = null; srs.showing = false; renderCards(); });
   $("srs-auto").addEventListener("change", function (e) { try { localStorage.setItem("phrasebank.autolisten", e.target.checked ? "1" : "0"); } catch (x) {} if (!e.target.checked) stopListen(); else srs.listenedFor = null; renderCards(); });
+  $("srs-pause").addEventListener("change", function (e) { try { localStorage.setItem("phrasebank.pause", e.target.value); } catch (x) {} });
   document.addEventListener("keydown", function (e) {
     if (state.tab !== "cards" || cards.mode !== "study" || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
     if (!srs.showing && (e.key === " " || e.key === "Enter")) { var sb = $("srs-show"); if (sb) { e.preventDefault(); sb.click(); } }
