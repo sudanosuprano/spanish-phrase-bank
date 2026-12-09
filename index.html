@@ -212,6 +212,17 @@ main { padding-block: 16px 48px; }
 .grade.easy { border-color: #2F6FD6; color: #2F6FD6; }
 .prac-opts select { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 3px 6px; }
 
+/* New-word sentences with Add buttons */
+.more-box { width: 100%; max-width: 560px; text-align: left; margin-top: 10px; border-top: 1px dashed var(--line); padding-top: 10px; display: grid; gap: 8px; }
+.more-head { margin: 0; font-size: 0.9rem; }
+.more-label { font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.more-head strong { color: var(--accent); }
+.more-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+.more-es { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.more-en { margin: 0; font-size: 0.85rem; color: var(--muted); }
+.add-btn { border: 1px solid var(--accent); background: var(--surface); color: var(--accent); border-radius: 999px; padding: 6px 12px; font-weight: 700; font-size: 0.82rem; white-space: nowrap; }
+.add-btn[aria-pressed="true"] { background: var(--accent); color: var(--surface); cursor: default; }
+
 /* Flip cards */
 .fc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 12px; }
 .fc { perspective: 900px; cursor: pointer; min-height: 170px; border-radius: 14px; }
@@ -527,7 +538,7 @@ main { padding-block: 16px 48px; }
     if (ignore !== "country" && state.country !== "All" && countriesOf(p).indexOf(state.country) === -1) return false;
     if (state.show === "Not learned" && learned.has(p.id)) return false;
     if (state.show === "Learned" && !learned.has(p.id)) return false;
-    if (state.show === "My mistakes" && p.type === "phrase") return false;
+    if (state.show === "My mistakes" && p.type !== "fix" && p.type !== "swap") return false;
     if (state.q) {
       var hay = norm([p.es, p.en, p.example, p.youSaid, p.note, p.category, p.say].join(" "));
       if (hay.indexOf(norm(state.q)) === -1) return false;
@@ -596,6 +607,7 @@ main { padding-block: 16px 48px; }
       p.type === "fix" ? h("span", { class: "tag fix", text: p.times > 1 ? "My mistake ×" + p.times : "My mistake" }) : null,
       p.type === "swap" ? h("span", { class: "tag swap", text: L.swapLabel }) : null,
       p.type === "bonus" ? h("span", { class: "tag bonus", text: "Bonus" }) : null,
+      p.type === "mine" ? h("span", { class: "tag bonus", text: "Added by you" }) : null,
       p.added === newest ? h("span", { class: "tag new", text: "New" }) : null,
       h("span", { class: "date", text: fmtDate(p.added) })
     ]);
@@ -858,7 +870,7 @@ main { padding-block: 16px 48px; }
         if (p.say) f.appendChild(h("p", { class: "say", text: "\u{1F5E3} " + p.say }));
       }
       f.appendChild(h("p", { class: "ex", lang: L.code, text: p.example }));
-      if (p.youSaid) f.appendChild(h("p", { class: "said" }, ["You once said: ", h("s", { text: p.youSaid })]));
+      var mb = moreBlock(p); if (mb) f.appendChild(mb);
       if (p.note) f.appendChild(h("p", { class: "note", text: p.note }));
       [[1, "Again", "again"], [2, "Hard", "hard"], [3, "Good", "good"], [4, "Easy", "easy"]].forEach(function (g) {
         var nx = schedule(s, g[0], now);
@@ -967,7 +979,7 @@ main { padding-block: 16px 48px; }
         f.appendChild(micCheck(p.es));
       }
       f.appendChild(h("p", { class: "ex", lang: L.code, text: p.example }));
-      if (p.youSaid) f.appendChild(h("p", { class: "said" }, ["You once said: ", h("s", { text: p.youSaid })]));
+      var mb = moreBlock(p); if (mb) f.appendChild(mb);
       b.appendChild(h("button", { class: "btn", onclick: function () { prac.again++; prac.queue.splice(Math.min(3, prac.queue.length), 0, p); nextCard(); }, text: "Again" }));
       b.appendChild(h("button", { class: "btn primary", onclick: function () { prac.right++; nextCard(); }, text: "Got it" }));
       b.appendChild(h("button", { class: "btn", onclick: function () { setLearned(p.id, true); prac.right++; prac.key = poolKey(); nextCard(); }, text: "Mark learned" }));
@@ -1219,6 +1231,47 @@ main { padding-block: 16px 48px; }
     .then(function (list) { quizzes = list || []; $("tab-quizzes").hidden = !quizzes.length; if (state.tab === "quizzes") renderQuizzes(); })
     .catch(function () {});
 
+  // ---------- new-word sentences you can add to your bank (more.json + your own picks, saved in this browser) ----------
+  var more = {};
+  function mineKey() { return "phrasebank.mine." + L.code; }
+  function loadMine() { try { return JSON.parse(localStorage.getItem(mineKey()) || "[]") || []; } catch (e) { return []; } }
+  function saveMine(list) { try { localStorage.setItem(mineKey(), JSON.stringify(list)); } catch (e) {} }
+  function hasPhrase(es) { var k = clean(es); return phrases.some(function (q) { return clean(q.es) === k; }); }
+  function addMine(parent, s) {
+    if (hasPhrase(s[0])) return;
+    var d = new Date(), today = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+    var card = { id: "u" + Date.now().toString(36) + Math.floor(Math.random() * 1000), es: s[0], en: s[1], example: parent.es,
+      country: countriesOf(parent), category: parent.category, type: "mine", added: today, from: parent.id };
+    var list = loadMine(); list.push(card); saveMine(list);
+    phrases.push(card);
+  }
+  function moreBlock(p) {
+    var m = more[p.id];
+    if (!m || !m.s || !m.s.length) return null;
+    var box = h("div", { class: "more-box" }, [
+      h("p", { class: "more-head" }, [h("span", { class: "more-label", text: "New word " }), h("strong", { lang: L.code, text: m.w }), " · " + m.we])
+    ]);
+    m.s.forEach(function (s) {
+      var added = hasPhrase(s[0]);
+      var btn = h("button", { class: "add-btn", type: "button", "aria-pressed": String(added), disabled: added ? "" : null }, [added ? "✓ Added" : "+ Add"]);
+      if (added) btn.disabled = true; else btn.removeAttribute("disabled");
+      btn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        addMine(p, s);
+        btn.textContent = "✓ Added"; btn.setAttribute("aria-pressed", "true"); btn.disabled = true;
+        $("subtitle").textContent = phrases.length + " phrases · saved on this device";
+      });
+      box.appendChild(h("div", { class: "more-row" }, [
+        h("div", { class: "more-txt" }, [
+          h("p", { class: "more-es", lang: L.code }, [s[0] + " ", speakBtn(s[0], "inline")]),
+          h("p", { class: "more-en", text: s[1] })
+        ]),
+        btn
+      ]));
+    });
+    return box;
+  }
+
   // ---------- shell ----------
   function renderAll() {
     renderChips();
@@ -1272,7 +1325,7 @@ main { padding-block: 16px 48px; }
     prac.key = ""; dlg.sel = 0; dlg.shown = {};
     revealed = {}; cards.flipped = {}; cards.order = null; cards.shown = PAGE;
     loadSrs();
-    phrases = []; dlgs = []; lessons = [];
+    phrases = []; dlgs = []; lessons = []; more = {};
     loadLearned();
     renderLangs();
     $("subtitle").textContent = "Loading phrases…";
@@ -1280,7 +1333,8 @@ main { padding-block: 16px 48px; }
     Promise.all([
       getJson(L.base + "phrases.json").catch(function () { return null; }),
       getJson(L.base + "dialogues.json").catch(function () { return []; }),
-      getJson(L.base + "sounds.json").catch(function () { return []; })
+      getJson(L.base + "sounds.json").catch(function () { return []; }),
+      getJson(L.base + "more.json").catch(function () { return {}; })
     ]).then(function (r) {
       if (L.code !== mine) return;
       if (r[0] === null) {
@@ -1289,7 +1343,7 @@ main { padding-block: 16px 48px; }
         $("list").appendChild(h("div", { class: "empty", text: "The phrase file didn’t load. Check your connection and refresh." }));
         return;
       }
-      phrases = r[0]; dlgs = r[1] || []; lessons = r[2] || [];
+      phrases = r[0].concat(loadMine()); dlgs = r[1] || []; lessons = r[2] || []; more = r[3] || {};
       $("tab-dialogues").hidden = !dlgs.length;
       $("tab-sounds").hidden = !lessons.length;
       if ((state.tab === "sounds" && !lessons.length) || (state.tab === "dialogues" && !dlgs.length)) state.tab = "browse";
