@@ -1,6 +1,6 @@
 # Spanish Phrase Bank
 
-Backup copy. 305 phrases (193 from my own mistakes). Last updated 2026-12-08.
+Backup copy. 312 phrases (199 from my own mistakes). Last updated 2026-12-10.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Beach (18)
@@ -276,8 +276,16 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Stress is a-CA-bo. "Acabó" means "he finished". And it's "llegar a", not "llegar en".
   - Added 2026-11-22 — made this mistake 3 times (last 2026-11-27)
 
-## Everyday sayings (84)
+## Everyday sayings (86)
 
+- **Algún día lo voy a lograr.** — Someday I'm going to make it. 🌎 [bonus]
+  - _No ha sido fácil, pero algún día lo voy a lograr._
+  - Another motivational way to say "someday", like the phrase you asked about.
+  - Added 2026-12-10
+- **Te lo explico para que lo entiendas.** — I'll explain it to you so you understand. 🌎
+  - _Te mando la ubicación para que no te pierdas._
+  - After "para que" (so that) the verb goes in the subjunctive: entiendas, digan, pierdas.
+  - Added 2026-12-10
 - **¿Cómo lo dirías?** — How would you say it? 🌎 [bonus]
   - _Quieres pedir la cuenta. ¿Cómo lo dirías?_
   - You asked what this meant. 'Dirías' = you would say (decir in the conditional).
@@ -835,8 +843,17 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Bacano = cool / awesome. Parce = mate / bro.
   - Added 2026-11-22
 
-## Gym (9)
+## Gym (11)
 
+- **¿Para qué estás entrenando?** — What are you training for? 🌎 [bonus]
+  - _¿Para qué estás entrenando tanto? ¿Tienes una pelea?_
+  - Common at the gym. "Para qué" (with accent) = what for; "para que" = so that.
+  - Added 2026-12-10
+- **Entrenando para que un día me digan campeón.** — Training so that one day they'll call me champion. 🌎 [my mistake]
+  - _Sigo trabajando duro para que un día me digan jefe._
+  - I said: ~~para que en un día me digan~~
+  - "En un día" means "in (the space of) one day"; for "someday" just say "un día".
+  - Added 2026-12-10
 - **Hoy le metí full al gym.** — I went all in at the gym today. 🇨🇴 🇻🇪
   - _Hoy le metiste full al español._
   - "Meterle full a algo" = to go all in on something.
@@ -873,8 +890,16 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Esta semana no he comido mucho azúcar._
   - Added 2026-11-22
 
-## Meeting someone new (13)
+## Meeting someone new (15)
 
+- **¿Cómo te dicen tus amigos?** — What do your friends call you? 🌎 [bonus]
+  - _¿Y en tu casa cómo te dicen?_
+  - Natural way to ask someone's nickname.
+  - Added 2026-12-10
+- **A mí me dicen Josh, pero me llamo Joshua.** — People call me Josh, but my name is Joshua. 🌎 [bonus]
+  - _En el barrio le dicen "el Flaco"._
+  - "Me dicen" = people call me (a nickname), the same "decir" as in the phrase you asked about.
+  - Added 2026-12-10
 - **Bueno, fue un gusto. ¡Que le vaya muy bien!** — Well, it was a pleasure. All the best! (polite) 🌎 [bonus]
   - _Bueno, fue un gusto conocerlo. ¡Que le vaya muy bien!_
   - Natural way to end a chat with someone you just met.
@@ -928,8 +953,12 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Exigente = picky / demanding.
   - Added 2026-11-22
 
-## MMA (8)
+## MMA (9)
 
+- **Estoy entrenando para mi primera pelea.** — I'm training for my first fight. 🌎 [bonus]
+  - _Mi amigo está entrenando para una pelea en marzo._
+  - Useful for talking about MMA or jiu-jitsu comps.
+  - Added 2026-12-10
 - **¿A qué hora es la clase de jiu-jitsu?** — What time is the jiu-jitsu class? 🌎 [bonus]
   - _¿A qué hora es la clase de muay thai los sábados?_
   - You'll need this when you find a gym in Asunción.
