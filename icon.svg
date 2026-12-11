@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#0B7353"/>
-  <path d="M120 150h272a40 40 0 0 1 40 40v150a40 40 0 0 1-40 40H230l-78 62v-62h-32a40 40 0 0 1-40-40V190a40 40 0 0 1 40-40z" fill="#EEF3F0"/>
-  <text x="256" y="322" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="190" font-weight="700" fill="#0B7353">ñ</text>
-  <circle cx="392" cy="140" r="44" fill="#F2AE55"/>
+  <defs><radialGradient id="v" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#A3172F"/><stop offset=".6" stop-color="#6E0F22"/><stop offset="1" stop-color="#3A0716"/></radialGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#v)"/>
+  <rect x="22" y="22" width="468" height="468" rx="96" fill="none" stroke="#D4AF37" stroke-width="8"/>
+  <path d="M120 150h272a40 40 0 0 1 40 40v150a40 40 0 0 1-40 40H230l-78 62v-62h-32a40 40 0 0 1-40-40V190a40 40 0 0 1 40-40z" fill="#F3E3C3"/>
+  <text x="256" y="322" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="190" font-weight="700" fill="#6E0F22">ñ</text>
+  <circle cx="392" cy="140" r="44" fill="#D4AF37"/>
 </svg>
