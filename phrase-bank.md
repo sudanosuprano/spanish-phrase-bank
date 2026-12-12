@@ -1,6 +1,6 @@
 # Spanish Phrase Bank
 
-Backup copy. 312 phrases (199 from my own mistakes). Last updated 2026-12-10.
+Backup copy. 319 phrases (204 from my own mistakes). Last updated 2026-12-12.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Beach (18)
@@ -723,8 +723,28 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - I said: ~~voy a tomar para la cenar para toda de la familia~~
   - Added 2026-11-22 — made this mistake 2 times (last 2026-12-01)
 
-## Going out / friends (28)
+## Going out / friends (33)
 
+- **¿Y cómo te fue en la cita?** — So how did the date go? 🌎 [bonus]
+  - _¡Cuéntame! ¿Cómo te fue en la cita con Laura?_
+  - What your friends will ask you the next day.
+  - Added 2026-12-12
+- **¿A qué hora paso por ti?** — What time should I pick you up? 🌎 [bonus]
+  - _Listo, paso por ti a las ocho._
+  - What you'd ask once she says yes.
+  - Added 2026-12-12
+- **¿Qué tal si salimos el sábado?** — How about we go out on Saturday? 🌎 [bonus]
+  - _¿Qué tal si vamos a la playa mañana?_
+  - Easy, relaxed way to suggest a plan.
+  - Added 2026-12-12
+- **¿Te gustaría ir a cenar conmigo este fin de semana?** — Would you like to go to dinner with me this weekend? 🌎
+  - _Oye, ¿te gustaría ir a cenar conmigo esta noche?_
+  - Softer and a bit flirty. Adding 'este fin de semana' or 'esta noche' is very common in Colombia.
+  - Added 2026-12-12
+- **Quiero invitarte a cenar.** — I want to take you out for dinner (and I'm paying). 🌎
+  - _Ganaste el partido, así que quiero invitarte a cenar._
+  - 'Invitar' means you're paying, so this already says 'my treat'.
+  - Added 2026-12-12
 - **Bueno, te dejo. ¡Hablamos!** — Okay, I'll let you go. Talk soon! 🌎 [bonus]
   - _Bueno, te dejo que tengo que entrenar. ¡Hablamos!_
   - Common way to wrap up a chat or call with a friend.
@@ -1054,8 +1074,16 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - "Razón" is feminine: "la única razón". Tax benefits = "beneficios fiscales".
   - Added 2026-11-27
 
-## Restaurant (13)
+## Restaurant (15)
 
+- **Conozco un restaurante buenísimo cerca de aquí.** — I know a really good restaurant near here. 🌎 [bonus]
+  - _Mi primo conoce un restaurante buenísimo en el centro._
+  - Useful follow-up when you invite someone to dinner.
+  - Added 2026-12-12
+- **Esta vez invito yo.** — This time it's my treat. 🌎 [bonus]
+  - _No, no, guarda la plata, esta vez invito yo._
+  - The natural way to say you'll pay, using the same verb 'invitar'.
+  - Added 2026-12-12
 - **¿La propina está incluida?** — Is the tip included? 🌎 [bonus]
   - _Antes de pagar: ¿la propina está incluida?_
   - In Colombia the bill often asks if you accept a 10% 'servicio voluntario'.
