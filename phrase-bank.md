@@ -1,10 +1,22 @@
 # Spanish Phrase Bank
 
-Backup copy. 319 phrases (204 from my own mistakes). Last updated 2026-12-12.
+Backup copy. 330 phrases (211 from my own mistakes). Last updated 2026-12-14.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
-## Beach (18)
+## Beach (21)
 
+- **¿Viste cómo estaba el mar hoy? Estaba muy picado.** — Did you see the sea today? It was really rough. 🌎 [bonus]
+  - _No nos metimos porque el mar estaba muy picado._
+  - "Picado" = choppy / rough sea. Very common at the beach.
+  - Added 2026-12-14
+- **¿Llevamos algo de comer para el picnic?** — Shall we bring something to eat for the picnic? 🌎 [bonus]
+  - _Yo llevo las bebidas y tú llevas algo de comer._
+  - Common when planning a beach day.
+  - Added 2026-12-14
+- **¿Hacemos un picnic cerca de la playa?** — Shall we have a picnic near the beach? 🌎
+  - _El sábado hicimos un picnic en el parque con mis primos._
+  - "Hacer un picnic" = to have a picnic. Usually written without the accent in Latin America.
+  - Added 2026-12-14
 - **Hoy hay mucha corriente, mejor no nos metemos.** — There's a strong current today, better not go in. 🌎 [bonus]
   - _Ojo, que en esa playa hay mucha corriente._
   - Common beach warning.
@@ -276,8 +288,12 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Stress is a-CA-bo. "Acabó" means "he finished". And it's "llegar a", not "llegar en".
   - Added 2026-11-22 — made this mistake 3 times (last 2026-11-27)
 
-## Everyday sayings (86)
+## Everyday sayings (87)
 
+- **¿Cómo estuvo?** — How was it? 🌎
+  - _Volviste del concierto, ¿cómo estuvo?_
+  - Use it for an event or thing (a party, a trip, the food).
+  - Added 2026-12-14
 - **Algún día lo voy a lograr.** — Someday I'm going to make it. 🌎 [bonus]
   - _No ha sido fácil, pero algún día lo voy a lograr._
   - Another motivational way to say "someday", like the phrase you asked about.
@@ -723,8 +739,30 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - I said: ~~voy a tomar para la cenar para toda de la familia~~
   - Added 2026-11-22 — made this mistake 2 times (last 2026-12-01)
 
-## Going out / friends (33)
+## Going out / friends (38)
 
+- **Estuvo buenísimo, deberías haber venido.** — It was so good, you should have come. 🌎 [bonus]
+  - _La fiesta estuvo buenísima, ¿por qué no viniste?_
+  - Natural follow-up when someone asks how it was.
+  - Added 2026-12-14
+- **¿Nos vemos para cenar esta semana?** — Shall we meet up for dinner this week? 🌎 [instead of Spain/Mexico slang]
+  - _¿Nos vemos el viernes para tomar algo?_
+  - I said: ~~¿Quedamos para cenar algún día?~~
+  - "Quedar" (to meet up) is Spain Spanish. In South America say "nos vemos" or "¿cuadramos?" (Colombia). Naming a day sounds more confident than "algún día".
+  - Added 2026-12-14
+- **¿Quieres ir a cenar algún día?** — Do you want to go out for dinner sometime? 🌎 [instead of Spain/Mexico slang]
+  - _¿Quieres ir a tomar algo esta semana?_
+  - I said: ~~¿Te apetece ir a cenar algún día?~~
+  - "Te apetece" is Spain Spanish. In South America say "¿quieres…?" or "¿te gustaría…?" ("¿te provoca…?" in Colombia/Venezuela).
+  - Added 2026-12-14
+- **¡Estuvo bacano!** — It was awesome! 🇨🇴
+  - _El paseo a la finca estuvo bacano, deberías venir la próxima._
+  - Typical Colombian reply to "¿Cómo estuvo?".
+  - Added 2026-12-14
+- **¿Qué tal estuvo la fiesta?** — How was the party? 🌎
+  - _¿Qué tal estuvo el partido de ayer?_
+  - "¿Qué tal estuvo…?" is the casual version of "¿Cómo estuvo…?".
+  - Added 2026-12-14
 - **¿Y cómo te fue en la cita?** — So how did the date go? 🌎 [bonus]
   - _¡Cuéntame! ¿Cómo te fue en la cita con Laura?_
   - What your friends will ask you the next day.
@@ -1190,8 +1228,16 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - "Lock in" = "enfocarme full" (casual, Colombian).
   - Added 2026-11-27
 
-## Travel (19)
+## Travel (21)
 
+- **¿Y cómo les fue con el clima?** — And how was the weather for you guys? 🌎 [bonus]
+  - _¿Cómo les fue en el viaje a Cartagena?_
+  - "¿Cómo les fue…?" is the plural of "¿cómo te fue?". Great follow-up question.
+  - Added 2026-12-14
+- **Me contaron que el paseo estuvo increíble.** — They told me the trip was amazing. 🌎 [bonus]
+  - _Me contaron que se quedaron hasta el amanecer en la playa._
+  - "Me contaron que…" is how you pass on what you heard. "Paseo" = day trip / outing.
+  - Added 2026-12-14
 - **Si te da sueño, para un ratico y descansa.** — If you get sleepy, stop for a bit and rest. 🇨🇴
   - _Si te da hambre, para un ratico y come algo._
   - Added 2026-12-04
