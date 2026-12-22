@@ -1,6 +1,6 @@
 # Spanish Phrase Bank
 
-Backup copy. 330 phrases (211 from my own mistakes). Last updated 2026-12-14.
+Backup copy. 354 phrases (221 from my own mistakes). Last updated 2026-12-22.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Beach (21)
@@ -662,8 +662,96 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _¿Me escuchas? Se me cortó la llamada._
   - Added 2026-11-22
 
-## Food & cooking (17)
+## Food & cooking (41)
 
+- **Mi mamá repitió dos veces.** — My mum went back for more twice. 🌎 [bonus]
+  - _Estaba tan bueno que todos repitieron._
+  - "Repetir" at the table = to have seconds.
+  - Added 2026-12-21
+- **¿Cómo te quedó la pasta anoche?** — How did your pasta turn out last night? 🌎 [bonus]
+  - _La salsa me quedó un poco espesa, pero rica._
+  - The natural way to ask how something you made turned out.
+  - Added 2026-12-21
+- **No le eché verduras y nadie se dio cuenta.** — I didn't put veggies in it and nobody noticed. 🌎 [bonus]
+  - _Le eché ajo de más y todos se dieron cuenta._
+  - You cooked it without the veggies. Now you can tell the story.
+  - Added 2026-12-21
+- **¿Te sirvo un poco más?** — Can I serve you a bit more? 🌎 [bonus]
+  - _Mi abuela siempre me sirve de más._
+  - Common at the dinner table.
+  - Added 2026-12-21
+- **Se me quemó la cebolla, me toca empezar de nuevo.** — I burnt the onion, I have to start again. 🌎 [bonus]
+  - _Se le quemó el arroz por contestar una llamada._
+  - "Se me quemó" = it burnt on me, by accident. Same pattern as "se me olvidó".
+  - Added 2026-12-21
+- **¡Qué rico huele! ¿Qué estás cocinando?** — It smells so good! What are you cooking? 🌎 [bonus]
+  - _Entré a la casa y olía a ajo y cebolla._
+  - What your family says when they walk into the kitchen.
+  - Added 2026-12-21
+- **Sírvela con queso rallado por encima.** — Serve it with grated cheese on top. 🌎
+  - _Me gusta la sopa con cilantro por encima._
+  - Added 2026-12-21
+- **Usa carne magra en vez de la normal.** — Use lean meat instead of the regular one. 🌎
+  - _Fuimos en bus en vez de pagar un taxi._
+  - Added 2026-12-21
+- **Apaga el fuego y agrega el queso.** — Turn off the heat and add the cheese. 🌎
+  - _Agrega la sal al final, no al principio._
+  - Added 2026-12-21
+- **Échale un chorrito de aceite.** — Add a splash of oil. 🌎
+  - _Me gusta el café con un chorrito de leche._
+  - Added 2026-12-21
+- **Guarda una taza del agua antes de colar la pasta.** — Save a cup of the water before you drain the pasta. 🌎
+  - _Cuela la pasta con cuidado, que el agua está hirviendo._
+  - "Colarse" also means to cut in line or sneak in.
+  - Added 2026-12-21
+- **Mientras tanto, pon a hervir el agua.** — Meanwhile, put the water on to boil. 🌎
+  - _Tú haces la salsa y, mientras tanto, yo pongo la mesa._
+  - Added 2026-12-21
+- **Revuelve la salsa de vez en cuando.** — Stir the sauce now and then. 🌎
+  - _Nos vemos de vez en cuando, pero no mucho._
+  - Added 2026-12-21
+- **Pica la cebolla bien fina.** — Chop the onion really finely. 🌎
+  - _Yo pico el ajo y tú pelas las papas._
+  - Added 2026-12-21
+- **Baja el fuego y tapa la olla.** — Turn down the heat and cover the pot. 🌎
+  - _Tapa la olla para que hierva más rápido._
+  - Added 2026-12-21
+- **Sube el fuego y dora bien la carne.** — Turn up the heat and brown the meat well. 🌎
+  - _Primero dora el pollo y después agrega la salsa._
+  - Added 2026-12-21
+- **Hay que cocinar la salsa a fuego lento.** — You have to cook the sauce on low heat. 🌎
+  - _Déjala a fuego lento media hora._
+  - Added 2026-12-21
+- **Esta receta rinde para cinco personas.** — This recipe serves five people. 🌎
+  - _Hice bastante arroz, rinde para dos días._
+  - "Rendir" is how you say food "serves" or "goes far".
+  - Added 2026-12-21
+- **Quiero una receta con mucha proteína.** — I want a recipe with lots of protein. 🌎
+  - _Busco un desayuno con mucha proteína y poca azúcar._
+  - Added 2026-12-21
+- **¿Qué salsa vas a hacer?** — What sauce are you going to make? 🌎
+  - _¿Qué salsa le pusiste a la carne?_
+  - Added 2026-12-21
+- **¿Cuál te provoca más?** — Which one do you feel like more? 🇨🇴 🇻🇪 [instead of Spain/Mexico slang]
+  - _Hay pasta o pollo. ¿Cuál te provoca más?_
+  - I said: ~~¿Cuál te late más?~~
+  - Claude said "¿cuál te late más?" to you. "Me late" for liking something is Mexican. In Colombia and Venezuela say "te provoca". "¿Cuál te gusta más?" works everywhere.
+  - Added 2026-12-21
+- **Esta noche voy a hacer pasta para todos.** — Tonight I'm making pasta for everyone. 🌎 [my mistake]
+  - _Mi papá hizo pasta para todos el domingo._
+  - I said: ~~voy a cocinar un poco de rigatoni pasta~~
+  - "Rigatoni pasta" is English word order. In Spanish say just "rigatoni" or "pasta". "Hacer pasta" is also the most common way to say you're cooking it.
+  - Added 2026-12-21
+- **Dámela en inglés, por favor.** — Give it to me in English, please. 🌎 [my mistake]
+  - _La receta está buenísima. ¿Me la mandas en inglés?_
+  - I said: ~~Dame en inglés, por favor.~~
+  - You left out the "it". Recipe is "la receta", so it's "dámela". For something masculine, "dámelo".
+  - Added 2026-12-21
+- **Dame una receta para probar esta noche.** — Give me a recipe to try tonight. 🌎 [my mistake]
+  - _¿Tienes una receta fácil para probar el domingo?_
+  - I said: ~~Dame una receta que quiero probar esta noche.~~
+  - Yours sounds like "give me a recipe, because I want to try it" or a recipe you already have in mind. For "a recipe to try", use "para probar".
+  - Added 2026-12-21
 - **¿Te atreverías a probar hormigas culonas?** — Would you dare to try big-bottomed ants? 🇨🇴
   - _Yo no me atrevería a saltar en paracaídas._
   - Roasted ants, a snack from Santander, Colombia. They say they taste like peanuts.
