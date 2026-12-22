@@ -176,6 +176,10 @@ main { padding-block: 16px 48px; }
 .en.big { font-family: var(--display); font-weight: 600; font-size: 1.15rem; }
 .cover { margin-top: 8px; width: 100%; text-align: left; border: 1px dashed var(--accent); background: var(--accent-soft); color: var(--accent); border-radius: 10px; padding: 10px 12px; font-weight: 600; font-size: 0.9rem; }
 
+.ls-player { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 14px; text-align: center; }
+.ls-player p { margin: 0 0 10px; }
+.ls-player audio { width: 100%; }
+.ls-item[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
 /* Quizzes */
 .quiz-list { display: grid; gap: 10px; }
 .quiz-item { text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; display: grid; gap: 4px; }
@@ -322,6 +326,7 @@ header .theme-btn { border-radius: 3px; }
         <button id="tab-dialogues" role="tab" aria-selected="false">Dialogues</button>
         <button id="tab-sounds" role="tab" aria-selected="false" hidden>Sounds</button>
         <button id="tab-quizzes" role="tab" aria-selected="false" hidden>Quizzes</button>
+        <button id="tab-listen" role="tab" aria-selected="false" hidden>Listen</button>
       </div>
     </div>
     <div class="controls" id="controls">
@@ -386,6 +391,16 @@ header .theme-btn { border-radius: 3px; }
   <section id="view-dialogues" hidden>
     <div class="chips" id="dlg-chips" aria-label="Dialogue"></div>
     <div id="dlg"></div>
+  </section>
+
+  <section id="view-listen" hidden>
+    <p class="status">You hear the English, then a gap to say it, then the answer. Press play and lock your phone; it keeps going.</p>
+    <div class="ls-player">
+      <p class="qi-date" id="ls-now"></p>
+      <audio id="ls-audio" controls preload="metadata"></audio>
+      <div class="btns"><button class="btn" id="ls-back" type="button">Back 10 s</button><button class="btn" id="ls-fwd" type="button">Skip 10 s</button></div>
+    </div>
+    <div class="quiz-list" id="ls-list"></div>
   </section>
 
   <section id="view-quizzes" hidden>
@@ -1292,6 +1307,53 @@ header .theme-btn { border-radius: 3px; }
     return box;
   }
 
+  // ---------- listen (recorded MP3s, so they keep playing with the phone locked) ----------
+  var tracks = [], track = -1, audioAll = {}, lastSave = 0;
+  function posKey() { return "phrasebank.listen." + L.code; }
+  function savePos() { try { localStorage.setItem(posKey(), JSON.stringify({ i: track, t: $("ls-audio").currentTime })); } catch (e) {} }
+  function markTrack() {
+    var b = document.querySelectorAll("#ls-list .ls-item");
+    for (var i = 0; i < b.length; i++) b[i].setAttribute("aria-pressed", String(i === track));
+    $("ls-now").textContent = tracks[track] ? tracks[track].title : "";
+  }
+  function loadTrack(i, at, play) {
+    var a = $("ls-audio");
+    track = i; markTrack();
+    a.src = "audio/" + tracks[i].file;
+    if (at) a.addEventListener("loadedmetadata", function () { a.currentTime = at; }, { once: true });
+    if ("mediaSession" in navigator && window.MediaMetadata) {
+      navigator.mediaSession.metadata = new MediaMetadata({ title: tracks[i].title, artist: "English \u2192 " + L.name, album: "Phrase Bank", artwork: [{ src: "icon-512.png", sizes: "512x512", type: "image/png" }] });
+    }
+    if (play) a.play().catch(function () {});
+  }
+  function setTracks() {
+    $("ls-audio").pause();
+    tracks = audioAll[L.code] || []; track = -1;
+    $("tab-listen").hidden = !tracks.length;
+    var box = $("ls-list"); box.textContent = "";
+    tracks.forEach(function (t, i) {
+      box.appendChild(h("button", { class: "quiz-item ls-item", type: "button", "aria-pressed": "false", onclick: function () { loadTrack(i, 0, true); } }, [
+        h("span", { class: "qi-date", text: t.title }), h("span", { class: "qi-sum", text: t.phrases + " sentences \u00b7 " + t.minutes + " min" })
+      ]));
+    });
+    if (!tracks.length) return;
+    var p = null; try { p = JSON.parse(localStorage.getItem(posKey())); } catch (e) {}
+    if (p && tracks[p.i]) loadTrack(p.i, p.t, false); else loadTrack(0, 0, false);
+  }
+  (function () {
+    var a = $("ls-audio");
+    a.addEventListener("timeupdate", function () { if (!a.paused && Math.abs(a.currentTime - lastSave) > 5) { lastSave = a.currentTime; savePos(); } });
+    a.addEventListener("pause", function () { if (track >= 0 && a.currentTime > 0) savePos(); });
+    a.addEventListener("ended", function () { if (track + 1 < tracks.length) loadTrack(track + 1, 0, true); });
+    function skip(s) { a.currentTime = Math.max(0, Math.min(a.duration || 0, a.currentTime + s)); }
+    $("ls-back").addEventListener("click", function () { skip(-10); });
+    $("ls-fwd").addEventListener("click", function () { skip(10); });
+    if ("mediaSession" in navigator) [["play", function () { a.play(); }], ["pause", function () { a.pause(); }], ["seekbackward", function () { skip(-10); }], ["seekforward", function () { skip(10); }]]
+      .forEach(function (x) { try { navigator.mediaSession.setActionHandler(x[0], x[1]); } catch (e) {} });
+  })();
+  fetch("audio/list.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+    .then(function (all) { audioAll = all || {}; setTracks(); }).catch(function () {});
+
   // ---------- shell ----------
   function renderAll() {
     renderChips();
@@ -1300,19 +1362,21 @@ header .theme-btn { border-radius: 3px; }
     else if (state.tab === "cards") renderCards();
     else if (state.tab === "dialogues") renderDialogues();
     else if (state.tab === "quizzes") renderQuizzes();
+    else if (state.tab === "listen") markTrack();
     else renderSounds();
     var nL = phrases.filter(function (p) { return learned.has(p.id); }).length;
     $("subtitle").textContent = phrases.length + " phrases · " + nL + " learned · saved on this device";
   }
   function setTab(t) {
+    if (t !== "listen") $("ls-audio").pause();
     if (t !== "cards") stopListen();
     if (t === "sounds" && !lessons.length) t = "browse";
     state.tab = t;
-    ["browse", "cards", "practise", "dialogues", "sounds", "quizzes"].forEach(function (k) {
+    ["browse", "cards", "practise", "dialogues", "sounds", "quizzes", "listen"].forEach(function (k) {
       $("tab-" + k).setAttribute("aria-selected", String(t === k));
       $("view-" + k).hidden = t !== k;
     });
-    $("controls").hidden = t === "dialogues" || t === "sounds" || t === "quizzes";
+    $("controls").hidden = t === "dialogues" || t === "sounds" || t === "quizzes" || t === "listen";
     renderAll();
   }
   function setDir(d) {
@@ -1346,6 +1410,7 @@ header .theme-btn { border-radius: 3px; }
     revealed = {}; cards.flipped = {}; cards.order = null; cards.shown = PAGE;
     loadSrs();
     phrases = []; dlgs = []; lessons = []; more = {};
+    setTracks(); if (state.tab === "listen" && !tracks.length) state.tab = "browse";
     loadLearned();
     renderLangs();
     $("subtitle").textContent = "Loading phrases…";
@@ -1393,6 +1458,7 @@ header .theme-btn { border-radius: 3px; }
   $("tab-dialogues").addEventListener("click", function () { setTab("dialogues"); });
   $("tab-sounds").addEventListener("click", function () { setTab("sounds"); });
   $("tab-quizzes").addEventListener("click", function () { quizOpen = null; setTab("quizzes"); });
+  $("tab-listen").addEventListener("click", function () { setTab("listen"); });
   $("dir-es").addEventListener("click", function () { setDir("es"); });
   $("dir-en").addEventListener("click", function () { setDir("en"); });
   $("incl-learned").addEventListener("change", buildQueue);
