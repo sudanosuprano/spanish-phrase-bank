@@ -1,6 +1,6 @@
 # Italian Phrase Bank
 
-Backup copy. 210 phrases (67 from my own mistakes). Last updated 2026-12-07.
+Backup copy. 251 phrases (72 from my own mistakes). Last updated 2026-12-23.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (41)
@@ -199,7 +199,7 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Only with friends and people your age. With strangers, use Buongiorno / Buonasera.
   - Added 2026-11-28
 
-## Café (14)
+## Café (39)
 
 - **Grazie mille, a presto!** — Thanks a lot, see you soon! 🇮🇹
   - Say it: GRAHT-tsee-eh MEEL-leh, a PRES-to
@@ -268,6 +268,124 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Due caffè, per favore._
   - In Italy "un caffè" IS an espresso. No need to say espresso.
   - Added 2026-11-28
+- **Ieri ho mangiato un cannolo buonissimo.** — Yesterday I ate an amazing cannolo. 🇮🇹 [bonus]
+  - Say it: YEH-ree o man-JAH-to oon KAN-no-lo bwo-NEES-see-mo
+  - _Ieri ho mangiato una pizza buonissima._
+  - Your first past tense: "ho" + "mangiato".
+  - Added 2026-11-24
+- **Sono finiti i cannoli?** — Have the cannoli run out? 🇮🇹 [bonus]
+  - Say it: SO-no fee-NEE-tee ee KAN-no-lee
+  - _Sono finiti i cornetti? — Sì, mi dispiace._
+  - Common at a café late in the day.
+  - Added 2026-11-24
+- **Mi fai un cappuccino, per favore?** — Can you make me a cappuccino, please? 🇮🇹 [bonus]
+  - Say it: mee FY oon kap-poo-CHEE-no, pehr fa-VOH-reh
+  - _Ciao! Mi fai un caffè, per favore?_
+  - The casual way locals order. With an older stranger, say "Mi fa…".
+  - Added 2026-11-24
+- **Il cornetto è buonissimo!** — The cornetto is delicious! 🇮🇹
+  - Say it: eel kor-NET-to eh bwo-NEES-see-mo
+  - _Questo caffè è buonissimo!_
+  - Added 2026-11-24
+- **Il cannolo te lo do quando vai via, così resta croccante.** — I'll give you the cannolo when you leave, so it stays crunchy. 🇮🇹
+  - Say it: eel KAN-no-lo teh lo DOH KWAHN-do VY VEE-a, ko-ZEE RES-ta krok-KAHN-teh
+  - _Il pane è ancora croccante._
+  - Long one. Practise it in two halves, split at the comma.
+  - Added 2026-11-24
+- **Ecco qua, cappuccino e cornetto.** — Here you go, cappuccino and cornetto. 🇮🇹
+  - Say it: EK-ko KWAH, kap-poo-CHEE-no eh kor-NET-to
+  - _Ecco qua, due caffè._
+  - Added 2026-11-24
+- **Ti porto tutto al tavolo.** — I'll bring it all to your table. 🇮🇹
+  - Say it: tee POR-to TOOT-to al TAH-vo-lo
+  - _Ti porto il caffè al tavolo._
+  - Added 2026-11-24
+- **Siediti dove vuoi.** — Sit wherever you like. 🇮🇹
+  - Say it: SYEH-dee-tee DOH-veh VWOY
+  - _Entra e siediti dove vuoi!_
+  - Stress the start: SYEH-dee-tee.
+  - Added 2026-11-24
+- **Un cannolo da portare via, per favore.** — A cannolo to take away, please. 🇮🇹
+  - Say it: oon KAN-no-lo da por-TAH-reh VEE-a, pehr fa-VOH-reh
+  - _Due caffè da portare via, per favore._
+  - Learn the chunk: food + "da portare via".
+  - Added 2026-11-24
+- **Sono quindici dollari e cinquanta.** — That's fifteen dollars fifty. 🇮🇹
+  - Say it: SO-no KWEEN-dee-chee DOL-la-ree eh cheen-KWAHN-ta
+  - _Sono tre euro e cinquanta._
+  - Prices use "sono": "they are" fifteen fifty.
+  - Added 2026-11-24
+- **Il cannolo lo porto via, è per mio padre.** — The cannolo is to take away, it's for my dad. 🇮🇹
+  - Say it: eel KAN-no-lo lo POR-to VEE-a, eh pehr MEE-o PAH-dreh
+  - _Questo caffè è per mia madre._
+  - Say "mio padre", not "il mio padre". Close family doesn't take "il".
+  - Added 2026-11-24
+- **Il cornetto lo mangio qui.** — I'll eat the cornetto here. 🇮🇹
+  - Say it: eel kor-NET-to lo MAHN-jo KWEE
+  - _Il gelato lo mangio qui._
+  - Added 2026-11-24
+- **Mangi qui o porti via?** — Eating in or taking away? 🇮🇹
+  - Say it: MAHN-jee KWEE o POR-tee VEE-a
+  - _Ciao! Mangi qui o porti via?_
+  - You'll hear this in every café. Answer: "Mangio qui" or "Porto via".
+  - Added 2026-11-24
+- **Il cornetto te lo riscaldo?** — Want me to heat up the cornetto? 🇮🇹
+  - Say it: eel kor-NET-to teh lo ree-SKAHL-do
+  - _Il panino te lo riscaldo?_
+  - Added 2026-11-24
+- **Allora prendo un cornetto alla crema e un cannolo.** — Then I'll have a custard cornetto and a cannolo. 🇮🇹
+  - Say it: al-LOH-ra PREN-do oon kor-NET-to AL-la KREH-ma eh oon KAN-no-lo
+  - _Allora prendo una pizza._
+  - "Crema" is custard here, not cream. Cream is "panna".
+  - Added 2026-11-24
+- **Abbiamo sfogliatelle e cannoli siciliani.** — We have sfogliatelle and Sicilian cannoli. 🇮🇹
+  - Say it: ab-BYAH-mo sfol-lya-TEL-leh eh KAN-no-lee see-chee-LYAH-nee
+  - _Avete i cannoli siciliani?_
+  - Sfogliatella = a crisp, layered pastry from Naples. Cannoli is already plural: one is "un cannolo".
+  - Added 2026-11-24
+- **Oggi abbiamo cornetti appena sfornati.** — Today we have fresh-baked cornetti. 🇮🇹
+  - Say it: OJ-jee ab-BYAH-mo kor-NET-tee ap-PEH-na sfor-NAH-tee
+  - _Il pane è appena sfornato._
+  - "Cornetto" is the word in Rome and the south. In the north it's usually "brioche".
+  - Added 2026-11-24
+- **Cosa mi consigli tra i dolci?** — What do you recommend from the pastries? 🇮🇹
+  - Say it: KO-za mee kon-SEEL-lyee tra ee DOL-chee
+  - _Cosa mi consigli tra i panini?_
+  - "Consigli" is casual. "Consiglia" is polite, for strangers.
+  - Added 2026-11-24
+- **Qualcos'altro?** — Anything else? 🇮🇹
+  - Say it: kwal-ko-ZAHL-tro
+  - _Ecco il caffè. Qualcos'altro?_
+  - To say no: "No, basta così, grazie."
+  - Added 2026-11-24
+- **Lo preferisco forte.** — I like it strong. 🇮🇹
+  - Say it: lo preh-feh-REE-sko FOR-teh
+  - _Il caffè? Lo preferisco forte._
+  - Added 2026-11-24
+- **Si può fare con due shot?** — Can you do it with a double shot? 🇮🇹
+  - Say it: see PWOH FAH-reh kon DOO-eh SHOT
+  - _Si può fare senza zucchero?_
+  - "Shot" is fine in Australia. In Italy, say "doppio" (double).
+  - Added 2026-11-24
+- **Piccolo, latte normale.** — Small, regular milk. 🇮🇹
+  - Say it: PEEK-ko-lo, LAHT-teh nor-MAH-leh
+  - _Grande, latte normale, grazie._
+  - "Latte" means milk. In Italy, ask for "un latte" and you get a glass of milk.
+  - Added 2026-11-24
+- **Piccolo o grande?** — Small or large? 🇮🇹
+  - Say it: PEEK-ko-lo o GRAHN-deh
+  - _Il cappuccino, piccolo o grande?_
+  - Added 2026-11-24
+- **Posso avere un cappuccino, per favore?** — Can I have a cappuccino, please? 🇮🇹
+  - Say it: POS-so a-VEH-reh oon kap-poo-CHEE-no, pehr fa-VOH-reh
+  - _Posso avere un tè, per favore?_
+  - Fine and polite. Italians say "Vorrei…" or "Mi fai…" more often.
+  - Added 2026-11-24
+- **Uè, buongiorno! Cosa ti preparo?** — Hey, good morning! What can I get you? 🇮🇹
+  - Say it: WEH, bwon-JOR-no! KO-za tee preh-PAH-ro
+  - _Uè, Marco! Cosa ti preparo oggi?_
+  - "Uè" is a casual southern "hey!", from Naples down to Calabria.
+  - Added 2026-11-24
 
 ## Directions (8)
 
@@ -310,7 +428,7 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Scusi = polite (strangers). Scusa = friends.
   - Added 2026-11-28
 
-## Everyday sayings (21)
+## Everyday sayings (26)
 
 - **Riposati bene.** — Get some good rest. 🇮🇹
   - Say it: ree-POH-za-tee BEH-neh
@@ -406,15 +524,51 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Say it: an-DYAH-mo
   - _Dai, andiamo, è tardi!_
   - Added 2026-11-28
+- **Fatto. Grazie mille!** — Done. Thanks so much! 🇮🇹
+  - Say it: FAHT-to. GRAHT-tsee-eh MEEL-leh
+  - _Hai pagato? — Sì, fatto!_
+  - Added 2026-11-24
+- **Davvero? Che bello!** — Really? That's great! 🇮🇹
+  - Say it: dav-VEH-ro? keh BEL-lo
+  - _Vai in Italia? Davvero? Che bello!_
+  - Added 2026-11-24
+- **Bravo figlio!** — Good son! 🇮🇹
+  - Say it: BRAH-vo FEEL-lyo
+  - _Aiuti tua madre? Bravo figlio!_
+  - Added 2026-11-24
+- **Mamma mia, che bontà!** — Wow, how delicious! 🇮🇹
+  - Say it: MAHM-ma MEE-a, keh bon-TAH
+  - _Che bontà questa pasta!_
+  - Stress the last syllable: bon-TAH.
+  - Added 2026-11-24
+- **Nessun problema.** — No problem. 🇮🇹
+  - Say it: nes-SOON pro-BLEH-ma
+  - _Arrivi tardi? Nessun problema._
+  - Same idea as "Non c'è problema".
+  - Added 2026-11-24
 
-## Food & cooking (1)
+## Food & cooking (4)
 
 - **Mi piace cucinare piatti sani con tante proteine.** — I like cooking healthy dishes with lots of protein. 🇮🇹
   - Say it: mee PYAH-cheh koo-chee-NA-reh PYAT-tee SA-nee kon TAN-teh pro-teh-EE-neh
   - _Mi piace mangiare sano._
   - Added 2026-12-01
+- **A mio padre è piaciuto tantissimo.** — My dad loved it. 🇮🇹 [bonus]
+  - Say it: a MEE-o PAH-dreh eh pya-CHOO-to tan-TEES-see-mo
+  - _Il cannolo? A mio padre è piaciuto tantissimo!_
+  - What to tell the barista next time. It follows on from the cannolo for your dad.
+  - Added 2026-11-24
+- **L'hai fatto tu?** — Did you make it yourself? 🇮🇹 [bonus]
+  - Say it: LY FAHT-to TOO
+  - _Che buono questo dolce! L'hai fatto tu?_
+  - A nice compliment when someone gives you food.
+  - Added 2026-11-24
+- **La ricotta l'abbiamo fatta stamattina.** — We made the ricotta this morning. 🇮🇹
+  - Say it: la ree-KOT-ta lab-BYAH-mo FAHT-ta sta-mat-TEE-na
+  - _La torta l'abbiamo fatta ieri._
+  - Added 2026-11-24
 
-## Going out / friends (22)
+## Going out / friends (23)
 
 - **Ciao ragazzi, a domani!** — Bye guys, see you tomorrow! 🇮🇹 [bonus]
   - Say it: CHOW ra-GAHT-tsee, a do-MAH-nee
@@ -524,6 +678,11 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Ciao compà, come va?_
   - Southern Italian slang (Sicily, Calabria), short for compare. Use only with mates.
   - Added 2026-11-29
+- **Ciao, bello! Statti bene!** — Bye, mate! Take care! 🇮🇹
+  - Say it: CHOW, BEL-lo! STAHT-tee BEH-neh
+  - _Ci vediamo, statti bene!_
+  - Southern and warm. In the north you'd hear "Buona giornata". "Bello" is like "mate", said to a guy.
+  - Added 2026-11-24
 
 ## Gym (20)
 
@@ -622,7 +781,7 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Mi piace molto il calcio._
   - Added 2026-11-30
 
-## Meeting someone new (23)
+## Meeting someone new (27)
 
 - **Ho due amici italiani.** — I have two Italian friends. 🇮🇹 [my mistake]
   - Say it: oh DOO-eh a-MEE-chee ee-ta-LYAH-nee
@@ -731,8 +890,27 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Ciao! Come ti chiami?_
   - "chi" is a hard K sound: KYAH-mee, never "chee".
   - Added 2026-11-28
+- **E parli bene, eh!** — And you speak well! 🇮🇹
+  - Say it: eh PAR-lee BEH-neh, EH
+  - _Parli bene l'italiano!_
+  - Added 2026-11-24
+- **Siamo quasi paesani!** — We're practically from the same place! 🇮🇹
+  - Say it: SYAH-mo KWAH-zee pa-eh-ZAH-nee
+  - _Sei siciliano? Siamo paesani!_
+  - Paesani = people from the same area. Southern Italians overseas say it a lot.
+  - Added 2026-11-24
+- **Io sono calabrese, di un paesino vicino a Lamezia.** — I'm Calabrian, from a little town near Lamezia. 🇮🇹
+  - Say it: EE-o SO-no ka-la-BREH-zeh, dee oon pa-eh-ZEE-no vee-CHEE-no a la-MEH-tsya
+  - _Mio nonno era di un paesino vicino a Catania._
+  - The chat dropped the "a" (casual). Standard Italian is "vicino a".
+  - Added 2026-11-24
+- **Hai un accento! Ma di dove sei?** — You've got an accent! So where are you from? 🇮🇹
+  - Say it: AH-ee oon at-CHEN-to! ma dee DOH-veh SAY
+  - _Che bell'accento! Di dove sei?_
+  - People will ask you this all the time.
+  - Added 2026-11-24
 
-## Restaurant (22)
+## Restaurant (23)
 
 - **Arrivederci, buona serata!** — Goodbye, have a good evening! (polite) 🇮🇹 [bonus]
   - Say it: ar-ree-veh-DER-chee, BWO-na seh-RAH-ta
@@ -836,13 +1014,27 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Say it: oon TAH-vo-lo pehr DOO-eh
   - _Buonasera, un tavolo per quattro?_
   - Added 2026-11-28
+- **Ottima scelta.** — Great choice. 🇮🇹
+  - Say it: OT-tee-ma SHEL-ta
+  - _La carbonara? Ottima scelta!_
+  - "Sce" sounds like "she".
+  - Added 2026-11-24
 
-## Shopping (1)
+## Shopping (3)
 
 - **Quanto costa?** — How much does it cost? 🇮🇹
   - Say it: KWAN-to KOS-ta
   - _Quanto costa questa maglietta?_
   - Added 2026-12-01
+- **Certo, appoggia pure qua.** — Sure, just tap here. 🇮🇹
+  - Say it: CHEHR-to, ap-POJ-ja POO-reh KWAH
+  - _Appoggia pure la borsa qua._
+  - "Appoggiare" is to rest something on a surface. At the till it means tap your card.
+  - Added 2026-11-24
+- **Posso pagare con la carta?** — Can I pay by card? 🇮🇹
+  - Say it: POS-so pa-GAH-reh kon la KAR-ta
+  - _Scusi, posso pagare con la carta?_
+  - Added 2026-11-24
 
 ## Trading (2)
 
