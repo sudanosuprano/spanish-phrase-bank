@@ -1,10 +1,20 @@
 # Italian Phrase Bank
 
-Backup copy. 251 phrases (72 from my own mistakes). Last updated 2026-12-23.
+Backup copy. 279 phrases (81 from my own mistakes). Last updated 2026-12-24.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
-## Basics (41)
+## Basics (43)
 
+- **A domani!** — See you tomorrow! 🇮🇹
+  - Say it: a do-MAH-nee
+  - _Buonanotte, a domani!_
+  - The short version, like "hasta mañana".
+  - Added 2026-12-23
+- **D'accordo.** — Agreed. / OK. 🇮🇹
+  - Say it: dak-KOR-do
+  - _D'accordo, facciamo così._
+  - Like "de acuerdo" in Spanish.
+  - Added 2026-12-23
 - **Buonasera a tutti!** — Good evening, everyone! 🇮🇹 [bonus]
   - Say it: bwo-na-SEH-ra a TOOT-tee
   - _Buonasera a tutti, benvenuti!_
@@ -568,8 +578,113 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _La torta l'abbiamo fatta ieri._
   - Added 2026-11-24
 
-## Going out / friends (23)
+## Going out / friends (44)
 
+- **Mi ha detto che viene domani.** — He/She told me he/she's coming tomorrow. 🇮🇹 [bonus]
+  - Say it: mee AH DET-to keh VYEH-neh do-MAH-nee
+  - _Marco mi ha detto che viene stasera._
+  - For passing on what someone said.
+  - Added 2026-12-23
+- **A che ora ci vediamo?** — What time are we meeting? 🇮🇹 [bonus]
+  - Say it: a keh OH-ra chee veh-DYAH-mo
+  - _Allora, a che ora ci vediamo domani?_
+  - The next question once you've agreed on a plan.
+  - Added 2026-12-23
+- **Mi dispiace, domani non posso.** — Sorry, I can't tomorrow. 🇮🇹 [bonus]
+  - Say it: mee dee-SPYAH-cheh, do-MAH-nee non POS-so
+  - _Mi dispiace, stasera non posso._
+  - The other half of "posso venire": how to say no.
+  - Added 2026-12-23
+- **Vuoi venire anche tu?** — Do you want to come too? 🇮🇹 [bonus]
+  - Say it: VWOY veh-NEE-reh AN-keh TOO
+  - _Andiamo a mangiare una pizza. Vuoi venire anche tu?_
+  - Uses "venire", your new word, to invite someone.
+  - Added 2026-12-23
+- **Sono andato al mare con gli amici.** — I went to the beach with my friends. 🇮🇹 [bonus]
+  - Say it: SO-no an-DAH-to al MAH-reh kon lyee a-MEE-chee
+  - _Sabato sono andato al mare con mia sorella._
+  - An answer to "Che hai fatto?". "To go" uses "sono" in the past, not "ho".
+  - Added 2026-12-23
+- **Cosa hai fatto ieri sera?** — What did you do last night? 🇮🇹 [bonus]
+  - Say it: KO-za AI FAHT-to YEH-ree SEH-ra
+  - _Sei stanco! Cosa hai fatto ieri sera?_
+  - The same question, moved to last night.
+  - Added 2026-12-23
+- **Com'è andata oggi?** — How did it go today? 🇮🇹 [bonus]
+  - Say it: ko-MEH an-DAH-ta OJ-jee
+  - _Ciao! Com'è andata oggi al lavoro?_
+  - The natural follow-up when a friend had something on.
+  - Added 2026-12-23
+- **Dai, ci vediamo domani!** — Alright, see you tomorrow! (between friends) 🇮🇹
+  - Say it: DAI, chee veh-DYAH-mo do-MAH-nee
+  - _È tardi. Dai, ci vediamo domani!_
+  - "Dai" sounds like "die". On its own it's closer to "come on!".
+  - Added 2026-12-23
+- **Va bene, ci vediamo domani!** — OK, see you tomorrow! 🇮🇹
+  - Say it: va BEH-neh, chee veh-DYAH-mo do-MAH-nee
+  - _Alle nove? Va bene, ci vediamo domani!_
+  - This is your "dale, nos vemos mañana". "Ti vedo domani" is the word-for-word version, but Italians almost always say "ci vediamo".
+  - Added 2026-12-23
+- **Vengo da te domani.** — I'm coming to your place tomorrow. 🇮🇹
+  - Say it: VEN-go da TEH do-MAH-nee
+  - _Vengo da te alle otto, va bene?_
+  - Spanish says "voy a tu casa", but Italian uses "vengo" (I come) when you go to where the other person is.
+  - Added 2026-12-23
+- **Domani non lavoro, quindi posso venire.** — I'm not working tomorrow, so I can come. 🇮🇹
+  - Say it: do-MAH-nee non la-VOH-ro, KWEEN-dee POS-so veh-NEE-reh
+  - _Ho la macchina, quindi posso venire._
+  - "Quindi" is a clearer "so / therefore" than "allora".
+  - Added 2026-12-23
+- **Domani non lavoro, allora posso venire.** — I'm not working tomorrow, so I can come. 🇮🇹 [my mistake]
+  - Say it: do-MAH-nee non la-VOH-ro, al-LOH-ra POS-so veh-NEE-reh
+  - _Oggi sono libero, allora posso venire._
+  - I said: ~~Non lavoro domani. Allora, I can come tomorrow.~~
+  - You switched to English for "I can come". It's "posso venire", very close to "puedo venir".
+  - Added 2026-12-23
+- **Allora, posso venire domani.** — So, I can come tomorrow. 🇮🇹
+  - Say it: al-LOH-ra, POS-so veh-NEE-reh do-MAH-nee
+  - _Ho finito tutto. Allora, posso venire domani._
+  - Hold the double s in "posso".
+  - Added 2026-12-23
+- **E tu, che hai fatto oggi?** — And you, what did you do today? 🇮🇹
+  - Say it: eh TOO, keh AI FAHT-to OJ-jee
+  - _Io ho lavorato. E tu, che hai fatto oggi?_
+  - Claude asked you this and you never answered it. Use it to throw the question back.
+  - Added 2026-12-23
+- **Domani non faccio niente.** — Tomorrow I'm not doing anything. 🇮🇹
+  - Say it: do-MAH-nee non FAHT-cho NYEN-teh
+  - _Sono stanco, domani non faccio niente._
+  - "Non" and "niente" go together, like "no hago nada" in Spanish.
+  - Added 2026-12-23
+- **Cosa fai domani?** — What are you doing tomorrow? 🇮🇹
+  - Say it: KO-za FY do-MAH-nee
+  - _Cosa fai domani sera?_
+  - Added 2026-12-23
+- **Che fai domani?** — What are you doing tomorrow? (casual) 🇮🇹
+  - Say it: keh FY do-MAH-nee
+  - _Che fai domani? Andiamo al mare?_
+  - Italian uses the present tense for near plans, just like "¿qué haces mañana?".
+  - Added 2026-12-23
+- **Cosa hai fatto oggi?** — What did you do today? 🇮🇹
+  - Say it: KO-za AI FAHT-to OJ-jee
+  - _Cosa hai fatto oggi al lavoro?_
+  - Same meaning as "Che hai fatto oggi?".
+  - Added 2026-12-23
+- **Che hai fatto oggi?** — What did you do today? (casual) 🇮🇹
+  - Say it: keh AI FAHT-to OJ-jee
+  - _Ciao amore, che hai fatto oggi?_
+  - The h in "hai" is silent, so it sounds like "eye". Hold the double t in "fatto". It's built like "has hecho" in Spanish.
+  - Added 2026-12-23
+- **Cosa fai oggi?** — What are you doing today? 🇮🇹
+  - Say it: KO-za FY OJ-jee
+  - _Cosa fai oggi dopo il lavoro?_
+  - Same meaning as "Che fai oggi?" and just as common.
+  - Added 2026-12-23
+- **Che fai oggi?** — What are you doing today? (casual) 🇮🇹
+  - Say it: keh FY OJ-jee
+  - _Ciao Marco, che fai oggi? Sei libero?_
+  - You had this one right. "Che" sounds like "keh".
+  - Added 2026-12-23
 - **Ciao ragazzi, a domani!** — Bye guys, see you tomorrow! 🇮🇹 [bonus]
   - Say it: CHOW ra-GAHT-tsee, a do-MAH-nee
   - _Ciao ragazzi, a domani in palestra!_
@@ -684,8 +799,12 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Southern and warm. In the north you'd hear "Buona giornata". "Bello" is like "mate", said to a guy.
   - Added 2026-11-24
 
-## Gym (20)
+## Gym (21)
 
+- **Domani vado in palestra.** — Tomorrow I'm going to the gym. 🇮🇹
+  - Say it: do-MAH-nee VAH-do een pa-LES-tra
+  - _Domani vado in palestra con mio fratello._
+  - Added 2026-12-23
 - **Che cintura sei?** — What belt are you? 🇮🇹 [bonus]
   - Say it: keh cheen-TOO-ra SEH-ee
   - _Sono cintura blu._
@@ -1140,8 +1259,28 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Mi piace + verb, no il and no di.
   - Added 2026-11-30
 
-## Work (18)
+## Work (22)
 
+- **Hai lavorato oggi?** — Did you work today? 🇮🇹 [bonus]
+  - Say it: AI la-vo-RAH-to OJ-jee
+  - _Hai lavorato oggi o sei rimasto a casa?_
+  - Same pattern as "hai fatto": "hai" plus the past word.
+  - Added 2026-12-23
+- **Domani non lavoro.** — Tomorrow I'm not working. 🇮🇹
+  - Say it: do-MAH-nee non la-VOH-ro
+  - _Che bello, domani non lavoro!_
+  - Same meaning, but the stress is on "tomorrow".
+  - Added 2026-12-23
+- **Non lavoro domani.** — I'm not working tomorrow. 🇮🇹
+  - Say it: non la-VOH-ro do-MAH-nee
+  - _Stasera esco, non lavoro domani._
+  - You said this one correctly on your own.
+  - Added 2026-12-23
+- **Oggi ho lavorato.** — Today I worked. 🇮🇹
+  - Say it: OJ-jee oh la-vo-RAH-to
+  - _Oggi ho lavorato fino alle sei._
+  - "Ho" sounds like "oh": the h is silent.
+  - Added 2026-12-23
 - **A che ora finisci?** — What time do you finish? 🇮🇹 [bonus]
   - Say it: a keh OH-ra fee-NEE-shee
   - _A che ora finisci stasera?_
