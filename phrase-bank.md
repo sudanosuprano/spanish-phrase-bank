@@ -1,6 +1,6 @@
 # Spanish Phrase Bank
 
-Backup copy. 354 phrases (221 from my own mistakes). Last updated 2026-12-22.
+Backup copy. 375 phrases (229 from my own mistakes). Last updated 2026-12-25.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Beach (21)
@@ -95,8 +95,12 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Estoy en la casa descansando un rato._
   - Added 2026-11-30
 
-## Café (35)
+## Café (36)
 
+- **Me muero por un café.** — I'm dying for a coffee. 🌎
+  - _Dormí cuatro horas, me muero por un tinto._
+  - "Morirse por" works for anything you badly want: food, a beer, a holiday.
+  - Added 2026-12-24
 - **¿Cuánto te debo?** — How much do I owe you? 🌎
   - _Gracias por el tinto. ¿Cuánto te debo?_
   - Added 2026-12-08
@@ -288,8 +292,27 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Stress is a-CA-bo. "Acabó" means "he finished". And it's "llegar a", not "llegar en".
   - Added 2026-11-22 — made this mistake 3 times (last 2026-11-27)
 
-## Everyday sayings (87)
+## Everyday sayings (92)
 
+- **Te quiero con toda el alma.** — I love you with all my heart (literally: soul). 🌎
+  - _Extraño a mi abuelo con toda el alma._
+  - "Alma" = soul. Fine for family as well as a partner.
+  - Added 2026-12-24
+- **No seas tonto.** — Don't be silly. 🌎
+  - _No seas tonto, claro que te van a llamar._
+  - Added 2026-12-24
+- **Es un tipo honesto, siempre dice la verdad.** — He's an honest guy, he always tells the truth. 🌎
+  - _Confío en mi jefe porque es honesto conmigo._
+  - Your song uses "derecho" for honest, which is common in Mexico. "Honesto" is the safe word everywhere.
+  - Added 2026-12-24
+- **Si tuviera tiempo, podría ayudarte.** — If I had time, I could help you. 🌎
+  - _Si tuviera carro, podría pasar por ti._
+  - The pattern is "si tuviera" (if I had) + "podría" (I could).
+  - Added 2026-12-24
+- **Si supieras la verdad, no dirías eso.** — If you knew the truth, you wouldn't say that. 🌎
+  - _Si supieras lo que pasó anoche, no lo creerías._
+  - "Si supieras" = if you knew. Use it for things that aren't true right now, then add would: "dirías", "podrías".
+  - Added 2026-12-24
 - **¿Cómo estuvo?** — How was it? 🌎
   - _Volviste del concierto, ¿cómo estuvo?_
   - Use it for an event or thing (a party, a trip, the food).
@@ -827,8 +850,24 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - I said: ~~voy a tomar para la cenar para toda de la familia~~
   - Added 2026-11-22 — made this mistake 2 times (last 2026-12-01)
 
-## Going out / friends (38)
+## Going out / friends (42)
 
+- **¿Supiste que volvió con su ex?** — Did you hear she got back with her ex? 🌎 [bonus]
+  - _¿Supiste que Camila se va a casar?_
+  - "¿Supiste que...?" = did you hear that...? Great for gossip. It can mean he or she.
+  - Added 2026-12-24
+- **Estoy aburrido, ¿hacemos algo?** — I'm bored, shall we do something? 🌎
+  - _Los niños están aburridos porque no hay internet._
+  - "Estar aburrido" = to be bored. Careful: "soy aburrido" means you're a boring person.
+  - Added 2026-12-24
+- **La fiesta fue muy aburrida.** — The party was really boring. 🌎
+  - _El primer libro es aburrido, pero el segundo es buenísimo._
+  - "Ser aburrido" = to be boring.
+  - Added 2026-12-24
+- **No me falles.** — Don't let me down. 🌎
+  - _Cuento contigo para el sábado, no me falles._
+  - "Fallarle a alguien" = to let someone down.
+  - Added 2026-12-24
 - **Estuvo buenísimo, deberías haber venido.** — It was so good, you should have come. 🌎 [bonus]
   - _La fiesta estuvo buenísima, ¿por qué no viniste?_
   - Natural follow-up when someone asks how it was.
@@ -1036,8 +1075,24 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Esta semana no he comido mucho azúcar._
   - Added 2026-11-22
 
-## Meeting someone new (15)
+## Meeting someone new (19)
 
+- **Me gusta mucho, pero ya tiene novio.** — I really like her, but she already has a boyfriend. 🌎 [bonus]
+  - _La invité a salir y me dijo que ya tenía novio._
+  - The song's story in one line.
+  - Added 2026-12-24
+- **No me la puedo sacar de la cabeza.** — I can't get her (or it) out of my head. 🌎 [bonus]
+  - _La conocí el viernes y no me la puedo sacar de la cabeza._
+  - Part of the song's story. Works for a girl or a song; say "no me lo puedo" for a guy.
+  - Added 2026-12-24
+- **Al principio parece frío, pero es buena gente.** — He seems cold at first, but he's a good guy. 🌎
+  - _Mi suegra fue muy fría conmigo la primera vez._
+  - "Frío" also describes a person who isn't warm.
+  - Added 2026-12-24
+- **Anoche soñé contigo.** — I dreamed about you last night. 🌎
+  - _Mi hermana soñó con un perro que hablaba._
+  - In Spanish you dream WITH someone: "soñar con", not "soñar de" or "soñar sobre".
+  - Added 2026-12-24
 - **¿Cómo te dicen tus amigos?** — What do your friends call you? 🌎 [bonus]
   - _¿Y en tu casa cómo te dicen?_
   - Natural way to ask someone's nickname.
@@ -1200,6 +1255,29 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - "Razón" is feminine: "la única razón". Tax benefits = "beneficios fiscales".
   - Added 2026-11-27
 
+## Music (5)
+
+- **Me gusta el ritmo, pero no entendí la letra.** — I like the rhythm, but I didn't understand the lyrics. 🌎 [bonus]
+  - _Busqué la letra en internet y es muy triste._
+  - "La letra" = the lyrics, always singular.
+  - Added 2026-12-24
+- **¿Quién canta esta canción?** — Who sings this song? 🌎 [bonus]
+  - _¿Sabes quién canta la que sonó recién?_
+  - Useful in any bar or taxi.
+  - Added 2026-12-24
+- **Se me pegó esta canción.** — This song is stuck in my head. 🌎 [bonus]
+  - _Se me pegó la canción del comercial, ¡qué fastidio!_
+  - Literally: this song stuck to me.
+  - Added 2026-12-24
+- **¿Me traduces toda la canción?** — Can you translate the whole song for me? 🌎 [bonus]
+  - _¿Me traduces este mensaje? No entiendo nada._
+  - You asked Claude for this in English.
+  - Added 2026-12-24
+- **Oye, ¿qué estás escuchando?** — Hey, what are you listening to? 🌎
+  - _Oye, baja un poco la música, por favor._
+  - "Oye" = hey / listen, to get a friend's attention.
+  - Added 2026-12-24
+
 ## Restaurant (15)
 
 - **Conozco un restaurante buenísimo cerca de aquí.** — I know a really good restaurant near here. 🌎 [bonus]
@@ -1262,8 +1340,12 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - "Ser una nota" = to be great / awesome.
   - Added 2026-11-22
 
-## Shopping (4)
+## Shopping (5)
 
+- **Ese estilo no te va.** — That style doesn't suit you. 🌎
+  - _El papel de malo no le va a ese actor._
+  - "No te va" = it doesn't suit you. For how clothes fit or look, "no te queda bien" is more common.
+  - Added 2026-12-24
 - **Acerca la tarjeta al datáfono.** — Tap your card on the card machine. 🇨🇴
   - _El datáfono no sirve, ¿tienes efectivo?_
   - "Datáfono" is the Colombian word for the card machine.
@@ -1316,8 +1398,12 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - "Lock in" = "enfocarme full" (casual, Colombian).
   - Added 2026-11-27
 
-## Travel (21)
+## Travel (22)
 
+- **Si tuviera más plata, viajaría por toda Sudamérica.** — If I had more money, I'd travel all over South America. 🌎 [bonus]
+  - _Si tuviera más plata, mi mamá dejaría de trabajar._
+  - Claude asked you to finish "Si tuviera más dinero..." and you skipped it. "Plata" is the everyday word for money in South America.
+  - Added 2026-12-24
 - **¿Y cómo les fue con el clima?** — And how was the weather for you guys? 🌎 [bonus]
   - _¿Cómo les fue en el viaje a Cartagena?_
   - "¿Cómo les fue…?" is the plural of "¿cómo te fue?". Great follow-up question.
