@@ -1,6 +1,6 @@
 # Fijian Phrase Bank
 
-Backup copy. 69 phrases (10 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 71 phrases (10 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (27)
@@ -155,8 +155,18 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Word for word: "small house". "Turaga" on the door is men, "marama" is women.
   - Added 2026-12-26
 
-## Everyday sayings (9)
+## Everyday sayings (11)
 
+- **Sa oti.** — I'm finished. / It's finished. 🇫🇯
+  - Say it: sah OH-tee
+  - _Io, sa oti. Vinaka._
+  - The reply to "Iko sa oti?" Word for word it's just "finished", with no "I" in it.
+  - Added 2026-12-26
+- **Iko sa oti?** — Are you finished? 🇫🇯
+  - Say it: EE-koh sah OH-tee?
+  - _Bula! Iko sa oti?_
+  - "Iko" is the casual "you", so use it with mates. The reply is "Sa oti." You may hear "oti" as "OH-chee".
+  - Added 2026-12-26
 - **Vakanuinui vinaka ena siga nikua.** — Best wishes for today. 🇫🇯
   - Say it: vah-kah-noo-ee-NOO-ee vee-NAH-kah EH-nah SING-ah nee-KOO-ah
   - _Vakanuinui vinaka ena siga nikua. Moce!_
