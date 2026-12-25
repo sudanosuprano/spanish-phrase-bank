@@ -1,0 +1,14 @@
+[
+{"id":"c-th","title":"C = \"th\"","rule":"C is always the TH in \"this\". It's never K, S or CH.","tip":"This is the one that gives tourists away. Moce is MOH-they.","items":[
+ {"w":"moce","say":"MOH-they","en":"goodbye"},{"w":"vacava","say":"vah-THAH-vah","en":"how"},{"w":"ciwa","say":"THEE-wah","en":"nine"},{"w":"Mamanuca","say":"mah-mah-NOO-thah","en":"island group near Nadi"}]},
+{"id":"b-mb","title":"B = \"mb\"","rule":"B has a small M in front of it, like the MB in \"member\".","tip":"Close your lips and hum for a split second before the B. At the start of a word it can be very light, so you'll also hear plain \"boo-lah\".","items":[
+ {"w":"bula","say":"MBOO-lah","en":"hello / life"},{"w":"bia","say":"MBEE-ah","en":"beer"},{"w":"tabu","say":"TAHM-boo","en":"forbidden (you'll see it on signs)"}]},
+{"id":"d-nd","title":"D = \"nd\"","rule":"D has a small N in front of it, like the ND in \"Monday\".","tip":"That's why the town of Nadi is said NAHN-dee.","items":[
+ {"w":"Nadi","say":"NAHN-dee","en":"the main airport town"},{"w":"dua","say":"NDOO-ah","en":"one"},{"w":"yadra","say":"YAHN-drah","en":"good morning"}]},
+{"id":"g-ng","title":"G = soft \"ng\"","rule":"G is the NG in \"singer\". You don't hear a hard G.","tip":"Say \"sing\", hold the end, then add the vowel: sing-ah.","items":[
+ {"w":"sega","say":"SENG-ah","en":"no"},{"w":"siga","say":"SING-ah","en":"day / sun"},{"w":"Sigatoka","say":"sing-ah-TOH-kah","en":"town on the Coral Coast"}]},
+{"id":"q-ngg","title":"Q = hard \"ng-g\"","rule":"Q is the NG in \"finger\", where you do hear a hard G.","tip":"Practise the pair in \"sega na leqa\": SENG-ah (soft), then LENG-gah (hard).","items":[
+ {"w":"leqa","say":"LENG-gah","en":"problem / worry"},{"w":"yaqona","say":"yahng-GOH-nah","en":"kava"},{"w":"Beqa","say":"MBENG-gah","en":"island known for shark dives"}]},
+{"id":"vowels","title":"Vowels: same as Spanish","rule":"A, E, I, O and U sound just like they do in Spanish: ah, eh, ee, oh, oo. They never change.","tip":"You already have these from Spanish. The stress is usually on the second-last syllable too: vi-NA-ka.","items":[
+ {"w":"vinaka","say":"vee-NAH-kah","en":"thank you"},{"w":"kerekere","say":"keh-reh-KEH-reh","en":"please"},{"w":"tolu","say":"TOH-loo","en":"three"},{"w":"Viti","say":"VEE-tee","en":"Fiji"}]}
+]

@@ -62,7 +62,7 @@ function Get-Flag([string]$code) {
     }
 }
 
-$countryNames = @{ general = 'General'; CO = 'Colombia'; VE = 'Venezuela'; AR = 'Argentina'; PY = 'Paraguay'; IT = 'Italy'; BR = 'Brazil' }
+$countryNames = @{ general = 'General'; CO = 'Colombia'; VE = 'Venezuela'; AR = 'Argentina'; PY = 'Paraguay'; IT = 'Italy'; BR = 'Brazil'; FJ = 'Fiji' }
 $knownCategories = @('Cafe', 'Restaurant', 'Gym', 'Meeting someone new', 'Directions', 'Going out / friends',
                      'Work', 'Shopping', 'Travel', 'Food & cooking', 'Basics', 'Everyday sayings')
 

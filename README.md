@@ -18,4 +18,6 @@
 
 The website is public on GitHub Pages (repo `sudanosuprano/spanish-phrase-bank`), so it works any time, even with the PC off. Transcripts, quizzes and the processed-chats list stay on this PC only (git-ignored).
 
+Languages: Spanish at the root, Italian in `it/`, Portuguese in `pt/`, Fijian in `fj/` (no voice or mic for Fijian, none exists).
+
 "Learned" ticks are saved in the browser on each device (phone and computer keep their own).

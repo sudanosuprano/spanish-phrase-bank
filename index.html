@@ -427,7 +427,11 @@ header .theme-btn { border-radius: 3px; }
           countries: { IT: { flag: "\u{1F1EE}\u{1F1F9}", name: "Italy" } } },
     pt: { code: "pt", label: "PT", flag: "\u{1F1E7}\u{1F1F7}", name: "Portuguese", native: "Português", base: "pt/", title: "Minhas frases",
           speech: ["pt-BR"], learnedKey: "phrasebank.learned.pt", swapLabel: "Not Portugal", done: "Pronto!",
-          countries: { BR: { flag: "\u{1F1E7}\u{1F1F7}", name: "Brazil" } } }
+          countries: { BR: { flag: "\u{1F1E7}\u{1F1F7}", name: "Brazil" } } },
+    // noVoice: no device or cloud voice exists for Fijian, so speaker and mic buttons are hidden
+    fj: { code: "fj", label: "FJ", flag: "\u{1F1EB}\u{1F1EF}", name: "Fijian", native: "Vosa Vakaviti", base: "fj/", title: "Na Vosa Vakaviti", noVoice: true,
+          speech: ["fj-FJ"], learnedKey: "phrasebank.learned.fj", swapLabel: "Swap", done: "Vinaka!",
+          countries: { FJ: { flag: "\u{1F1EB}\u{1F1EF}", name: "Fiji" } } }
   };
   var L = LANGS.es;
   var PAGE = 60;
@@ -513,6 +517,7 @@ header .theme-btn { border-radius: 3px; }
 
   // ---------- speech in (pronunciation check) ----------
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+  var synAll = syn, srAll = SR;   // switched off per language by noVoice, see setLang
   var activeRec = null;
   function lev(a, b) {
     var m = a.length, n = b.length, d = [], i, j;
@@ -1161,7 +1166,7 @@ header .theme-btn { border-radius: 3px; }
     var intro = $("snd-intro"), box = $("lessons");
     intro.textContent = ""; box.textContent = "";
     intro.appendChild(h("h2", { text: L.name + " sounds" }));
-    intro.appendChild(h("p", { text: "Work through these in order. For each word: tap Listen (or Slow), copy it out loud, then tap \u{1F3A4} Say it. Your phone listens and tells you how close you were." + (SR ? "" : " (The \u{1F3A4} check needs Chrome or Safari, so it isn't available in this browser.)") }));
+    intro.appendChild(h("p", { text: L.noVoice ? "Work through these in order. There’s no " + L.name + " voice on phones or computers yet, so read the guide next to each word and say it out loud. The part in CAPS is the strong one." : "Work through these in order. For each word: tap Listen (or Slow), copy it out loud, then tap \u{1F3A4} Say it. Your phone listens and tells you how close you were." + (SR ? "" : " (The \u{1F3A4} check needs Chrome or Safari, so it isn't available in this browser.)") }));
     if (syn && syn.getVoices().length && !pickVoice()) intro.appendChild(h("p", { class: "warn", text: "Your device has no " + L.name + " voice installed, so Listen may sound wrong. Add one in your phone's speech settings (see the bottom of the Sounds tab)." }));
     lessons.forEach(function (ls, n) {
       var kids = [
@@ -1182,7 +1187,7 @@ header .theme-btn { border-radius: 3px; }
       if (n === 0) det.open = true;
       box.appendChild(det);
     });
-    box.appendChild(h("div", { class: "voice-help" }, [
+    if (!L.noVoice) box.appendChild(h("div", { class: "voice-help" }, [
       h("h3", { text: "Make the voice sound native" }),
       h("p", { text: "iPhone: Settings → Accessibility → Spoken Content → Voices → " + L.name + " → download an Enhanced or Premium voice" + (L.code === "pt" ? " (pick Brazil, not Portugal)." : L.code === "it" ? " (Italy)." : " (pick a Latin American one).") }),
       h("p", { text: "Android: Settings → search “Text-to-speech” → Google speech engine → Install voice data → " + L.native + (L.code === "pt" ? " (Brasil)." : ".") })
@@ -1397,7 +1402,10 @@ header .theme-btn { border-radius: 3px; }
     });
   }
   function setLang(code, fromClick) {
+    if (syn) syn.cancel();
+    stopListen();
     L = LANGS[code] || LANGS.es;
+    syn = L.noVoice ? null : synAll; SR = L.noVoice ? null : srAll;
     try { localStorage.setItem("phrasebank.lang", L.code); } catch (e) {}
     if (fromClick) { try { history.replaceState(null, "", "#" + L.code); } catch (e) { location.hash = L.code; } }
     document.documentElement.lang = L.code;
