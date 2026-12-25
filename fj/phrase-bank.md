@@ -1,10 +1,42 @@
 # Fijian Phrase Bank
 
-Backup copy. 45 phrases (0 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 69 phrases (10 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
-## Basics (21)
+## Basics (27)
 
+- **Au daumaka tiko, vinaka.** — I'm doing great, thanks. 🇫🇯 [bonus]
+  - Say it: ow ndow-MAH-kah TEE-koh, vee-NAH-kah
+  - _Io, au daumaka tiko, vinaka._
+  - Another answer to "Vacava tiko?"
+  - Added 2026-12-26
+- **Na cava na vuna?** — What's the reason? 🇫🇯
+  - Say it: nah THAH-vah nah VOO-nah?
+  - _Na cava na vuna? Au sega ni kila._
+  - Another way to ask why. I couldn't check this one.
+  - Added 2026-12-26
+- **Baleta na cava?** — Why? 🇫🇯 [my mistake]
+  - Say it: mbah-LEH-tah nah THAH-vah?
+  - _Sega? Baleta na cava?_
+  - I said: ~~Selata~~
+  - It starts with B. "Baleta" on its own means "because".
+  - Added 2026-12-26
+- **O cei?** — Who? / Who's that? 🇫🇯 [my mistake]
+  - Say it: oh THAY?
+  - _O cei? O cei na yacamu?_
+  - I said: ~~O cea~~
+  - It's "cei", said "they", the same word as in "O cei na yacamu?"
+  - Added 2026-12-26
+- **Io, bulabula vinaka tiko.** — Yes, I'm well. 🇫🇯 [my mistake]
+  - Say it: EE-oh, mboo-lah-MBOO-lah vee-NAH-kah TEE-koh
+  - _Io, bulabula vinaka tiko, vinaka._
+  - I said: ~~io ulabula vinaka tiko~~
+  - You dropped the B: it's "bulabula", like "bula" said twice.
+  - Added 2026-12-26
+- **Bulabula vinaka tiko?** — Are you well? 🇫🇯
+  - Say it: mboo-lah-MBOO-lah vee-NAH-kah TEE-koh?
+  - _Bula! Bulabula vinaka tiko?_
+  - Added 2026-12-26
 - **Vitu, walu, ciwa, tini.** — Seven, eight, nine, ten. 🇫🇯
   - Say it: VEE-too, WAH-loo, THEE-wah, TEE-nee
   - _Walu, ciwa, tini!_
@@ -123,8 +155,29 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Word for word: "small house". "Turaga" on the door is men, "marama" is women.
   - Added 2026-12-26
 
-## Everyday sayings (5)
+## Everyday sayings (9)
 
+- **Vakanuinui vinaka ena siga nikua.** — Best wishes for today. 🇫🇯
+  - Say it: vah-kah-noo-ee-NOO-ee vee-NAH-kah EH-nah SING-ah nee-KOO-ah
+  - _Vakanuinui vinaka ena siga nikua. Moce!_
+  - "Vakanuinui vinaka" on its own also means "Congratulations!"
+  - Added 2026-12-26
+- **Qori e vinaka.** — That's good. 🇫🇯
+  - Say it: NGGOH-ree eh vee-NAH-kah
+  - _Io, qori e vinaka._
+  - "Qori" is short for "oqori" (that).
+  - Added 2026-12-26
+- **Sa vica na kaloko?** — What's the time? 🇫🇯 [my mistake]
+  - Say it: sah VEE-thah nah kah-LOH-koh?
+  - _Tulou, sa vica na kaloko?_
+  - I said: ~~Sabica naka loco~~
+  - Three separate words: "vica" (how many), "na" (the), "kaloko" (clock).
+  - Added 2026-12-26
+- **O vinaka tiko?** — You good? 🇫🇯
+  - Say it: oh vee-NAH-kah CHEE-koh?
+  - _Bula! O vinaka tiko?_
+  - You wrote "Iko vinaka jiko? Chico". That's the casual way: "iko" is "you", and T before I sounds like "ch". I couldn't check the full phrase.
+  - Added 2026-12-26
 - **Vanuinui vinaka!** — Good luck! / All the best! 🇫🇯
   - Say it: vah-noo-ee-NOO-ee vee-NAH-kah!
   - _Vanuinui vinaka! Moce!_
@@ -149,15 +202,40 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - The G in "sega" is soft (singer). The Q in "leqa" is hard (finger).
   - Added 2026-12-26
 
-## Food & cooking (1)
+## Food & cooking (3)
 
+- **Daru lai kana!** — Let's go eat! (you and me) 🇫🇯 [bonus]
+  - Say it: NDAH-roo lai KAH-nah!
+  - _O sa kana? Daru lai kana!_
+  - The natural follow-up to "O sa kana?"
+  - Added 2026-12-26
+- **O sa kana?** — Have you eaten? 🇫🇯
+  - Say it: oh sah KAH-nah?
+  - _Bula! O sa kana?_
+  - You also wrote "Iko sa kana", the casual way. People use it as a friendly greeting too.
+  - Added 2026-12-26
 - **Da kana!** — Let's eat! 🇫🇯
   - Say it: ndah KAH-nah!
   - _Io, da kana!_
   - Added 2026-12-26
 
-## Going out / friends (2)
+## Going out / friends (5)
 
+- **Qiriti au.** — Call me. 🇫🇯 [bonus]
+  - Say it: nggee-REE-tee OW
+  - _Moce! Qiriti au._
+  - Handy after swapping numbers.
+  - Added 2026-12-26
+- **Kaba!** — Climb! (you heard it used as a swear word) 🇫🇯
+  - Say it: KAHM-bah!
+  - _Kaba! Vakatotolo!_
+  - The dictionary meaning is "climb". I couldn't confirm the swear word, so don't use it on people you don't know.
+  - Added 2026-12-26
+- **Yalo balavu.** — An insult between mates (word for word "long spirit"). 🇫🇯
+  - Say it: YAH-loh mbah-LAH-voo
+  - _Sega, yalo balavu!_
+  - You heard this one as an insult. I couldn't check how rude it is, so only with mates, never in a village or with elders.
+  - Added 2026-12-26
 - **Ko via meke kei au?** — Do you want to dance with me? 🇫🇯
   - Say it: koh VEE-ah MEH-keh kay OW?
   - _Bula! Ko via meke kei au?_
@@ -168,8 +246,20 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Bula! Rua na bia, kerekere._
   - Added 2026-12-26
 
-## Meeting someone new (7)
+## Gym (1)
 
+- **Sa gauna ni vakaukauwa yago!** — It's gym time! 🇫🇯 [bonus]
+  - Say it: sah NGOW-nah nee vah-kow-KOW-wah YAHNG-oh!
+  - _Vakatotolo! Sa gauna ni vakaukauwa yago!_
+  - Added 2026-12-26
+
+## Meeting someone new (8)
+
+- **Au rawa ni vosa vakaviti vakalailai ga.** — I can only speak a little Fijian. 🇫🇯
+  - Say it: ow RAH-wah nee VOH-sah vah-kah-VEE-tee vah-kah-LAI-lai ngah
+  - _Tulou, au rawa ni vosa vakaviti vakalailai ga._
+  - "Ga" means "only". The G is soft, like "singer".
+  - Added 2026-12-26
 - **Au kila vakalailai na vosa vakaviti.** — I know a little Fijian. 🇫🇯
   - Say it: ow kee-LAH vah-kah-LAI-lai nah VOH-sah vah-kah-VEE-tee
   - _Io, au kila vakalailai na vosa vakaviti._
@@ -229,5 +319,45 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
 - **E vei na basi?** — Where's the bus? 🇫🇯
   - Say it: eh VAY nah MBAH-see?
   - _Kerekere, e vei na basi?_
+  - Added 2026-12-26
+
+## Work (7)
+
+- **Sa rauta.** — That's enough. 🇫🇯
+  - Say it: sah ROW-tah
+  - _Sa rauta, vinaka._
+  - "Row" as in "now". Also handy when someone keeps filling your plate.
+  - Added 2026-12-26
+- **Vakuria na wai.** — Add water. 🇫🇯
+  - Say it: vah-koo-REE-ah nah WAI
+  - _Kerekere, vakuria na wai._
+  - "Wai" (water) sounds like "why". I couldn't check "vakuria", so ask a Fijian mate.
+  - Added 2026-12-26
+- **Dua na drau.** — One hundred. 🇫🇯
+  - Say it: NDOO-ah nah NDROW
+  - _Io, dua na drau._
+  - "Drau" rhymes with "now".
+  - Added 2026-12-26
+- **Walusagavulu.** — Eighty. 🇫🇯
+  - Say it: wah-loo-sahng-ah-VOO-loo
+  - _Io, walusagavulu._
+  - Tens are number + "sagavulu": rua (2), ruasagavulu (20).
+  - Added 2026-12-26
+- **E vica na slump?** — How much is the slump? (concrete) 🇫🇯
+  - Say it: eh VEE-thah nah slump?
+  - _Kerekere, e vica na slump?_
+  - Same pattern as "E vica na kena i sau?"
+  - Added 2026-12-26
+- **A cava nomu slump?** — What's your slump? (concrete) 🇫🇯 [my mistake]
+  - Say it: ah THAH-vah NOH-moo slump?
+  - _Bula! A cava nomu slump?_
+  - I said: ~~Rcea nomu slump~~
+  - Best guess at what you heard on site. Not confirmed: check it with a Fijian mate.
+  - Added 2026-12-26
+- **Vakatotolo!** — Quickly! / Hurry up! 🇫🇯 [my mistake]
+  - Say it: vah-kah-toh-TOH-loh!
+  - _Kerekere, vakatotolo!_
+  - I said: ~~Vatotolu~~
+  - Fast speakers shorten it to "vatotolo". It ends in "lo", not "lu".
   - Added 2026-12-26
 

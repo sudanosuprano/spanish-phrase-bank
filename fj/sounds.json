@@ -10,5 +10,7 @@
 {"id":"q-ngg","title":"Q = hard \"ng-g\"","rule":"Q is the NG in \"finger\", where you do hear a hard G.","tip":"Practise the pair in \"sega na leqa\": SENG-ah (soft), then LENG-gah (hard).","items":[
  {"w":"leqa","say":"LENG-gah","en":"problem / worry"},{"w":"yaqona","say":"yahng-GOH-nah","en":"kava"},{"w":"Beqa","say":"MBENG-gah","en":"island known for shark dives"}]},
 {"id":"vowels","title":"Vowels: same as Spanish","rule":"A, E, I, O and U sound just like they do in Spanish: ah, eh, ee, oh, oo. They never change.","tip":"You already have these from Spanish. The stress is usually on the second-last syllable too: vi-NA-ka.","items":[
- {"w":"vinaka","say":"vee-NAH-kah","en":"thank you"},{"w":"kerekere","say":"keh-reh-KEH-reh","en":"please"},{"w":"tolu","say":"TOH-loo","en":"three"},{"w":"Viti","say":"VEE-tee","en":"Fiji"}]}
+ {"w":"vinaka","say":"vee-NAH-kah","en":"thank you"},{"w":"kerekere","say":"keh-reh-KEH-reh","en":"please"},{"w":"tolu","say":"TOH-loo","en":"three"},{"w":"Viti","say":"VEE-tee","en":"Fiji"}]},
+{"id":"ti-ch","title":"TI often sounds like \"chee\"","rule":"When T comes before I, many people say it like CH.","tip":"This is the \"chico\" you heard: it was \"tiko\". You'll hear both TEE-koh and CHEE-koh.","items":[
+ {"w":"tiko","say":"CHEE-koh","en":"(shows you're doing something now)"},{"w":"tini","say":"CHEE-nee","en":"ten"},{"w":"Viti","say":"VEE-chee","en":"Fiji"}]}
 ]

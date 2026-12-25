@@ -1,6 +1,6 @@
 # Spanish Phrase Bank
 
-Backup copy. 375 phrases (229 from my own mistakes). Last updated 2026-12-25.
+Backup copy. 381 phrases (233 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Beach (21)
@@ -850,8 +850,16 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - I said: ~~voy a tomar para la cenar para toda de la familia~~
   - Added 2026-11-22 — made this mistake 2 times (last 2026-12-01)
 
-## Going out / friends (42)
+## Going out / friends (44)
 
+- **Vi tu historia, ¿dónde era eso?** — I saw your story, where was that? 🌎 [bonus]
+  - _Vi tu historia de ayer, ¿dónde era eso? Se ve increíble._
+  - An easy way to start a chat.
+  - Added 2026-12-25
+- **Te mandé un mensaje, ¿lo viste?** — I sent you a message, did you see it? 🌎 [bonus]
+  - _Te mandé un mensaje anoche, ¿lo viste?_
+  - The usual next step after following someone.
+  - Added 2026-12-25
 - **¿Supiste que volvió con su ex?** — Did you hear she got back with her ex? 🌎 [bonus]
   - _¿Supiste que Camila se va a casar?_
   - "¿Supiste que...?" = did you hear that...? Great for gossip. It can mean he or she.
@@ -1075,8 +1083,24 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Esta semana no he comido mucho azúcar._
   - Added 2026-11-22
 
-## Meeting someone new (19)
+## Meeting someone new (23)
 
+- **¿Cómo apareces en Insta?** — What's your name on Insta? 🌎 [bonus]
+  - _No te encuentro. ¿Cómo apareces en Insta?_
+  - What you ask when you can't find their account.
+  - Added 2026-12-25
+- **¿Me sigues de vuelta?** — Will you follow me back? 🌎
+  - _Ya te seguí. ¿Me sigues de vuelta?_
+  - In Argentina and Paraguay: "¿Me seguís de vuelta?"
+  - Added 2026-12-25
+- **Ya te seguí en Insta.** — I followed you on Insta. 🌎
+  - _Ya te seguí en Insta, ¿te llegó la notificación?_
+  - More casual.
+  - Added 2026-12-25
+- **Te acabo de seguir en Insta.** — I just followed you on Insta. 🌎 [my mistake]
+  - _Te acabo de seguir en Insta, soy el de la foto en la playa._
+  - You asked how to say this. "Acabar de" + verb = to have just done something. "Acabo de seguirte" is just as good.
+  - Added 2026-12-25
 - **Me gusta mucho, pero ya tiene novio.** — I really like her, but she already has a boyfriend. 🌎 [bonus]
   - _La invité a salir y me dijo que ya tenía novio._
   - The song's story in one line.
