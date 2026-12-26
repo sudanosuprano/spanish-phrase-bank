@@ -1,6 +1,6 @@
 # Fijian Phrase Bank
 
-Backup copy. 71 phrases (10 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 73 phrases (10 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (27)
@@ -212,8 +212,18 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - The G in "sega" is soft (singer). The Q in "leqa" is hard (finger).
   - Added 2026-12-26
 
-## Food & cooking (3)
+## Food & cooking (5)
 
+- **Au via gunu.** — I want to drink. / I'm thirsty. 🇫🇯
+  - Say it: ow VEE-ah NGOO-noo
+  - _Tulou, au via gunu._
+  - Same pattern as "Au via kana", with "gunu" = drink. The g is a soft "ng", like in "singer".
+  - Added 2026-12-26
+- **Au via kana.** — I want to eat. / I'm hungry. 🇫🇯
+  - Say it: ow VEE-ah KAH-nah
+  - _Au via kana. Daru lai kana!_
+  - "Au" = I, "via" = want to, "kana" = eat.
+  - Added 2026-12-26
 - **Daru lai kana!** — Let's go eat! (you and me) 🇫🇯 [bonus]
   - Say it: NDAH-roo lai KAH-nah!
   - _O sa kana? Daru lai kana!_
