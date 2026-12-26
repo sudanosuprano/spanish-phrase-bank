@@ -1,6 +1,6 @@
 # Fijian Phrase Bank
 
-Backup copy. 175 phrases (43 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 176 phrases (43 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (42)
@@ -703,8 +703,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Polite version: "O cei na yacamuni?"
   - Added 2026-12-26
 
-## Shopping (4)
+## Shopping (5)
 
+- **Sa vica na i sau?** — How much does it cost? 🇫🇯
+  - Say it: sah VEE-thah nah ee SOW?
+  - _Tulou, sa vica na i sau?_
+  - From you. "Vica" = how much, "i sau" = price. The Fiji Guide has the longer "E vica na kena i sau?", and this short version is not confirmed in a written source yet, so check it with a local.
+  - Added 2026-12-26
 - **E vei na sitoa?** — Where's the shop? 🇫🇯
   - Say it: eh VAY nah see-TOH-ah?
   - _Tulou, e vei na sitoa?_
