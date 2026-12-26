@@ -1,6 +1,6 @@
 # Fijian Phrase Bank
 
-Backup copy. 146 phrases (43 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 147 phrases (43 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (32)
@@ -215,8 +215,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Word for word: "small house". "Turaga" on the door is men, "marama" is women.
   - Added 2026-12-26
 
-## Everyday sayings (36)
+## Everyday sayings (37)
 
+- **O sa lako ki vei?** — Where are you going? 🇫🇯
+  - Say it: oh sah LAH-koh kee VAY?
+  - _Sa bula! O sa lako ki vei?_
+  - A friendly greeting, not a nosy question. Two ways, both correct: "O sa lako ki vei?" and "O lako i vei?" This one is from the Fiji Guide.
+  - Added 2026-12-26
 - **A cava oya?** — What's that over there? 🇫🇯
   - Say it: ah THAH-vah OH-yah?
   - _Isa! A cava oya?_
@@ -340,7 +345,7 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
 - **O lako i vei?** — Where are you going? 🇫🇯
   - Say it: oh LAH-koh ee VAY?
   - _Bula! O lako i vei?_
-  - A friendly greeting, not a nosy question. Confirmed in the Fiji Guide, which writes it "O sa lako i vei?"
+  - A friendly greeting, not a nosy question. Two ways, both correct: "O lako i vei?" and "O sa lako ki vei?"
   - Added 2026-12-26
 - **Sa oti.** — I'm finished. / It's finished. 🇫🇯
   - Say it: sah OH-tee
