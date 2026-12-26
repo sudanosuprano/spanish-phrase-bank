@@ -1,6 +1,6 @@
 # Fijian Phrase Bank
 
-Backup copy. 93 phrases (11 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 129 phrases (44 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (27)
@@ -138,8 +138,43 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Yadra! Dua na kofi, kerekere._
   - Added 2026-12-26
 
-## Directions (3)
+## Directions (10)
 
+- **E yawa na koro?** — Is the village far? 🇫🇯 [bonus]
+  - Say it: eh YAH-wah nah KOH-roh?
+  - _Tulou, e yawa na koro?_
+  - "Yawa" = far. The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E voleka na baravi?** — Is the beach close? 🇫🇯 [bonus]
+  - Say it: eh voh-LEH-kah nah mbah-RAH-vee?
+  - _Tulou, e voleka na baravi?_
+  - "Voleka" = near. The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E vei na vale ni lotu?** — Where's the church? 🇫🇯 [bonus]
+  - Say it: eh VAY nah VAH-leh nee LOH-too?
+  - _Tulou, e vei na vale ni lotu?_
+  - "Vale ni lotu" = church.
+  - Added 2026-12-26
+- **E vei na baqe?** — Where's the bank? 🇫🇯 [bonus]
+  - Say it: eh VAY nah MBAHNG-geh?
+  - _Kerekere, e vei na baqe?_
+  - "Baqe" = bank.
+  - Added 2026-12-26
+- **E vei na gaunisala?** — Where's the road? 🇫🇯 [bonus]
+  - Say it: eh VAY nah ngow-nee-SAH-lah?
+  - _Tulou, e vei na gaunisala?_
+  - "Gaunisala" = road.
+  - Added 2026-12-26
+- **Au sa lako ki na koro.** — I'm going to the village. 🇫🇯 [bonus]
+  - Say it: ow sah LAH-koh kee nah KOH-roh
+  - _Au sa lako ki na koro nikua._
+  - "Koro" = village.
+  - Added 2026-12-26
+- **Au sa lako ki na baravi.** — I'm going to the beach. 🇫🇯 [bonus]
+  - Say it: ow sah LAH-koh kee nah mbah-RAH-vee
+  - _Moce! Au sa lako ki na baravi._
+  - A real answer to "O lako i vei?" "Baravi" = beach.
+  - Added 2026-12-26
 - **E vei na vale ni kana?** — Where's the restaurant? 🇫🇯
   - Say it: eh VAY nah VAH-leh nee KAH-nah?
   - _Tulou, e vei na vale ni kana?_
@@ -155,8 +190,58 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Word for word: "small house". "Turaga" on the door is men, "marama" is women.
   - Added 2026-12-26
 
-## Everyday sayings (23)
+## Everyday sayings (33)
 
+- **Au sa madua.** — I'm embarrassed. 🇫🇯 [bonus]
+  - Say it: ow sah mah-ndoo-AH
+  - _Isa! Au sa madua._
+  - "Madua" = ashamed or shy. The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E kaukauwa na cagi nikua.** — The wind's strong today. 🇫🇯 [bonus]
+  - Say it: eh kow-KOW-wah nah THAHNG-ee nee-KOO-ah
+  - _Io, e kaukauwa na cagi nikua._
+  - "Cagi" = wind, "kaukauwa" = strong. The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **Sa tau na uca.** — It's raining. 🇫🇯 [bonus]
+  - Say it: sah TOW nah OO-thah
+  - _Isa! Sa tau na uca._
+  - "Uca" = rain, "tau" = fall. The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **Au via moce.** — I want to sleep. 🇫🇯 [bonus]
+  - Say it: ow VEE-ah MOH-they
+  - _Au sa oca. Au via moce._
+  - "Moce" = sleep, the same word as goodbye. The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **Au marau.** — I'm happy. 🇫🇯 [bonus]
+  - Say it: ow mah-ROW
+  - _Vinaka! Au marau._
+  - "Marau" = happy. The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **Isa!** — Aww! (regret or joy) 🇫🇯 [bonus]
+  - Say it: EE-sah!
+  - _Isa! Moce!_
+  - You'll hear it at goodbyes.
+  - Added 2026-12-26
+- **Lako mai eke.** — Come here. 🇫🇯 [bonus]
+  - Say it: LAH-koh mai eh-KEH
+  - _Bula! Lako mai eke._
+  - "Eke" = here.
+  - Added 2026-12-26
+- **A cava oqo?** — What's this? 🇫🇯 [bonus]
+  - Say it: ah THAH-vah ONG-goh?
+  - _Tulou, a cava oqo?_
+  - Say "A cava beka oqo?" to be more polite.
+  - Added 2026-12-26
+- **Au sa vakacegu tiko.** — I'm resting. 🇫🇯 [bonus]
+  - Say it: ow sah vah-kah-THENG-oo TEE-koh
+  - _Au sa oca. Au sa vakacegu tiko._
+  - "Vakacegu" = rest.
+  - Added 2026-12-26
+- **Au sa moku siga tiko.** — I'm killing time. 🇫🇯 [bonus]
+  - Say it: ow sah MOH-koo SING-ah TEE-koh
+  - _Sega na leqa, au sa moku siga tiko._
+  - "Moku siga" = killing time, the Fijian way to say you're just hanging around.
+  - Added 2026-12-26
 - **Au katakata.** — I'm hot. 🇫🇯
   - Say it: ow kah-tah-KAH-tah
   - _Au katakata. Au via gunu._
@@ -210,12 +295,12 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
 - **Au sa oca.** — I'm tired. 🇫🇯
   - Say it: ow sah OH-thah
   - _Sa suka na cakacaka. Au sa oca._
-  - From your October chat. Not confirmed in a written source yet, so check it with a local.
+  - From your October chat. "Oca" = tired, confirmed in the Fiji Guide word list.
   - Added 2026-12-26
 - **O lako i vei?** — Where are you going? 🇫🇯
   - Say it: oh LAH-koh ee VAY?
   - _Bula! O lako i vei?_
-  - A friendly greeting, not a nosy question. You may also see it written "O sa lako ki vei?"
+  - A friendly greeting, not a nosy question. Confirmed in the Fiji Guide, which writes it "O sa lako i vei?"
   - Added 2026-12-26
 - **Sa oti.** — I'm finished. / It's finished. 🇫🇯
   - Say it: sah OH-tee
@@ -272,8 +357,38 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - The G in "sega" is soft (singer). The Q in "leqa" is hard (finger).
   - Added 2026-12-26
 
-## Food & cooking (5)
+## Food & cooking (11)
 
+- **Iko sinai?** — Are you full? 🇫🇯
+  - Say it: EE-koh see-NAI?
+  - _Bula! Iko sinai?_
+  - From you. The casual "you", so for mates. Reply: "Io, sa sinai sara ga!" Not confirmed in a written source yet.
+  - Added 2026-12-26
+- **Sa sinai sara ga.** — I'm so full. 🇫🇯
+  - Say it: sah see-NAI SAH-rah NGAH
+  - _Vinaka, sa sinai sara ga._
+  - From you. "Sara ga" sounds like "saranga" and means "really". "Sinai" = full isn't confirmed in a written source yet.
+  - Added 2026-12-26
+- **Au via kana tale.** — I want to eat again. 🇫🇯
+  - Say it: ow VEE-ah KAH-nah TAH-leh
+  - _Vinaka! Au via kana tale._
+  - From you: "kana tale" = eat again. The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **Au vinakata e dua na niu.** — I want a coconut. 🇫🇯 [bonus]
+  - Say it: ow vee-nah-KAH-tah eh NDOO-ah nah NEE-oo
+  - _Kerekere, au vinakata e dua na niu._
+  - "Vinakata" = want, for things. For actions use "via". The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **Tovolea mada.** — Go on, try it. 🇫🇯 [bonus]
+  - Say it: toh-voh-LEH-ah MAHN-dah
+  - _Vinaka! Tovolea mada._
+  - "Tovolea" = try.
+  - Added 2026-12-26
+- **Kana vakalevu!** — Eat up! 🇫🇯 [bonus]
+  - Say it: KAH-nah vah-kah-LEH-voo!
+  - _Da kana! Kana vakalevu!_
+  - You'll hear this a lot at family meals.
+  - Added 2026-12-26
 - **Au via gunu.** — I want to drink. / I'm thirsty. 🇫🇯
   - Say it: ow VEE-ah NGOO-noo
   - _Tulou, au via gunu._
@@ -299,8 +414,23 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Io, da kana!_
   - Added 2026-12-26
 
-## Going out / friends (9)
+## Going out / friends (12)
 
+- **Daru lai qoli ni mataka!** — Let's go fishing tomorrow! 🇫🇯 [bonus]
+  - Say it: NDAH-roo lai NGGOH-lee nee mah-TAH-kah!
+  - _Io, daru lai qoli ni mataka!_
+  - "Qoli" = fish with nets, "ni mataka" = tomorrow. The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E na tekivu e na gauna cava na meke?** — When does the dance show start? 🇫🇯 [bonus]
+  - Say it: eh nah teh-KEE-voo eh nah NGOW-nah THAH-vah nah MEH-keh?
+  - _Tulou, e na tekivu e na gauna cava na meke?_
+  - "Tekivu" = start, "gauna cava" = what time.
+  - Added 2026-12-26
+- **Au sa gunu yaqona tiko.** — I'm drinking kava. 🇫🇯 [bonus]
+  - Say it: ow sah NGOO-noo yahng-GOH-nah TEE-koh
+  - _Io, au sa gunu yaqona tiko._
+  - "Yaqona" = kava. "Tiko" means you're doing it right now.
+  - Added 2026-12-26
 - **Iko via lako?** — Do you want to go? 🇫🇯
   - Say it: EE-koh VEE-ah LAH-koh?
   - _Bula! Iko via lako?_
@@ -319,7 +449,7 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
 - **O vei iko?** — Where are you? 🇫🇯
   - Say it: oh VAY EE-koh?
   - _Bula! O vei iko?_
-  - "Vei" = where, "iko" = the casual "you", so use it with mates. Not confirmed in a written source yet, so check it with a local.
+  - Ask your mate about this one. The Fiji Guide finds a person with "E vei ko ...?", so it may be "E vei ko iko?" or "O tiko e vei?"
   - Added 2026-12-26
 - **Qiriti au.** — Call me. 🇫🇯 [bonus]
   - Say it: nggee-REE-tee OW
@@ -353,8 +483,23 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Vakatotolo! Sa gauna ni vakaukauwa yago!_
   - Added 2026-12-26
 
-## Meeting someone new (11)
+## Meeting someone new (14)
 
+- **Au via vulica na vosa vakaviti.** — I want to learn Fijian. 🇫🇯 [bonus]
+  - Say it: ow VEE-ah voo-LEE-thah nah VOH-sah vah-kah-VEE-tee
+  - _Bula! Au via vulica na vosa vakaviti._
+  - "Vuli" = learn. The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **O ni tiko e vei?** — Where do you live? 🇫🇯 [bonus]
+  - Say it: oh nee TEE-koh eh VAY?
+  - _Bula! O ni tiko e vei?_
+  - "Ni" makes it polite.
+  - Added 2026-12-26
+- **O cei oya?** — Who's that over there? 🇫🇯 [bonus]
+  - Say it: oh THAY OH-yah?
+  - _Bula! O cei oya?_
+  - "Oya" = over there.
+  - Added 2026-12-26
 - **Oqo na tuakaqu.** — This is my older brother. 🇫🇯 [bonus]
   - Say it: ONG-goh nah too-ah-KAHNG-goo
   - _Bula! Oqo na tuakaqu._
@@ -408,16 +553,51 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Polite version: "O cei na yacamuni?"
   - Added 2026-12-26
 
-## Shopping (1)
+## Shopping (3)
 
+- **E osooso na makete.** — The market's busy. 🇫🇯 [bonus]
+  - Say it: eh oh-soh-OH-soh nah mah-KEH-teh
+  - _Isa! E osooso na makete._
+  - "Osooso" = busy. The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **Au sa lako ki na makete.** — I'm going to the market. 🇫🇯 [bonus]
+  - Say it: ow sah LAH-koh kee nah mah-KEH-teh
+  - _Au sa lako ki na makete nikua._
+  - "Makete" = market.
+  - Added 2026-12-26
 - **E vica na kena i sau?** — How much is it? 🇫🇯
   - Say it: eh VEE-thah nah KEH-nah ee SOW?
   - _Kerekere, e vica na kena i sau?_
   - "Sau" rhymes with "now".
   - Added 2026-12-26
 
-## Travel (4)
+## Travel (9)
 
+- **E batabata na wai.** — The water's cold. 🇫🇯 [bonus]
+  - Say it: eh mbah-tah-MBAH-tah nah WAI
+  - _Isa! E batabata na wai._
+  - "Wai" = water. The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **Au via qalo.** — I want to swim. 🇫🇯 [bonus]
+  - Say it: ow VEE-ah NGGAH-loh
+  - _Au katakata. Au via qalo._
+  - "Qalo" = swim. The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E totoka na baravi.** — The beach is beautiful. 🇫🇯 [bonus]
+  - Say it: eh toh-TOH-kah nah mbah-RAH-vee
+  - _Isa! E totoka na baravi._
+  - "Totoka" = beautiful. The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E dua na vonu!** — It's a turtle! 🇫🇯 [bonus]
+  - Say it: eh NDOO-ah nah VOH-noo!
+  - _Isa! E dua na vonu!_
+  - "E dua na ..." = "it's a ...". Swap in "ika" (fish) or "manumanu vuka" (bird).
+  - Added 2026-12-26
+- **Au sa lako ki na otela.** — I'm going to the hotel. 🇫🇯 [bonus]
+  - Say it: ow sah LAH-koh kee nah oh-TEH-lah
+  - _Au sa oca. Au sa lako ki na otela._
+  - "Otela" = hotel.
+  - Added 2026-12-26
 - **Qirita na ovisa!** — Call the police! 🇫🇯
   - Say it: nggee-REE-tah nah oh-VEE-sah!
   - _Kerekere, qirita na ovisa!_
