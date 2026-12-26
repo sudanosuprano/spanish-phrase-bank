@@ -1,10 +1,35 @@
 # Fijian Phrase Bank
 
-Backup copy. 129 phrases (44 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 146 phrases (43 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
-## Basics (27)
+## Basics (32)
 
+- **Sota tale ni mataka.** — See you again tomorrow. 🇫🇯
+  - Say it: SOH-tah TAH-leh nee mah-TAH-kah
+  - _Moce! Sota tale ni mataka._
+  - "Ni mataka" = tomorrow. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **Ni sa moce.** — Goodbye. / Good night. (polite) 🇫🇯
+  - Say it: nee sah MOH-they
+  - _Vinaka vakalevu. Ni sa moce._
+  - The polite version of "Moce!"
+  - Added 2026-12-26
+- **Ia, vinaka na bula.** — Hello to you too. 🇫🇯
+  - Say it: EE-ah, vee-NAH-kah nah MBOO-lah
+  - _Ia, vinaka na bula. O lako i vei?_
+  - What you say back when someone greets you with "Ni sa bula".
+  - Added 2026-12-26
+- **Sa bula.** — Hello. (to one mate) 🇫🇯
+  - Say it: sah MBOO-lah
+  - _Sa bula, Jone!_
+  - The casual version of "Ni sa bula", for one person you know.
+  - Added 2026-12-26
+- **Ni bula.** — Good day. (polite) 🇫🇯
+  - Say it: nee MBOO-lah
+  - _Ni bula. O ni lako mai vei?_
+  - One of the first things you'll hear. "Ni" makes it polite, or for a group.
+  - Added 2026-12-26
 - **Au daumaka tiko, vinaka.** — I'm doing great, thanks. 🇫🇯 [bonus]
   - Say it: ow ndow-MAH-kah TEE-koh, vee-NAH-kah
   - _Io, au daumaka tiko, vinaka._
@@ -190,12 +215,27 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Word for word: "small house". "Turaga" on the door is men, "marama" is women.
   - Added 2026-12-26
 
-## Everyday sayings (33)
+## Everyday sayings (36)
 
-- **Au sa madua.** — I'm embarrassed. 🇫🇯 [bonus]
-  - Say it: ow sah mah-ndoo-AH
-  - _Isa! Au sa madua._
-  - "Madua" = ashamed or shy. The words are from the Fiji Guide list, but not the full sentence, so check it with a local.
+- **A cava oya?** — What's that over there? 🇫🇯
+  - Say it: ah THAH-vah OH-yah?
+  - _Isa! A cava oya?_
+  - Point at it when you ask. It's the far-away version of "A cava oqo?"
+  - Added 2026-12-26
+- **A cava oqori?** — What's that? (near you) 🇫🇯
+  - Say it: ah THAH-vah ong-GOH-ree?
+  - _Tulou, a cava oqori?_
+  - "Oqo" = this by me, "oqori" = that by you, "oya" = that over there.
+  - Added 2026-12-26
+- **A cava beka ko ni cakava tiko?** — What are you doing? (polite) 🇫🇯
+  - Say it: ah THAH-vah MBEH-kah koh nee thah-KAH-vah TEE-koh?
+  - _Bula! A cava beka ko ni cakava tiko?_
+  - "Beka" makes it softer. Answer with "Au sa ... tiko."
+  - Added 2026-12-26
+- **Vakamalua.** — Take your time. / Go slowly. 🇫🇯
+  - Say it: vah-kah-mah-LOO-ah
+  - _Sega na leqa, vakamalua._
+  - The Fiji Guide writes it "vaka malua". It's the opposite of "Vakatotolo!"
   - Added 2026-12-26
 - **E kaukauwa na cagi nikua.** — The wind's strong today. 🇫🇯 [bonus]
   - Say it: eh kow-KOW-wah nah THAHNG-ee nee-KOO-ah
@@ -357,8 +397,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - The G in "sega" is soft (singer). The Q in "leqa" is hard (finger).
   - Added 2026-12-26
 
-## Food & cooking (11)
+## Food & cooking (12)
 
+- **E vica na ika?** — How many fish? 🇫🇯
+  - Say it: eh VEE-thah nah EE-kah?
+  - _Bula! E vica na ika?_
+  - "Vica" = how many, and also how much for prices.
+  - Added 2026-12-26
 - **Iko sinai?** — Are you full? 🇫🇯
   - Say it: EE-koh see-NAI?
   - _Bula! Iko sinai?_
@@ -483,8 +528,18 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Vakatotolo! Sa gauna ni vakaukauwa yago!_
   - Added 2026-12-26
 
-## Meeting someone new (14)
+## Meeting someone new (16)
 
+- **Oya ko Jone.** — That's John. 🇫🇯
+  - Say it: OH-yah koh CHOH-neh
+  - _O cei oya? Oya ko Jone._
+  - The answer to "O cei oya?" Swap in any name after "ko".
+  - Added 2026-12-26
+- **Au lako mai Ositerelia.** — I come from Australia. 🇫🇯
+  - Say it: ow LAH-koh mai oh-see-teh-REH-lee-ah
+  - _Ni sa bula. Au lako mai Ositerelia._
+  - The answer to "O ni lako mai vei?" For New Zealand, say "Niu Siladi".
+  - Added 2026-12-26
 - **Au via vulica na vosa vakaviti.** — I want to learn Fijian. 🇫🇯 [bonus]
   - Say it: ow VEE-ah voo-LEE-thah nah VOH-sah vah-kah-VEE-tee
   - _Bula! Au via vulica na vosa vakaviti._
@@ -553,8 +608,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Polite version: "O cei na yacamuni?"
   - Added 2026-12-26
 
-## Shopping (3)
+## Shopping (4)
 
+- **E vei na sitoa?** — Where's the shop? 🇫🇯
+  - Say it: eh VAY nah see-TOH-ah?
+  - _Tulou, e vei na sitoa?_
+  - "Sitoa" = store.
+  - Added 2026-12-26
 - **E osooso na makete.** — The market's busy. 🇫🇯 [bonus]
   - Say it: eh oh-soh-OH-soh nah mah-KEH-teh
   - _Isa! E osooso na makete._
@@ -571,8 +631,28 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - "Sau" rhymes with "now".
   - Added 2026-12-26
 
-## Travel (9)
+## Travel (13)
 
+- **E tabu.** — It's forbidden. 🇫🇯
+  - Say it: eh TAHM-boo
+  - _Sega, e tabu._
+  - "Tabu" = forbidden or sacred. Worth knowing in a village. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E vei na waqa?** — Where's the boat? 🇫🇯
+  - Say it: eh VAY nah WAHNG-gah?
+  - _Kerekere, e vei na waqa?_
+  - "Waqa" = boat, and "waqavuka" (flying boat) = plane.
+  - Added 2026-12-26
+- **Au tiko mai na otela.** — I'm staying at the hotel. 🇫🇯
+  - Say it: ow TEE-koh mai nah oh-TEH-lah
+  - _Au lako mai Ositerelia. Au tiko mai na otela._
+  - The answer to "O ni tiko e vei?" while you're away.
+  - Added 2026-12-26
+- **Au sa gade tiko.** — I'm just wandering around. 🇫🇯
+  - Say it: ow sah NGAHN-deh TEE-koh
+  - _Sega na leqa, au sa gade tiko._
+  - "Gade" = wandering around. A good answer when someone asks what you're up to.
+  - Added 2026-12-26
 - **E batabata na wai.** — The water's cold. 🇫🇯 [bonus]
   - Say it: eh mbah-tah-MBAH-tah nah WAI
   - _Isa! E batabata na wai._
@@ -616,8 +696,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Kerekere, e vei na basi?_
   - Added 2026-12-26
 
-## Work (8)
+## Work (9)
 
+- **Au sa cakacaka tiko.** — I'm working. 🇫🇯
+  - Say it: ow sah thah-kah-THAH-kah TEE-koh
+  - _Tulou, au sa cakacaka tiko._
+  - "Cakacaka" = work.
+  - Added 2026-12-26
 - **Sa suka na cakacaka.** — Work's finished. / Knock-off time. 🇫🇯
   - Say it: sah SOO-kah nah thah-kah-THAH-kah
   - _Vinaka! Sa suka na cakacaka._
