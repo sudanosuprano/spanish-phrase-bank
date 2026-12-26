@@ -1,10 +1,60 @@
 # Fijian Phrase Bank
 
-Backup copy. 147 phrases (43 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 175 phrases (43 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
-## Basics (32)
+## Basics (42)
 
+- **Tini.** — Ten. (10) 🇫🇯
+  - Say it: TEE-nee
+  - _E tini na ika._
+  - "E tini na ika" = ten fish.
+  - Added 2026-12-26
+- **Ciwa.** — Nine. (9) 🇫🇯
+  - Say it: THEE-wah
+  - _E ciwa na ika._
+  - C is always "th". "E ciwa na ika" = nine fish.
+  - Added 2026-12-26
+- **Walu.** — Eight. (8) 🇫🇯
+  - Say it: WAH-loo
+  - _E walu na ika._
+  - "E walu na ika" = eight fish.
+  - Added 2026-12-26
+- **Vitu.** — Seven. (7) 🇫🇯
+  - Say it: VEE-too
+  - _E vitu na ika._
+  - "E vitu na ika" = seven fish.
+  - Added 2026-12-26
+- **Ono.** — Six. (6) 🇫🇯
+  - Say it: OH-noh
+  - _E ono na ika._
+  - "E ono na ika" = six fish.
+  - Added 2026-12-26
+- **Lima.** — Five. (5) 🇫🇯
+  - Say it: LEE-mah
+  - _E lima na ika._
+  - "E lima na ika" = five fish.
+  - Added 2026-12-26
+- **Va.** — Four. (4) 🇫🇯
+  - Say it: VAH
+  - _E va na ika._
+  - A long "aah". "E va na ika" = four fish.
+  - Added 2026-12-26
+- **Tolu.** — Three. (3) 🇫🇯
+  - Say it: TOH-loo
+  - _E tolu na ika._
+  - "E tolu na ika" = three fish.
+  - Added 2026-12-26
+- **Rua.** — Two. (2) 🇫🇯
+  - Say it: ROO-ah
+  - _E rua na ika._
+  - "E rua na ika" = two fish.
+  - Added 2026-12-26
+- **Dua.** — One. (1) 🇫🇯
+  - Say it: NDOO-ah
+  - _E dua na ika._
+  - To count things: "E dua na ika" = one fish.
+  - Added 2026-12-26
 - **Sota tale ni mataka.** — See you again tomorrow. 🇫🇯
   - Say it: SOH-tah TAH-leh nee mah-TAH-kah
   - _Moce! Sota tale ni mataka._
@@ -163,8 +213,48 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Yadra! Dua na kofi, kerekere._
   - Added 2026-12-26
 
-## Directions (10)
+## Directions (18)
 
+- **E tiko e ra.** — It's down below. 🇫🇯
+  - Say it: eh TEE-koh eh RAH
+  - _Sega, e tiko e ra._
+  - "Ra" = down. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E tiko e cake.** — It's up there. 🇫🇯
+  - Say it: eh TEE-koh eh THAH-keh
+  - _Io, e tiko e cake._
+  - "Cake" (THAH-keh) = up. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E tiko e tuba.** — It's outside. 🇫🇯
+  - Say it: eh TEE-koh eh TOO-mbah
+  - _Sega, e tiko e tuba._
+  - "Tuba" = outside. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E tiko e loma.** — It's inside. 🇫🇯
+  - Say it: eh TEE-koh eh LOH-mah
+  - _Io, e tiko e loma._
+  - "Loma" = inside. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E tiko e muri.** — It's behind. 🇫🇯
+  - Say it: eh TEE-koh eh MOO-ree
+  - _Sega, e tiko e muri._
+  - "Muri" = behind. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E tiko e liu.** — It's up ahead. 🇫🇯
+  - Say it: eh TEE-koh eh LEE-oo
+  - _Io, e tiko e liu._
+  - "Liu" = ahead. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **Lako ki na i mawi.** — Go left. 🇫🇯
+  - Say it: LAH-koh kee nah ee mah-WEE
+  - _Vakamalua. Lako ki na i mawi._
+  - "I mawi" = left. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **Lako ki na i matau.** — Go right. 🇫🇯
+  - Say it: LAH-koh kee nah ee mah-TOW
+  - _Vakamalua. Lako ki na i matau._
+  - "I matau" = right. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
 - **E yawa na koro?** — Is the village far? 🇫🇯 [bonus]
   - Say it: eh YAH-wah nah KOH-roh?
   - _Tulou, e yawa na koro?_
@@ -634,6 +724,59 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Say it: eh VEE-thah nah KEH-nah ee SOW?
   - _Kerekere, e vica na kena i sau?_
   - "Sau" rhymes with "now".
+  - Added 2026-12-26
+
+## Time (10)
+
+- **E dua na yabaki.** — One year. 🇫🇯
+  - Say it: eh NDOO-ah nah yah-MBAH-kee
+  - _Io, e dua na yabaki._
+  - "Yabaki" = year. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E dua na vula.** — One month. 🇫🇯
+  - Say it: eh NDOO-ah nah VOO-lah
+  - _Io, e dua na vula._
+  - "Vula" = month. Don't mix it up with "bula". The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E dua na macawa.** — One week. 🇫🇯
+  - Say it: eh NDOO-ah nah mah-THAH-wah
+  - _Sega, e dua na macawa._
+  - "Macawa" = week. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E tini na siga.** — Ten days. 🇫🇯
+  - Say it: eh TEE-nee nah SING-ah
+  - _E vica na siga? E tini na siga._
+  - How long you're in Fiji for. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E vica na siga?** — How many days? 🇫🇯
+  - Say it: eh VEE-thah nah SING-ah?
+  - _Bula! E vica na siga?_
+  - "Siga" = day. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E na va na kaloko.** — At four o'clock. 🇫🇯
+  - Say it: eh nah VAH nah kah-LOH-koh
+  - _E na gauna cava? E na va na kaloko._
+  - Swap "va" for another number to change the hour.
+  - Added 2026-12-26
+- **Au a lako e nanoa.** — I went yesterday. 🇫🇯
+  - Say it: ow ah LAH-koh eh nah-NOH-ah
+  - _Io, au a lako e nanoa._
+  - "A" before the verb makes it past. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **Au na lako ni mataka.** — I'll go tomorrow. 🇫🇯
+  - Say it: ow nah LAH-koh nee mah-TAH-kah
+  - _Sega na leqa, au na lako ni mataka._
+  - "Na" before the verb makes it future. The words are from the Fiji Guide, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **E nanoa.** — Yesterday. 🇫🇯
+  - Say it: eh nah-NOH-ah
+  - _E naica? E nanoa._
+  - The answer to "E naica?" when it's already happened.
+  - Added 2026-12-26
+- **E naica?** — When? (which day) 🇫🇯
+  - Say it: eh NAI-thah?
+  - _Vinaka! E naica?_
+  - For days, weeks or months. For a clock time, ask "E na gauna cava?"
   - Added 2026-12-26
 
 ## Travel (13)
