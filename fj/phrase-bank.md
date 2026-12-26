@@ -1,6 +1,6 @@
 # Fijian Phrase Bank
 
-Backup copy. 77 phrases (10 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 78 phrases (10 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (27)
@@ -244,8 +244,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Io, da kana!_
   - Added 2026-12-26
 
-## Going out / friends (7)
+## Going out / friends (8)
 
+- **Au via lako.** — I want to go. 🇫🇯
+  - Say it: ow VEE-ah LAH-koh
+  - _Vinaka, au via lako._
+  - Same pattern as "Au via kana", with "lako" = go. The full sentence is not confirmed in a written source yet, so check it with a local.
+  - Added 2026-12-26
 - **E vei na polo?** — Where's the ball? 🇫🇯
   - Say it: eh VAY nah POH-loh?
   - _Tulou, e vei na polo?_
