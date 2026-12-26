@@ -1,6 +1,6 @@
 # Fijian Phrase Bank
 
-Backup copy. 76 phrases (10 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 77 phrases (10 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (27)
@@ -244,8 +244,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Io, da kana!_
   - Added 2026-12-26
 
-## Going out / friends (6)
+## Going out / friends (7)
 
+- **E vei na polo?** — Where's the ball? 🇫🇯
+  - Say it: eh VAY nah POH-loh?
+  - _Tulou, e vei na polo?_
+  - Same pattern as "E vei na basi?". It can sound like "i vei", and some people write it that way. "Polo" = ball is not confirmed in a written source yet, so check it with a local.
+  - Added 2026-12-26
 - **O vei iko?** — Where are you? 🇫🇯
   - Say it: oh VAY EE-koh?
   - _Bula! O vei iko?_
