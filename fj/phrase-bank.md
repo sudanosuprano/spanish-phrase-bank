@@ -1,6 +1,6 @@
 # Fijian Phrase Bank
 
-Backup copy. 75 phrases (10 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 76 phrases (10 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (27)
@@ -244,8 +244,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Io, da kana!_
   - Added 2026-12-26
 
-## Going out / friends (5)
+## Going out / friends (6)
 
+- **O vei iko?** — Where are you? 🇫🇯
+  - Say it: oh VAY EE-koh?
+  - _Bula! O vei iko?_
+  - "Vei" = where, "iko" = the casual "you", so use it with mates. Not confirmed in a written source yet, so check it with a local.
+  - Added 2026-12-26
 - **Qiriti au.** — Call me. 🇫🇯 [bonus]
   - Say it: nggee-REE-tee OW
   - _Moce! Qiriti au._
