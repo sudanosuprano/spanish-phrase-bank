@@ -1,6 +1,6 @@
 # Fijian Phrase Bank
 
-Backup copy. 81 phrases (11 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 88 phrases (11 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (27)
@@ -155,8 +155,38 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Word for word: "small house". "Turaga" on the door is men, "marama" is women.
   - Added 2026-12-26
 
-## Everyday sayings (12)
+## Everyday sayings (18)
 
+- **Kaji ca!** — Fucken oath! 🇫🇯
+  - Say it: KAH-chee THAH!
+  - _Io, kaji ca!_
+  - Swearing, so mates only, never in the village or around elders. The spelling is by ear and it's not confirmed in a written source.
+  - Added 2026-12-26
+- **Sa donu.** — That's right. / You're welcome. 🇫🇯
+  - Say it: sah NDOH-noo
+  - _Io, sa donu._
+  - "Donu" = right, correct. Travel guides also give "Sa donu" as the reply to "Vinaka".
+  - Added 2026-12-26
+- **Toso mada!** — Move over, please! 🇫🇯
+  - Say it: TOH-soh MAHN-dah!
+  - _Kerekere, toso mada!_
+  - "Toso" = move, "mada" softens it. "Toso" can also have a rude meaning, so check with a mate before you use it. The full phrase is not confirmed in a written source.
+  - Added 2026-12-26
+- **Vakabauta!** — Believe! 🇫🇯
+  - Say it: vah-kah-MBOW-tah!
+  - _Io, vakabauta!_
+  - From your tattoo chat in November. Get a native speaker to check it before any ink.
+  - Added 2026-12-26
+- **Me da vakacegu.** — Let's rest. 🇫🇯
+  - Say it: meh ndah vah-kah-THENG-oo
+  - _Au sa oca. Me da vakacegu._
+  - From your October chat. "Vakacegu" = rest.
+  - Added 2026-12-26
+- **Au sa oca.** — I'm tired. 🇫🇯
+  - Say it: ow sah OH-thah
+  - _Sa suka na cakacaka. Au sa oca._
+  - From your October chat. Not confirmed in a written source yet, so check it with a local.
+  - Added 2026-12-26
 - **O lako i vei?** — Where are you going? 🇫🇯
   - Say it: oh LAH-koh ee VAY?
   - _Bula! O lako i vei?_
@@ -381,8 +411,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Kerekere, e vei na basi?_
   - Added 2026-12-26
 
-## Work (7)
+## Work (8)
 
+- **Sa suka na cakacaka.** — Work's finished. / Knock-off time. 🇫🇯
+  - Say it: sah SOO-kah nah thah-kah-THAH-kah
+  - _Vinaka! Sa suka na cakacaka._
+  - From your October chat, where you wrote "Sa suka na job". That mix gets understood too. Not confirmed in a written source yet, so check it with a local.
+  - Added 2026-12-26
 - **Sa rauta.** — That's enough. 🇫🇯
   - Say it: sah ROW-tah
   - _Sa rauta, vinaka._
