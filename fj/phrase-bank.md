@@ -1,6 +1,6 @@
 # Fijian Phrase Bank
 
-Backup copy. 78 phrases (10 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 79 phrases (10 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (27)
@@ -244,8 +244,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Io, da kana!_
   - Added 2026-12-26
 
-## Going out / friends (8)
+## Going out / friends (9)
 
+- **Iko via lako?** — Do you want to go? 🇫🇯
+  - Say it: EE-koh VEE-ah LAH-koh?
+  - _Bula! Iko via lako?_
+  - "Iko" is the casual "you", so use it with mates. Answer with "Io, au via lako." The full question is not confirmed in a written source yet, so check it with a local.
+  - Added 2026-12-26
 - **Au via lako.** — I want to go. 🇫🇯
   - Say it: ow VEE-ah LAH-koh
   - _Vinaka, au via lako._
