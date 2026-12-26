@@ -1,6 +1,6 @@
 # Fijian Phrase Bank
 
-Backup copy. 73 phrases (10 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 74 phrases (10 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (27)
@@ -273,8 +273,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Vakatotolo! Sa gauna ni vakaukauwa yago!_
   - Added 2026-12-26
 
-## Meeting someone new (8)
+## Meeting someone new (9)
 
+- **Iko vinaka tiko?** — Are you good? 🇫🇯
+  - Say it: EE-koh vee-NAH-kah CHEE-koh?
+  - _Bula! Iko vinaka tiko?_
+  - The casual version of "O vinaka tiko?", for mates. "Tiko" sounds like "chico". Not confirmed in a written source yet, so check it with a local.
+  - Added 2026-12-26
 - **Au rawa ni vosa vakaviti vakalailai ga.** — I can only speak a little Fijian. 🇫🇯
   - Say it: ow RAH-wah nee VOH-sah vah-kah-VEE-tee vah-kah-LAI-lai ngah
   - _Tulou, au rawa ni vosa vakaviti vakalailai ga._
