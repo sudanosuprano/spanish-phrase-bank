@@ -1,6 +1,6 @@
 # Fijian Phrase Bank
 
-Backup copy. 89 phrases (11 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 90 phrases (11 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (27)
@@ -155,8 +155,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Word for word: "small house". "Turaga" on the door is men, "marama" is women.
   - Added 2026-12-26
 
-## Everyday sayings (19)
+## Everyday sayings (20)
 
+- **E katakata na siga nikua.** — The sun's hot today. 🇫🇯
+  - Say it: eh kah-tah-KAH-tah nah SING-ah nee-KOO-ah
+  - _Io, e katakata na siga nikua._
+  - "Siga" = day or sun, "katakata" = hot, "nikua" = today. The words are confirmed, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
 - **O lako i vei nikua?** — Where are you going today? 🇫🇯
   - Say it: oh LAH-koh ee VAY nee-KOO-ah?
   - _Bula! O lako i vei nikua?_
