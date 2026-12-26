@@ -1,10 +1,60 @@
 # Fijian Phrase Bank
 
-Backup copy. 176 phrases (43 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 186 phrases (43 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
-## Basics (42)
+## Basics (52)
 
+- **Ruasagavulu.** — Twenty. (20) 🇫🇯
+  - Say it: roo-ah-sahng-ah-VOO-loo
+  - _E ruasagavulu na ika._
+  - From the Fiji Guide. "Rua" (two) plus "sagavulu" (tens), like "Walusagavulu" (80). For 21, say "ruasagavulu ka dua".
+  - Added 2026-12-26
+- **Tini ka ciwa.** — Nineteen. (19) 🇫🇯
+  - Say it: TEE-nee kah THEE-wah
+  - _E tini ka ciwa na ika._
+  - "Ten and ...", the same pattern as 11 and 12 in the Fiji Guide.
+  - Added 2026-12-26
+- **Tini ka walu.** — Eighteen. (18) 🇫🇯
+  - Say it: TEE-nee kah WAH-loo
+  - _E tini ka walu na ika._
+  - "Ten and ...", the same pattern as 11 and 12 in the Fiji Guide.
+  - Added 2026-12-26
+- **Tini ka vitu.** — Seventeen. (17) 🇫🇯
+  - Say it: TEE-nee kah VEE-too
+  - _E tini ka vitu na ika._
+  - "Ten and ...", the same pattern as 11 and 12 in the Fiji Guide.
+  - Added 2026-12-26
+- **Tini ka ono.** — Sixteen. (16) 🇫🇯
+  - Say it: TEE-nee kah OH-noh
+  - _E tini ka ono na ika._
+  - "Ten and ...", the same pattern as 11 and 12 in the Fiji Guide.
+  - Added 2026-12-26
+- **Tini ka lima.** — Fifteen. (15) 🇫🇯
+  - Say it: TEE-nee kah LEE-mah
+  - _E tini ka lima na ika._
+  - "Ten and ...", the same pattern as 11 and 12 in the Fiji Guide.
+  - Added 2026-12-26
+- **Tini ka va.** — Fourteen. (14) 🇫🇯
+  - Say it: TEE-nee kah VAH
+  - _E tini ka va na ika._
+  - "Ten and ...", the same pattern as 11 and 12 in the Fiji Guide.
+  - Added 2026-12-26
+- **Tini ka tolu.** — Thirteen. (13) 🇫🇯
+  - Say it: TEE-nee kah TOH-loo
+  - _E tini ka tolu na ika._
+  - "Ten and ...", the same pattern as 11 and 12 in the Fiji Guide.
+  - Added 2026-12-26
+- **Tini ka rua.** — Twelve. (12) 🇫🇯
+  - Say it: TEE-nee kah ROO-ah
+  - _E tini ka rua na ika._
+  - From the Fiji Guide. "Ka" = and, so it is "ten and ...".
+  - Added 2026-12-26
+- **Tini ka dua.** — Eleven. (11) 🇫🇯
+  - Say it: TEE-nee kah NDOO-ah
+  - _E tini ka dua na ika._
+  - From the Fiji Guide. "Ka" = and, so it is "ten and ...".
+  - Added 2026-12-26
 - **Tini.** — Ten. (10) 🇫🇯
   - Say it: TEE-nee
   - _E tini na ika._
