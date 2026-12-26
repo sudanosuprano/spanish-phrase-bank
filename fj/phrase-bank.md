@@ -1,6 +1,6 @@
 # Fijian Phrase Bank
 
-Backup copy. 79 phrases (10 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 81 phrases (11 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (27)
@@ -298,8 +298,18 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Vakatotolo! Sa gauna ni vakaukauwa yago!_
   - Added 2026-12-26
 
-## Meeting someone new (9)
+## Meeting someone new (11)
 
+- **Oqo na tuakaqu.** — This is my older brother. 🇫🇯 [bonus]
+  - Say it: ONG-goh nah too-ah-KAHNG-goo
+  - _Bula! Oqo na tuakaqu._
+  - "Tuaka" = older brother (when a guy says it), plus "-qu" = my. The full sentence is not confirmed in a written source yet, so check it with a local.
+  - Added 2026-12-26
+- **Oqo na taciqu.** — This is my (younger) brother. 🇫🇯
+  - Say it: ONG-goh nah tah-THEENG-goo
+  - _Bula! Oqo na taciqu._
+  - "Taci" = younger brother (when a guy says it). The ending says whose: "taciqu" = my, "tacina" = his. The full sentence is not confirmed in a written source yet, so check it with a local.
+  - Added 2026-12-26
 - **Iko vinaka tiko?** — Are you good? 🇫🇯
   - Say it: EE-koh vee-NAH-kah CHEE-koh?
   - _Bula! Iko vinaka tiko?_
