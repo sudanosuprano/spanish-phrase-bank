@@ -1,6 +1,6 @@
 # Fijian Phrase Bank
 
-Backup copy. 74 phrases (10 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 75 phrases (10 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (27)
@@ -155,8 +155,13 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Word for word: "small house". "Turaga" on the door is men, "marama" is women.
   - Added 2026-12-26
 
-## Everyday sayings (11)
+## Everyday sayings (12)
 
+- **O lako i vei?** — Where are you going? 🇫🇯
+  - Say it: oh LAH-koh ee VAY?
+  - _Bula! O lako i vei?_
+  - A friendly greeting, not a nosy question. You may also see it written "O sa lako ki vei?"
+  - Added 2026-12-26
 - **Sa oti.** — I'm finished. / It's finished. 🇫🇯
   - Say it: sah OH-tee
   - _Io, sa oti. Vinaka._
