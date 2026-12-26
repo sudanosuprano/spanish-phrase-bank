@@ -1,6 +1,6 @@
 # Fijian Phrase Bank
 
-Backup copy. 91 phrases (11 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 93 phrases (11 from my own mistakes). Last updated 2026-12-26.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
 ## Basics (27)
@@ -155,8 +155,18 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - Word for word: "small house". "Turaga" on the door is men, "marama" is women.
   - Added 2026-12-26
 
-## Everyday sayings (21)
+## Everyday sayings (23)
 
+- **Au katakata.** — I'm hot. 🇫🇯
+  - Say it: ow kah-tah-KAH-tah
+  - _Au katakata. Au via gunu._
+  - "Katakata" = hot, the opposite of "batabata". The word is confirmed, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
+- **Au batabata.** — I'm cold. 🇫🇯
+  - Say it: ow mbah-tah-MBAH-tah
+  - _Kerekere, au batabata._
+  - "Batabata" = cold. The word is confirmed, but not the full sentence, so check it with a local.
+  - Added 2026-12-26
 - **E vakacava na draki nikua?** — How's the weather today? 🇫🇯
   - Say it: eh vah-kah-THAH-vah nah NDRAH-kee nee-KOO-ah?
   - _Bula! E vakacava na draki nikua?_

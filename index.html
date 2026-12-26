@@ -164,6 +164,7 @@ main { padding-block: 16px 48px; }
 .voice-help { color: var(--muted); font-size: 0.88rem; padding: 6px 4px; }
 .voice-help h3 { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin: 8px 0 4px; }
 .voice-help p { margin: 0 0 6px; }
+.voice-help a { color: inherit; font-weight: 600; text-decoration: underline; }
 .tabs { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
 .tabs::-webkit-scrollbar { display: none; }
 .tabs button { flex: none; }
@@ -430,6 +431,14 @@ header .theme-btn { border-radius: 3px; }
           countries: { BR: { flag: "\u{1F1E7}\u{1F1F7}", name: "Brazil" } } },
     // noVoice: no device or cloud voice exists for Fijian, so speaker and mic buttons are hidden
     fj: { code: "fj", label: "FJ", flag: "\u{1F1EB}\u{1F1EF}", name: "Fijian", native: "Vosa Vakaviti", base: "fj/", title: "Na Vosa Vakaviti", noVoice: true,
+          sources: [
+            ["Fiji Guide phrases", "https://fijiguide.com/culture/language/useful-words-and-phrases/", "Start here. Everyday phrases for travellers."],
+            ["Fiji Guide word list", "https://fijiguide.com/fijian-english-vocabulary", "Look up single words."],
+            ["NZ government Fijian cards (PDF)", "https://mpia.govt.nz/assets/2024-pacific-language-weeks/Fijian-language-week/Fijian-language-cards-2024.pdf", "Greetings, family and everyday questions."],
+            ["Omniglot phrases", "https://omniglot.com/language/phrases/fijian.php", "A quick list for checking a phrase."],
+            ["Gatty\u2019s Fijian-English Dictionary (PDF)", "https://ecommons.cornell.edu/bitstream/handle/1813/28702/Fijian-English_Dictionary.pdf", "The full dictionary, for words your mate says."],
+            ["Radio Fiji One, on FBC", "https://www.fbcnews.com.fj/", "Fijian-language radio. Look for the live radio link, to get your ear in."]
+          ],
           speech: ["fj-FJ"], learnedKey: "phrasebank.learned.fj", swapLabel: "Swap", done: "Vinaka!",
           countries: { FJ: { flag: "\u{1F1EB}\u{1F1EF}", name: "Fiji" } } }
   };
@@ -1187,6 +1196,9 @@ header .theme-btn { border-radius: 3px; }
       if (n === 0) det.open = true;
       box.appendChild(det);
     });
+    if (L.sources) box.appendChild(h("div", { class: "voice-help" }, [h("h3", { text: "Where to learn more " + L.name })].concat(L.sources.map(function (s) {
+      return h("p", null, [h("a", { href: s[1], target: "_blank", rel: "noopener", text: s[0] }), h("span", { text: " \u00B7 " + s[2] })]);
+    }))));
     if (!L.noVoice) box.appendChild(h("div", { class: "voice-help" }, [
       h("h3", { text: "Make the voice sound native" }),
       h("p", { text: "iPhone: Settings → Accessibility → Spoken Content → Voices → " + L.name + " → download an Enhanced or Premium voice" + (L.code === "pt" ? " (pick Brazil, not Portugal)." : L.code === "it" ? " (Italy)." : " (pick a Latin American one).") }),
