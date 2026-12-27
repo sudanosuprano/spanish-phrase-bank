@@ -1,10 +1,25 @@
 # Fijian Phrase Bank
 
-Backup copy. 186 phrases (43 from my own mistakes). Last updated 2026-12-26.
+Backup copy. 193 phrases (45 from my own mistakes). Last updated 2026-12-27.
 Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit phrases.json and rebuild.
 
-## Basics (52)
+## Basics (55)
 
+- **Na yalewa.** — The woman. / The women. 🇫🇯
+  - Say it: nah yah-LEH-wah
+  - _E vei na yalewa?_
+  - The general word for a woman or female. When you talk to someone, "marama" is more polite.
+  - Added 2026-12-26
+- **O ira na marama.** — The ladies. (clearly more than one) 🇫🇯
+  - Say it: oh EE-rah nah mah-RAH-mah
+  - _E vei o ira na marama?_
+  - "O ira" means "they", so it makes the plural clear. From your chat; I couldn't find this exact phrase in another source.
+  - Added 2026-12-26
+- **Na marama.** — The lady. / The ladies. 🇫🇯
+  - Say it: nah mah-RAH-mah
+  - _E vei na marama?_
+  - The word doesn't change for one or many. You'll also see "marama" on the women's toilet door.
+  - Added 2026-12-26
 - **Ruasagavulu.** — Twenty. (20) 🇫🇯
   - Say it: roo-ah-sahng-ah-VOO-loo
   - _E ruasagavulu na ika._
@@ -673,8 +688,28 @@ Generated from phrases.json by tools/Add-Phrases.ps1. Do not edit by hand; edit 
   - _Vakatotolo! Sa gauna ni vakaukauwa yago!_
   - Added 2026-12-26
 
-## Meeting someone new (16)
+## Meeting someone new (20)
 
+- **Vinaka vakalevu, marama.** — Thank you very much, ma'am. 🇫🇯 [bonus]
+  - Say it: vee-NAH-kah vah-kah-LEH-voo, mah-RAH-mah
+  - _Sa rauta. Vinaka vakalevu, marama._
+  - A polite way to thank a lady at a shop, hotel or village. Say "turaga" for a man.
+  - Added 2026-12-26
+- **Bula vinaka, turaga.** — Hello, sir. 🇫🇯 [bonus]
+  - Say it: MBOO-lah vee-NAH-kah, too-RAHNG-ah
+  - _Bula vinaka, turaga. O ni lako mai vei?_
+  - The pair to "marama": "turaga" is the polite word for a man. It also means "chief".
+  - Added 2026-12-26
+- **Kemuni na marama kei na turaga.** — Ladies and gentlemen. (formal, for speeches) 🇫🇯
+  - Say it: keh-MOO-nee nah mah-RAH-mah kay nah too-RAHNG-ah
+  - _Ni sa bula, kemuni na marama kei na turaga._
+  - "Kemuni" is the very polite "you" for a group and "kei" means "and". The words check out, but I couldn't find this exact line in another source.
+  - Added 2026-12-26
+- **Bula vinaka, marama.** — Hello, ladies. / Hello, ma'am. 🇫🇯
+  - Say it: MBOO-lah vee-NAH-kah, mah-RAH-mah
+  - _Bula vinaka, marama. Vacava tiko?_
+  - "Marama" is the respectful word for a lady. It works for one lady or a group.
+  - Added 2026-12-26
 - **Oya ko Jone.** — That's John. 🇫🇯
   - Say it: OH-yah koh CHOH-neh
   - _O cei oya? Oya ko Jone._
